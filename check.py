@@ -854,6 +854,7 @@ ATRA_V = 2          # versión de la lógica de cruce: al subirla, se vuelven a 
 ATRA_BUDGET_S = 170         # segundos por ejecución programada; lo que falte se completa en las siguientes
 ATRA_BUDGET_MANUAL_S = 360  # y en las ejecuciones manuales
 ATRA_DIAG = {}      # href -> motivos por los que no se enlazó (se vuelcan en debug/matches.txt)
+ATRA_ERR = {}       # url -> error de lectura (se vuelca en debug/atrapalo.txt)
 
 
 def _fresh(c, days):
@@ -909,7 +910,8 @@ def update_atrapalo_events(page, data, found, listing):
             raw = fetch_atra_http(u)
             time.sleep(0.5)
             return u, raw
-        except Exception:
+        except Exception as ex:
+            ATRA_ERR[u] = f"{type(ex).__name__}: {str(ex)[:100]}"
             return u, None
 
     def store(u, raw):
@@ -969,6 +971,22 @@ def update_atrapalo_events(page, data, found, listing):
             if not pending:  # con fichas sin leer (tiempo agotado o error) se reintenta en la próxima ejecución
                 ev_cache[href] = {"v": ATRA_V, "at": NOW.isoformat(), "entry": None}
     print(f"{fetched} fichas de Atrápalo leídas ({len(failed)} con el navegador); {linked} eventos enlazados")
+    try:  # informe para diagnosticar: qué pasó con el catálogo, las lecturas y los eventos vigilados
+        watch = [w.strip() for w in env("ATRA_WATCH", "pegados,rosa 14,royal gag").split(",") if w.strip()]
+        lines = [f"Catálogo: {len(catalog)} fichas. Eventos por enlazar: {len(todo)}. Fichas leídas: {fetched}. "
+                 f"Fallos de lectura HTTP: {len(failed)}. Tiempo: {time.time() - t0:.0f}s (límite {budget}s).",
+                 "Fichas del catálogo con 'pegados' en el enlace: " + ", ".join(e["url"] for e in catalog if "pegados" in e["n"]) or "ninguna"]
+        if ATRA_ERR:
+            lines += ["", "ERRORES DE LECTURA (primeros 8):"] + [f"  {u} -> {m}" for u, m in list(ATRA_ERR.items())[:8]]
+        for href, it in todo:
+            if any(w in norm(it["title"]) for w in watch):
+                lines += ["", f"EVENTO: {it['title']} [{it.get('venue', '')}] {it.get('start', '')[:10]}…{it.get('end', '')[:10]}",
+                          "  candidatas: " + (", ".join(e["slug"] for e in cands[href]) or "ninguna"),
+                          "  resultado: " + ("ENLAZADO" if (ev_cache.get(href) or {}).get("entry") else " | ".join(ATRA_DIAG.get(href, ["sin datos"])))]
+        DEBUG.mkdir(exist_ok=True)
+        (DEBUG / "atrapalo.txt").write_text("\n".join(lines), encoding="utf-8")
+    except Exception as ex:
+        print(f"AVISO: no se pudo escribir debug/atrapalo.txt: {ex}", file=sys.stderr)
 
 
 # ---------- Revista Godot (media de críticos, sobre 5) ----------
@@ -1378,6 +1396,13 @@ def main():
 
     STATE.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     build_page(data, pages_url)
+    try:  # informe de diagnóstico visible sin descargar nada: <tu página>/diagnostico.txt
+        parts = [(DEBUG / n).read_text(encoding="utf-8") for n in ("atrapalo.txt", "matches.txt") if (DEBUG / n).exists()]
+        if parts:
+            DOCS.mkdir(exist_ok=True)
+            (DOCS / "diagnostico.txt").write_text(f"Actualizado: {NOW.isoformat()}\n\n" + "\n\n=====\n\n".join(parts), encoding="utf-8")
+    except Exception as e:
+        print(f"AVISO: no se pudo escribir el diagnóstico: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":
