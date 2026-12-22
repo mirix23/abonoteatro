@@ -277,6 +277,55 @@ SCRAPE_JS = r"""(cats) => {
 }"""
 
 
+PROVINCES = {"05": "Ávila", "13": "Ciudad Real", "19": "Guadalajara", "28": "Madrid", "29": "Málaga", "40": "Segovia", "45": "Toledo"}
+
+
+def plain(s):
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
+
+
+def province_of(address):
+    """Provincia a partir de la dirección de la sala: código postal y, si no, el nombre."""
+    a = address or ""
+    m = re.search(r"\b(\d{5})\b", a)
+    if m and m.group(1)[:2] in PROVINCES:
+        return PROVINCES[m.group(1)[:2]]
+    pa = f" {plain(a)} "
+    for p in PROVINCES.values():
+        if f" {plain(p)} " in pa:
+            return p
+    return ""
+
+
+def events_to_found(events):
+    """Convierte las obras que devuelve la API de Abonoteatro en nuestro formato."""
+    found = {}
+    for ev in events:
+        title = re.sub(r"\s+", " ", ev.get("name") or "").strip()[:120]
+        if len(title) < 2:
+            continue
+        enc = ev.get("enclosure") or {}
+        venue = re.sub(r"\s+", " ", enc.get("name") or "").strip()[:80]
+        types = [t.get("name", "") for t in (ev.get("types") or []) if t.get("name")]
+        listed = (ev.get("listedType") or {}).get("name") or (types[0] if types else "")
+        if listed and listed not in types:
+            types.insert(0, listed)
+        photos = ev.get("photos") or []
+        image = ""
+        if photos and photos[0].get("id"):
+            image = (f"{BASE}/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com"
+                     f"%252Fapi%252Ffiles%252F{photos[0]['id']}%252Fraw&w=384&q=75")
+        key = f"{BASE}/programacion#{slug(title)}-{slug(venue)}"
+        if key in found:  # misma obra repetida: unimos categorías
+            found[key]["categories"] = sorted(set(found[key]["categories"]) | set(types))
+            continue
+        found[key] = {"id": ev.get("id", ""), "title": title, "venue": venue, "category": listed, "categories": types,
+                      "province": province_of(enc.get("address", "")),
+                      "start": (ev.get("startAt") or "")[:10], "end": (ev.get("endAt") or "")[:10],
+                      "image": image, "text": f"{title} {venue} {listed}"[:300]}
+    return found
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()).strip("-")
 
@@ -284,10 +333,16 @@ def slug(s):
 def scrape_abono(page, listing_url):
     api = []
 
+    events = {}
+
     def on_resp(resp):
         try:
-            if "json" in (resp.headers.get("content-type") or "") and "abonoteatro" in resp.url and len(api) < 60:
-                api.append({"url": resp.url, "status": resp.status, "body": resp.text()[:4000]})
+            if "json" in (resp.headers.get("content-type") or "") and "abonoteatro" in resp.url:
+                if "/api/web/events?" in resp.url and "page=" in resp.url:
+                    for ev in (resp.json().get("items") or []):
+                        events[ev.get("id") or len(events)] = ev
+                elif len(api) < 60:
+                    api.append({"url": resp.url, "status": resp.status, "body": resp.text()[:4000]})
         except Exception:
             pass
 
@@ -304,6 +359,10 @@ def scrape_abono(page, listing_url):
     (DEBUG / "page.html").write_text(page.content(), encoding="utf-8")
     page.screenshot(path=str(DEBUG / "page.png"), full_page=False)
     (DEBUG / "api.json").write_text(json.dumps(api, ensure_ascii=False, indent=1), encoding="utf-8")
+    if len(events) >= 20:  # camino preferido: los datos estructurados que usa la propia web
+        print(f"{len(events)} obras leídas de la API de Abonoteatro")
+        return events_to_found(events.values())
+    print("AVISO: no se recibieron datos de la API; leo las tarjetas de la pantalla", file=sys.stderr)
     found = {}
     for it in page.evaluate(SCRAPE_JS, CATEGORIES):
         title = re.sub(r"\s+", " ", it["title"]).strip()[:120]
@@ -423,6 +482,10 @@ def main():
             "title": it["title"],
             "text": it["text"],
             "category": it.get("category", ""),
+            "categories": it.get("categories") or ([it["category"]] if it.get("category") else []),
+            "province": it.get("province", ""),
+            "start": it.get("start", ""),
+            "end": it.get("end", ""),
             "venue": it.get("venue", ""),
             "image": it.get("image", ""),
             "first_seen": old.get("first_seen", NOW.isoformat()),
@@ -442,16 +505,16 @@ def main():
     data["seen"] = sorted(seen | set(found))
 
     # avisos
-    view = [{"action": "view", "label": "Ver lista con notas", "url": pages_url}] if pages_url else None
+    abono_btn = [{"action": "view", "label": "Abrir Abonoteatro", "url": f"{BASE}/programacion"}]
     if first_run:
         notify("Abonoteatro: avisos activados", f"Todo listo. Controlo {len(found)} ofertas y te aviso de las nuevas.", pages_url or listing)
     elif len(new) <= 5:
         for h in new:
             it = items[h]
-            notify(f"Nuevo: {it['title']}", rating_text(it), h, view)
+            notify(f"Nuevo: {it['title']}", rating_text(it), pages_url or h, abono_btn)
     elif new:
         lines = [f"{items[h]['title']} — {rating_text(items[h])}" for h in new[:8]]
-        notify(f"{len(new)} novedades en Abonoteatro", "\n".join(lines), pages_url or listing)
+        notify(f"{len(new)} novedades en Abonoteatro", "\n".join(lines), pages_url or listing, abono_btn)
 
     STATE.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     build_page(data, pages_url)
