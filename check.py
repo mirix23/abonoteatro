@@ -75,9 +75,10 @@ def rating_text(it):
 TM = "https://teatromadrid.com"
 UA = "Mozilla/5.0 (compatible; MiAbonoteatro/1.0; consulta personal de baja frecuencia)"
 TM_MAX_FETCH = 150  # fichas nuevas por ejecución, para ser amables con la web
+TM_BUDGET_S = 120   # tiempo máximo (segundos) dedicado a Teatro Madrid en cada ejecución
 
 
-def http_get(url, timeout=25):
+def http_get(url, timeout=12):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
     return urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
 
@@ -137,7 +138,11 @@ def update_tm(data, titles):
     print(f"{len(slugs)} fichas en el mapa de Teatro Madrid")
     slugs_norm = {sl: norm(sl.replace("-", " ")) for sl in slugs}
     fetched = 0
+    t0 = time.time()
     for title in titles:
+        if time.time() - t0 > TM_BUDGET_S:
+            print("Tiempo máximo de Teatro Madrid alcanzado: el resto se completa en la próxima ejecución")
+            break
         slug = tm_match(title, slugs_norm)
         if not slug:
             continue
@@ -153,7 +158,7 @@ def update_tm(data, titles):
             res = None
         fetched += 1
         cache[slug] = {"score": res[0] if res else None, "count": res[1] if res else 0, "url": slugs[slug], "at": NOW.isoformat()}
-        time.sleep(0.4)
+        time.sleep(0.25)
     print(f"{fetched} fichas de Teatro Madrid consultadas")
     return slugs_norm
 
