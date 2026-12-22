@@ -2732,27 +2732,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#holy-wood-band-gran-teatro-caixabank-principe-pio": {
-   "days": [
-    "2027-01-05"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#holy-wood-band-gran-teatro-caixabank-principe-pio",
-   "url": "https://www.abonoteatro.com/evento/01a13aea-32f5-73f3-b6f9-99fca87aed15",
-   "title": "HOLY WOOD BAND",
-   "text": "HOLY WOOD BAND Gran Teatro Caixabank Príncipe Pío Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-03",
-   "end": "2027-01-05",
-   "venue": "Gran Teatro Caixabank Príncipe Pío",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a13ae9-6dfc-7272-8fd7-e49c4bfc2ab8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#swing-machine-orchestra-sala-galileo-galilei": {
    "days": [
     "2027-01-11"
@@ -9259,38 +9238,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#preestreno-exclusivo-fjord-vose-mk2-cine-paz-eventos": {
-   "days": [
-    "2027-01-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#preestreno-exclusivo-fjord-vose-mk2-cine-paz-eventos",
-   "url": "https://www.abonoteatro.com/evento/01a284df-2beb-7332-bd08-5e11ded6bbd6",
-   "title": "Preestreno exclusivo: FJORD (VOSE)",
-   "text": "Preestreno exclusivo: FJORD (VOSE) Mk2 Cine Paz (Eventos) Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2027-01-07",
-   "end": "2027-01-07",
-   "venue": "Mk2 Cine Paz (Eventos)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a284de-882b-733b-93f4-937ac8f4305d%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 7.4,
-    "count": 16015,
-    "url": "https://www.imdb.com/title/tt35410859/"
-   },
-   "ratings": [
-    {
-     "source": "IMDb",
-     "score": 7.4,
-     "count": 16015,
-     "url": "https://www.imdb.com/title/tt35410859/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#preestreno-exclusivo-fjord-vose-cines-mk2-palacio-hielo-eventos": {
    "days": [
     "2027-01-07"
@@ -9375,31 +9322,6 @@
      "url": "https://www.imdb.com/title/tt35410859/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
-   "title": "El Director",
-   "text": "El Director Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
    "days": [
@@ -9544,6 +9466,31 @@
    "end": "2026-12-23",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-4606-71ca-ba19-841b9ccf37f4%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
+   "title": "El Director",
+   "text": "El Director Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
