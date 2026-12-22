@@ -123,6 +123,27 @@ def match_fever(item, fever):
     return best_match(item["title"], item.get("venue", ""), fever, venue_key="nv")
 
 
+def primary_sources(item, data, href):
+    """Atrápalo y Fever: las webs con más opiniones. Devuelve {'Atrápalo': (entrada, tipo), 'Fever': (entrada, tipo)} con las que haya."""
+    out = {}
+    r, kind = match_rating(item, data.get("atrapalo") or [])
+    if not r:  # no sale en los listados: ficha individual verificada por título, sala y fechas
+        ev = (data.get("atra_ev") or {}).get(href) or {}
+        if ev.get("entry"):
+            r, kind = ev["entry"], ("approx" if ev["entry"].get("approx") else "exact")
+    if r:
+        out["Atrápalo"] = (r, kind)
+    fv, kind = match_fever(item, data.get("fever") or [])
+    if fv:
+        out["Fever"] = (fv, kind)
+    return out
+
+
+def covered(prim):
+    """Con Atrápalo y Fever, ambas con opiniones, no hace falta consultar más fuentes."""
+    return len(prim) == 2 and all(e["count"] > 0 for e, _ in prim.values())
+
+
 def rating_text(it):
     srcs = it.get("ratings") or []
     if not srcs:
@@ -652,23 +673,42 @@ def atra_catalog():
     return out
 
 
-def atra_candidates(title, catalog_index, k=3):
-    """Fichas del catálogo cuyo enlace encaja con el título: primero las de mismas palabras, luego las parecidas."""
-    nt = norm(title)
-    toks = set(nt.split()) - GENERIC_TITLE
-    pool = {}
-    for t in toks:
-        for e in catalog_index.get(t, []):
-            pool[e["url"]] = e
-    exact, approx = [], []
-    for e in pool.values():
-        kind = title_kind(nt, e["n"], None)
-        if kind == "exact":
-            exact.append(e)
-        elif kind == "approx":
-            approx.append((difflib.SequenceMatcher(None, nt, e["n"]).ratio(), e))
-    approx.sort(key=lambda x: -x[0])
-    return exact[:k] + [e for _, e in approx[: max(0, k - len(exact))]]
+def title_variants(title):
+    """El título completo y, además, su parte principal: lo que va antes de ' - ', ': ' o ', ' (quitando paréntesis).
+    Abonoteatro añade subtítulos ('PEGADOS - UN MUSICAL DIFERENTE') que otras webs no llevan ('Pegados')."""
+    t = re.sub(r"\([^)]*\)", " ", title)
+    base = re.split(r"\s+[-–—]\s+|:\s+|,\s+", t, maxsplit=1)[0].strip()
+    out = [(title, False)]
+    if base and norm(base) != norm(title) and len(norm(base)) >= 5:
+        out.append((base, True))
+    return out
+
+
+def atra_candidates(title, catalog_index, k=4):
+    """Fichas del catálogo cuyo enlace encaja con el título: primero las de mismas palabras, luego las parecidas.
+    Devuelve [(ficha, texto_variante o None)]: si el encaje es con la parte principal del título (variante), hay
+    que confirmarlo luego con la sala."""
+    out, seen_urls = [], set()
+    for text, is_var in title_variants(title):
+        nt = norm(text)
+        toks = set(nt.split()) - GENERIC_TITLE
+        pool = {}
+        for t in toks:
+            for e in catalog_index.get(t, []):
+                pool[e["url"]] = e
+        exact, approx = [], []
+        for e in pool.values():
+            kind = title_kind(nt, e["n"], None)
+            if kind == "exact":
+                exact.append(e)
+            elif kind == "approx" and not is_var:
+                approx.append((difflib.SequenceMatcher(None, nt, e["n"]).ratio(), e))
+        approx.sort(key=lambda x: -x[0])
+        for e in exact[:k] + [e for _, e in approx[: max(0, k - len(exact))]]:
+            if e["url"] not in seen_urls:
+                seen_urls.add(e["url"])
+                out.append((e, text if is_var else None))
+    return out[:k + 2]
 
 
 def parse_atra_dates(text):
@@ -693,11 +733,19 @@ def parse_atra_page(h1, venue, text):
             "count": int(re.sub(r"\D", "", c.group(1))) if c else 0}
 
 
-def atra_verify(item, pg, kind):
-    """¿La ficha de Atrápalo es el mismo evento? Título + sala + fechas (si la ficha las da)."""
+def atra_verify(item, pg, variant=None):
+    """¿La ficha de Atrápalo es el mismo evento? Título + sala + fechas (si la ficha las da).
+    Si el encaje es solo con la parte principal del título (variante), la sala tiene que coincidir sí o sí."""
     vok = venue_ok(norm(item.get("venue", "")), norm(pg.get("venue", "")))
     if vok is False:
         return None
+    if variant:
+        if vok is not True:
+            return None
+        s, e = item.get("start", ""), item.get("end", "")
+        if pg.get("start") and s and e and (pg["start"] > e or pg["end"] < s):
+            return None
+        return "approx" if title_kind(norm(variant), norm(pg.get("h1", "")), vok) == "exact" else None
     s, e = item.get("start", ""), item.get("end", "")
     if pg.get("start") and s and e and (pg["start"] > e or pg["end"] < s):
         return None  # otras fechas: otra producción
@@ -734,7 +782,7 @@ def update_atrapalo_events(page, data, found, listing):
     t0, fetched = time.time(), 0
     for href, it in todo:
         entry = None
-        for cand in atra_candidates(it["title"], index):
+        for cand, variant in atra_candidates(it["title"], index):
             pg = pg_cache.get(cand["url"])
             if not pg or NOW - datetime.fromisoformat(pg["at"]) > timedelta(days=7):
                 if time.time() - t0 > ATRA_BUDGET_S:
@@ -756,7 +804,7 @@ def update_atrapalo_events(page, data, found, listing):
                 fetched += 1
                 time.sleep(0.6)
             if pg.get("ok"):
-                kind = atra_verify(it, pg, None)
+                kind = atra_verify(it, pg, variant)
                 if kind:
                     entry = {"title": pg["h1"], "score": pg["score"], "count": pg["count"], "url": cand["url"], "approx": kind == "approx"}
                     break
@@ -1069,7 +1117,10 @@ def main():
     slugs_norm = {}
     if new or stale or first_run:
         try:
-            slugs_norm = update_tm(data, sorted({it["title"] for it in found.values()}))
+            pending = sorted({it["title"] for h, it in found.items()
+                              if not covered(primary_sources({"title": it["title"], "venue": it.get("venue", ""), "text": it["text"]}, data, h))})
+            print(f"{len(found) - len(pending)} obras ya cubiertas por Atrápalo y Fever; Teatro Madrid se consulta para el resto")
+            slugs_norm = update_tm(data, pending) if pending else {}
         except Exception as e:  # una fuente caída no debe romper todo
             print(f"AVISO: Teatro Madrid no disponible: {e}", file=sys.stderr)
     if not slugs_norm and data.get("tm"):
@@ -1115,23 +1166,18 @@ def main():
             if kind == "approx":
                 approx_log.append(f"{name}: «{it['title']}» [{it.get('venue', '')}]  ≈  «{entry.get('title', '')}»")
 
-        r, kind = match_rating(items[href], data["atrapalo"])
-        if not r:  # no sale en los listados: ficha individual verificada por título, sala y fechas
-            ev = (data.get("atra_ev") or {}).get(href) or {}
-            if ev.get("entry"):
-                r, kind = ev["entry"], ("approx" if ev["entry"].get("approx") else "exact")
-        if r:
-            add("Atrápalo", r, kind)
-        fv, kind = match_fever(items[href], data.get("fever") or [])
-        if fv:
-            add("Fever", fv, kind)
-        slug, kind = tm_match2(it["title"], slugs_norm) if slugs_norm else (None, None)
-        c = data.get("tm", {}).get(slug) if slug else None
-        if c and c.get("score") is not None:
-            add("Teatro Madrid", {**c, "title": slug.replace("-", " ")}, kind)
-        gd, kind = match_godot(items[href], data.get("godot") or [])
-        if gd:
-            add("Revista Godot", gd, kind)
+        prim = primary_sources(items[href], data, href)
+        for name in ("Atrápalo", "Fever"):
+            if name in prim:
+                add(name, *prim[name])
+        if not covered(prim):  # el resto de fuentes solo complementan lo que falte de Atrápalo / Fever
+            slug, kind = tm_match2(it["title"], slugs_norm) if slugs_norm else (None, None)
+            c = data.get("tm", {}).get(slug) if slug else None
+            if c and c.get("score") is not None:
+                add("Teatro Madrid", {**c, "title": slug.replace("-", " ")}, kind)
+            gd, kind = match_godot(items[href], data.get("godot") or [])
+            if gd:
+                add("Revista Godot", gd, kind)
         is_film = any(norm(c).startswith("cine") for c in items[href]["categories"])
         if is_film:
             srcs += (data.get("films", {}).get(norm(it["title"])) or {}).get("srcs", [])
