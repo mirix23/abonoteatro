@@ -65,6 +65,9 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
 .cat .n{min-width:26px;height:26px;padding:0 7px;border-radius:999px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#1f2a1a}
 .cat[aria-pressed=true]{border-color:var(--lime-d);box-shadow:0 0 0 2px var(--lime-d) inset}
 .sel{min-width:0;flex:none;max-width:200px}.dt{padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);font:inherit}
+.dgrp{display:flex;flex-direction:column;align-items:flex-start;gap:3px;flex:none}
+.reset{padding:0 2px;border:0;background:none;color:var(--mute);font:inherit;font-size:11px;font-weight:600;text-decoration:underline;cursor:pointer}
+.reset:disabled{opacity:.4;text-decoration:none;cursor:default}
 .empty{text-align:center;color:var(--mute);padding:48px 0}
 </style>
 </head>
@@ -76,10 +79,9 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
     <button class="chip ftoggle" id="ftoggle" aria-expanded="false" aria-controls="strip">Filtros<span class="fb" id="fbadge" hidden></span></button>
   </div>
   <div class="strip" id="strip" hidden>
-    <input type="date" id="date" class="dt" aria-label="Fecha" title="Obras en cartel ese día" hidden>
+    <div class="dgrp"><input type="date" id="date" class="dt" aria-label="Fecha" title="Obras en cartel ese día" hidden><button class="reset" id="reset" type="button" disabled>Borrar filtros</button></div>
     <button class="chip" id="nw" aria-pressed="false">Nuevo</button>    <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
     <select id="sort" class="sel" aria-label="Ordenar por">
-      <option value="rec">Recomendadas</option>
       <option value="nota">Mejor valoradas</option>
       <option value="pop">Más populares</option>
       <option value="nuevas">Más nuevas</option>
@@ -115,8 +117,8 @@ const adj = i => i.rating ? (votes(i) * i.rating.score + RATING_M[kind(i)] * CAT
 const nf = n => n.toLocaleString('es-ES', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const byTitle = (a, b) => a.title.localeCompare(b.title, 'es');
 const sorters = {
-  rec: (a, b) => adj(b) - adj(a) || votes(b) - votes(a) || byTitle(a, b),                  // Recomendadas (bayesiana)
-  nota: (a, b) => score(b) - score(a) || votes(b) - votes(a) || byTitle(a, b),             // Mejor valoradas (nota original)
+  rec: (a, b) => adj(b) - adj(a) || votes(b) - votes(a) || byTitle(a, b),                  // (interno) bayesiana: solo desempata "Más nuevas"
+  nota: (a, b) => score(b) - score(a) || votes(b) - votes(a) || byTitle(a, b),             // Mejor valoradas (nota original, de más a menos; por defecto)
   pop: (a, b) => votes(b) - votes(a) || score(b) - score(a) || byTitle(a, b),              // Más populares (nº de valoraciones)
   nuevas: (a, b) => Date.parse(b.first_seen) - Date.parse(a.first_seen) || sorters.rec(a, b),
   az: byTitle
@@ -130,7 +132,7 @@ function badge(i) {
   const tip = film
     ? `Nota ${nf(r.score)} sobre 10: media de ${v} ${v === 1 ? 'web' : 'webs'} (${names}).`
     : v
-      ? `Nota ${nf(r.score)} sobre 10 con ${v.toLocaleString('es-ES')} valoraciones. Puntuación ajustada para el orden: ${nf(adj(i))}.`
+      ? `Nota ${nf(r.score)} sobre 10 con ${v.toLocaleString('es-ES')} valoraciones.`
       : `Nota ${nf(r.score)} sobre 10. No se conoce el número de valoraciones.`;
   return `<span class="badge ${cls}" tabindex="0" data-tip="${esc(tip)}" aria-label="${esc(tip)}">${nf(r.score)}</span>`;
 }
@@ -175,6 +177,7 @@ if (DATA.horizon) { $('date').min = DATA.updated.slice(0, 10); $('date').max = D
 function updateBadge() {
   const n = [selCat, selProv, selDate, on('nw')].filter(Boolean).length;
   $('fbadge').hidden = !n; $('fbadge').textContent = n;
+  $('reset').disabled = !(n || $('q').value || $('sort').value !== 'nota');
 }
 $('ftoggle').addEventListener('click', () => {
   const open = $('strip').hidden;
@@ -206,6 +209,12 @@ document.addEventListener('error', e => {
   if (e.target.tagName === 'IMG') { e.target.parentNode.classList.add('noimg'); e.target.remove(); }
 }, true);
 $('q').addEventListener('input', render);
+$('reset').addEventListener('click', () => {
+  selCat = ''; selProv = ''; selDate = '';
+  $('date').value = ''; $('prov').value = ''; $('q').value = ''; $('sort').value = 'nota';
+  $('nw').setAttribute('aria-pressed', 'false');
+  drawCats(); render();
+});
 $('sort').addEventListener('change', render);
 ['nw'].forEach(id => $(id).addEventListener('click', e => { e.target.setAttribute('aria-pressed', !on(id)); render(); }));
 drawCats();

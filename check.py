@@ -18,7 +18,7 @@ DEBUG = Path("debug")
 DOCS = Path("docs")
 TEMPLATE = Path("page_template.html")
 IGNORE = re.compile(r"/(auth|faq|consultas|incidencias|comprar|regala|logout|perfil|cuenta)|^(mailto|tel):", re.I)
-NOISE = {"el", "la", "los", "las", "de", "del", "y", "un", "una", "en", "madrid", "musical", "temporada", "show", "obra"}
+NOISE = {"el", "la", "los", "las", "de", "del", "y", "un", "una", "en", "madrid", "musical", "temporada", "show", "obra", "the"}
 NOW = datetime.now(timezone.utc)
 PAGE = None
 
@@ -28,10 +28,27 @@ def env(name, default=""):
     return os.environ.get(name) or default
 
 
+PROMO_PREFIX = re.compile(r"^\s*(?:sesi[oó]n|preestreno|estreno|pase|proyecci[oó]n|cine)\s+(?:exclusiv[oa]|especial|[uú]nic[oa]|solidari[oa]|en\s+v\.?o\.?)?\s*[:\-–—]\s*", re.I)
+VOSE_TAIL = re.compile(r"\s+[-–—]?\s*(?:v\.?\s?o\.?\s?s\.?\s?e\.?|vose)\s*$", re.I)
+
+
+def strip_promos(t):
+    """Quita lo que no forma parte del nombre: (paréntesis), [corchetes], 'V.O.S.E.' al final y prefijos como
+    'Sesión exclusiva:' o 'Preestreno exclusivo:'. Si no queda nada, devuelve el título tal cual."""
+    r = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", t or "")
+    r = PROMO_PREFIX.sub("", r)
+    r = VOSE_TAIL.sub("", r.strip())
+    r = re.sub(r"\s+", " ", r).strip()
+    return r or (t or "")
+
+
 def norm(s):
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
-    toks = [t for t in re.sub(r"[^a-z0-9]+", " ", s).split() if t not in NOISE and not t.isdigit()]
-    return " ".join(toks)
+    """Solo cuentan las palabras: sin acentos, mayúsculas, signos de puntuación, paréntesis ni artículos.
+    Los números se conservan ('La Rosa 14' != 'La Rosa 15'); los años actuales (2020–2035) se ignoran."""
+    s = unicodedata.normalize("NFKD", strip_promos(s)).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"['\u2019`]", "", s)
+    s = re.sub(r"\b20(?:2\d|3[0-5])\b", " ", s)
+    return " ".join(t for t in re.sub(r"[^a-z0-9]+", " ", s).split() if t not in NOISE)
 
 
 def notify(title, message, click=None, actions=None, priority=None):
@@ -53,7 +70,10 @@ def same_title(a, b):
     ta, tb = a.split(), b.split()
     if len(ta) == 1 and ta[0] in {"tour", "concierto", "espectaculo", "visita", "taller", "cine", "teatro", "entradas"}:
         return False
-    return bool(ta) and sorted(ta) == sorted(tb)
+    if not ta:
+        return False
+    # mismas palabras en cualquier orden, o la misma cadena sin espacios ('l auberge' = 'lauberge')
+    return sorted(ta) == sorted(tb) or (len("".join(ta)) >= 5 and "".join(ta) == "".join(tb))
 
 
 # palabras demasiado comunes para dar por buena una coincidencia
@@ -674,22 +694,22 @@ def atra_catalog():
 
 
 def title_variants(title):
-    """El título completo y, además, su parte principal: lo que va antes de ' - ', ': ' o ', ' (quitando paréntesis).
-    Abonoteatro añade subtítulos ('PEGADOS - UN MUSICAL DIFERENTE') que otras webs no llevan ('Pegados')."""
-    t = re.sub(r"\([^)]*\)", " ", title)
+    """El título completo y, además, su parte principal: lo que va antes de ' - ', ' – ', ': ' o ', ' (sin paréntesis).
+    Abonoteatro añade subtítulos ('PEGADOS - UN MUSICAL DIFERENTE', 'THE ROYAL GAG ORCHESTRA – YLLANA') que otras
+    webs no llevan. Devuelve [(texto, es_variante)]."""
+    t = re.sub(r"\([^)]*\)", " ", title or "")
     base = re.split(r"\s+[-–—]\s+|:\s+|,\s+", t, maxsplit=1)[0].strip()
     out = [(title, False)]
-    if base and norm(base) != norm(title) and len(norm(base)) >= 5:
+    if base and norm(base) != norm(title) and len(norm(base)) >= 4:
         out.append((base, True))
     return out
 
 
-def atra_candidates(title, catalog_index, k=4):
-    """Fichas del catálogo cuyo enlace encaja con el título: primero las de mismas palabras, luego las parecidas.
-    Devuelve [(ficha, texto_variante o None)]: si el encaje es con la parte principal del título (variante), hay
-    que confirmarlo luego con la sala."""
+def atra_candidates(title, catalog_index, k=6):
+    """Fichas del catálogo de Atrápalo cuyo enlace encaja con el título (completo o su parte principal):
+    primero las de mismas palabras, luego las parecidas. Después se verifican con la sala y las fechas."""
     out, seen_urls = [], set()
-    for text, is_var in title_variants(title):
+    for text, _is_var in title_variants(title):
         nt = norm(text)
         toks = set(nt.split()) - GENERIC_TITLE
         pool = {}
@@ -701,64 +721,149 @@ def atra_candidates(title, catalog_index, k=4):
             kind = title_kind(nt, e["n"], None)
             if kind == "exact":
                 exact.append(e)
-            elif kind == "approx" and not is_var:
+            elif kind == "approx":
                 approx.append((difflib.SequenceMatcher(None, nt, e["n"]).ratio(), e))
         approx.sort(key=lambda x: -x[0])
         for e in exact[:k] + [e for _, e in approx[: max(0, k - len(exact))]]:
             if e["url"] not in seen_urls:
                 seen_urls.add(e["url"])
-                out.append((e, text if is_var else None))
+                out.append(e)
     return out[:k + 2]
 
 
+_DATE_RANGE = re.compile(r"Del\s+(\d{1,2})\s+\S+\s*\((\w+)\)\s*(\d{4})\s+al\s+(\d{1,2})\s+\S+\s*\((\w+)\)\s*(\d{4})")
+
+
 def parse_atra_dates(text):
-    """'Del 27 dic. (diciembre) 2026 al 7 feb. (febrero) 2027' -> ('2026-12-27', '2027-02-07'); una sola fecha -> la misma dos veces."""
-    i = text.find("Fechas")
-    seg = text[i:i + 300] if i >= 0 else text[:2000]
-    ds = []
-    for d, mon, y in re.findall(r"(\d{1,2})\s+\S+\s*\((\w+)\)\s*(\d{4})", seg):
-        if mon.lower() in ES_MONTHS:
-            ds.append(f"{int(y):04d}-{ES_MONTHS[mon.lower()]:02d}-{int(d):02d}")
-    return (min(ds), max(ds)) if ds else ("", "")
+    """'Del 27 dic. (diciembre) 2026 al 7 feb. (febrero) 2027' -> ('2026-12-27', '2027-02-07'); sin fechas -> ('', '')."""
+    m = _DATE_RANGE.search(text)
+    if m and m.group(2).lower() in ES_MONTHS and m.group(5).lower() in ES_MONTHS:
+        a = f"{int(m.group(3)):04d}-{ES_MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+        b = f"{int(m.group(6)):04d}-{ES_MONTHS[m.group(5).lower()]:02d}-{int(m.group(4)):02d}"
+        return (min(a, b), max(a, b))
+    return ("", "")
 
 
 def parse_atra_page(h1, venue, text):
-    m = re.search(r"(\d{1,2}[.,]\d{1,2})\s*Opiniones", text)
-    if not m:
+    """Nota (sobre 10) y número de opiniones de una ficha de Atrápalo ('Extraordinario 9.39 Opiniones', 'Ver las 9 opiniones')."""
+    score = None
+    for m in re.finditer(r"(?<![\d.,])(\d{1,2}(?:[.,]\d{1,2})?)\s*Opiniones", text):
+        v = float(m.group(1).replace(",", "."))
+        if 0 < v <= 10:
+            score = v
+            break
+    if score is None:
         return None
     c = re.search(r"Ver las (\d[\d.]*) opiniones", text) or re.search(r"(\d[\d.]*)\s+opiniones", text)
     start, end = parse_atra_dates(text)
     return {"h1": h1.strip(), "venue": venue.strip(), "start": start, "end": end,
-            "score": round(float(m.group(1).replace(",", ".")), 1),
-            "count": int(re.sub(r"\D", "", c.group(1))) if c else 0}
+            "score": round(score, 1), "count": int(re.sub(r"\D", "", c.group(1))) if c else 0}
 
 
-def atra_verify(item, pg, variant=None):
-    """¿La ficha de Atrápalo es el mismo evento? Título + sala + fechas (si la ficha las da).
-    Si el encaje es solo con la parte principal del título (variante), la sala tiene que coincidir sí o sí."""
+def atra_verify(item, pg, why=None):
+    """¿La ficha de Atrápalo es el mismo evento? Se comparan palabras (sin signos de puntuación), sala y fechas.
+    - Sala conocida en ambas y distinta, o fechas que no se solapan -> otra producción, se rechaza.
+    - Mismas palabras en el título -> se acepta (con la sala confirmada, sin marca ≈).
+    - Título parecido o solo la parte principal ('Pegados' / 'Pegados - Un musical diferente'): hace falta la sala confirmada.
+    Devuelve 'exact', 'approx' o None; si why es una lista, añade el motivo del rechazo."""
+    def no(msg):
+        if why is not None:
+            why.append(msg)
+        return None
+
     vok = venue_ok(norm(item.get("venue", "")), norm(pg.get("venue", "")))
     if vok is False:
-        return None
-    if variant:
-        if vok is not True:
-            return None
-        s, e = item.get("start", ""), item.get("end", "")
-        if pg.get("start") and s and e and (pg["start"] > e or pg["end"] < s):
-            return None
-        return "approx" if title_kind(norm(variant), norm(pg.get("h1", "")), vok) == "exact" else None
+        return no(f"sala distinta ({item.get('venue', '')} ≠ {pg.get('venue', '')})")
     s, e = item.get("start", ""), item.get("end", "")
-    if pg.get("start") and s and e and (pg["start"] > e or pg["end"] < s):
-        return None  # otras fechas: otra producción
+    if pg.get("start") and s and e and (pg["start"][:10] > e[:10] or pg["end"][:10] < s[:10]):
+        return no(f"fechas distintas (ficha {pg['start']}…{pg['end']}, evento {s[:10]}…{e[:10]})")
     tk = title_kind(norm(item["title"]), norm(pg.get("h1", "")), vok)
-    if tk is None:
-        return None
-    if vok is None and tk != "exact":
-        return None  # sin sala que confirme, el título tiene que ser idéntico
-    return "approx" if (tk == "approx" or vok is None) else "exact"
+    if tk is not None:
+        if vok is None and tk != "exact":
+            return no("el título solo se parece y la ficha no da la sala")
+        return "approx" if (tk == "approx" or vok is None) else "exact"
+    if vok is True:  # parte principal de uno u otro título ('Pegados' / 'Pegados - Un musical diferente')
+        for ta, _ in title_variants(item["title"]):
+            for tb, _ in title_variants(pg.get("h1", "")):
+                if title_kind(norm(ta), norm(tb), True):
+                    return "approx"
+    return no("el título no coincide")
+
+
+# Lectura de la ficha por HTTP normal (rápida): título (h1), sala y texto de la página
+class _AtraHTML(HTMLParser):
+    SKIP = {"script", "style", "noscript", "template", "svg"}
+
+    def __init__(self):
+        super().__init__()
+        self.skip, self.parts, self.h1, self.in_h1 = 0, [], [], False
+        self.venue, self._in_venue, self._vbuf = None, False, []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+        elif tag == "h1":
+            self.in_h1 = True
+        elif tag == "a" and self.venue is None:
+            href = dict(attrs).get("href") or ""
+            if re.search(r"/entradas/[^?#]*_l\d+/?$", href):
+                self._in_venue, self._vbuf = True, []
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.skip:
+            self.skip -= 1
+        elif tag == "h1":
+            self.in_h1 = False
+        elif tag == "a" and self._in_venue:
+            self._in_venue = False
+            v = " ".join(self._vbuf).strip()
+            if v:
+                self.venue = v
+
+    def handle_data(self, d):
+        if self.skip:
+            return
+        d = d.strip()
+        if not d:
+            return
+        self.parts.append(d)
+        if self.in_h1:
+            self.h1.append(d)
+        if self._in_venue:
+            self._vbuf.append(d)
+
+
+def parse_atra_html(html):
+    p = _AtraHTML()
+    p.feed(html)
+    h1 = " ".join(p.h1).strip()
+    venue = p.venue or ""
+    if not venue and h1:  # sin enlace a la sala: el texto que sigue al título ('Gran Teatro Pavón, Madrid, (ver mapa)')
+        for i, t in enumerate(p.parts[:-1]):
+            if t == h1:
+                venue = re.split(r",\s*", p.parts[i + 1])[0]
+                break
+    return {"h1": h1, "venue": venue, "text": "\n".join(p.parts)}
+
+
+def fetch_atra_http(url):
+    return parse_atra_html(http_get(url, timeout=20))
+
+
+ATRA_V = 2          # versión de la lógica de cruce: al subirla, se vuelven a evaluar los eventos sin ficha
+ATRA_BUDGET_S = 170         # segundos por ejecución programada; lo que falte se completa en las siguientes
+ATRA_BUDGET_MANUAL_S = 360  # y en las ejecuciones manuales
+ATRA_DIAG = {}      # href -> motivos por los que no se enlazó (se vuelcan en debug/matches.txt)
+
+
+def _fresh(c, days):
+    return bool(c) and c.get("v") == ATRA_V and NOW - datetime.fromisoformat(c["at"]) < timedelta(days=days)
 
 
 def update_atrapalo_events(page, data, found, listing):
-    """Para los eventos que no salen en los listados de Atrápalo, busca su ficha en el catálogo y la verifica."""
+    """Para los eventos que no salen en los listados de Atrápalo, busca su ficha en el catálogo (sitemap) y la verifica
+    por palabras del título, sala y fechas. Las fichas se leen por HTTP en paralelo (y con el navegador si la web las bloquea)."""
+    from concurrent.futures import ThreadPoolExecutor
     ev_cache = data.setdefault("atra_ev", {})
     pg_cache = data.setdefault("atra_pages", {})
     todo = []
@@ -768,7 +873,7 @@ def update_atrapalo_events(page, data, found, listing):
         if best_match(it["title"], it.get("venue", ""), listing)[0]:
             continue
         c = ev_cache.get(href)
-        if c and NOW - datetime.fromisoformat(c["at"]) < timedelta(days=7 if c.get("entry") else 2):
+        if _fresh(c, 7 if c and c.get("entry") else 2):
             continue
         todo.append((href, it))
     if not todo:
@@ -778,43 +883,92 @@ def update_atrapalo_events(page, data, found, listing):
     for e in catalog:
         for t in set(e["n"].split()) - GENERIC_TITLE:
             index.setdefault(t, []).append(e)
-    print(f"{len(catalog)} fichas en el catálogo de Atrápalo; buscando {len(todo)} eventos sin nota")
-    t0, fetched = time.time(), 0
-    for href, it in todo:
-        entry = None
-        for cand, variant in atra_candidates(it["title"], index):
-            pg = pg_cache.get(cand["url"])
-            if not pg or NOW - datetime.fromisoformat(pg["at"]) > timedelta(days=7):
-                if time.time() - t0 > ATRA_BUDGET_S:
-                    break
-                try:
-                    page.goto(cand["url"], wait_until="domcontentloaded", timeout=30000)
-                    page.wait_for_timeout(700)
-                    raw = page.evaluate("""() => {
-                        const h = document.querySelector('h1');
-                        const l = document.querySelector('a[href*="/entradas/"][href*="_l"]');
-                        return {h1: h ? h.textContent : '', venue: l ? l.textContent : '', text: document.body.innerText};
-                    }""")
-                    parsed = parse_atra_page(raw["h1"], raw["venue"], raw["text"])
-                    pg = {"at": NOW.isoformat(), "ok": bool(parsed), **(parsed or {})}
-                except Exception as e:
-                    print(f"AVISO: no se pudo leer {cand['url']}: {str(e)[:80]}", file=sys.stderr)
+    cands = {href: atra_candidates(it["title"], index) for href, it in todo}
+    print(f"{len(catalog)} fichas en el catálogo de Atrápalo; {len(todo)} eventos por enlazar "
+          f"({sum(1 for v in cands.values() if v)} con candidatas)")
+
+    def pg_ok(u):
+        pg = pg_cache.get(u)
+        if not pg or pg.get("v") != ATRA_V:
+            return False
+        return NOW - datetime.fromisoformat(pg["at"]) < timedelta(hours=6 if pg.get("err") else 7 * 24)
+
+    urls, seen_u = [], set()
+    for href, _ in todo:
+        for e in cands[href]:
+            if e["url"] not in seen_u and not pg_ok(e["url"]):
+                seen_u.add(e["url"])
+                urls.append(e["url"])
+    budget = ATRA_BUDGET_MANUAL_S if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" else ATRA_BUDGET_S
+    t0, fetched, failed = time.time(), 0, []
+
+    def work(u):
+        if time.time() - t0 > budget:
+            return u, "skip"
+        try:
+            raw = fetch_atra_http(u)
+            time.sleep(0.5)
+            return u, raw
+        except Exception:
+            return u, None
+
+    def store(u, raw):
+        parsed = parse_atra_page(raw["h1"], raw["venue"], raw["text"])
+        pg_cache[u] = {"v": ATRA_V, "at": NOW.isoformat(), "ok": bool(parsed), **(parsed or {})}
+
+    if urls:
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            for u, raw in ex.map(work, urls):
+                if raw == "skip":
                     continue
-                pg_cache[cand["url"]] = pg
+                if not raw or not raw.get("h1"):
+                    failed.append(u)
+                    continue
+                store(u, raw)
                 fetched += 1
-                time.sleep(0.6)
-            if pg.get("ok"):
-                kind = atra_verify(it, pg, variant)
-                if kind:
-                    entry = {"title": pg["h1"], "score": pg["score"], "count": pg["count"], "url": cand["url"], "approx": kind == "approx"}
-                    break
-        if time.time() - t0 > ATRA_BUDGET_S and not entry:
-            continue  # sin tiempo: se reintenta en la próxima ejecución
-        ev_cache[href] = {"at": NOW.isoformat(), "entry": entry}
-    print(f"{fetched} fichas de Atrápalo leídas; {sum(1 for h, _ in todo if (ev_cache.get(h) or {}).get('entry'))} eventos enlazados")
-
-
-ATRA_BUDGET_S = 180
+        for u in failed[:40]:  # si la web bloquea las lecturas simples, se prueba con el navegador
+            if time.time() - t0 > budget:
+                break
+            try:
+                page.goto(u, wait_until="domcontentloaded", timeout=30000)
+                page.wait_for_timeout(700)
+                raw = parse_atra_html(page.content())
+                if raw.get("h1"):
+                    store(u, raw)
+                    fetched += 1
+                    continue
+            except Exception as e:
+                print(f"AVISO: no se pudo leer {u}: {str(e)[:80]}", file=sys.stderr)
+            pg_cache[u] = {"v": ATRA_V, "at": NOW.isoformat(), "ok": False, "err": True}
+            time.sleep(0.6)
+    linked = 0
+    for href, it in todo:
+        entry, why, pending = None, [], False
+        if not cands[href]:
+            why.append("ninguna ficha del catálogo de Atrápalo tiene esas palabras")
+        for e in cands[href]:
+            pg = pg_cache.get(e["url"])
+            if not pg or pg.get("v") != ATRA_V or pg.get("err"):
+                pending = True
+                why.append(f"{e['slug']}: no se pudo leer la ficha")
+                continue
+            if not pg.get("ok"):
+                why.append(f"{e['slug']}: ficha sin opiniones")
+                continue
+            w = []
+            kind = atra_verify(it, pg, w)
+            if kind:
+                entry = {"title": pg["h1"], "score": pg["score"], "count": pg["count"], "url": e["url"], "approx": kind == "approx"}
+                break
+            why.append(f"«{pg['h1']}» [{pg['venue']}]: {w[-1] if w else 'no coincide'}")
+        if entry:
+            ev_cache[href] = {"v": ATRA_V, "at": NOW.isoformat(), "entry": entry}
+            linked += 1
+        else:
+            ATRA_DIAG[href] = why
+            if not pending:  # con fichas sin leer (tiempo agotado o error) se reintenta en la próxima ejecución
+                ev_cache[href] = {"v": ATRA_V, "at": NOW.isoformat(), "entry": None}
+    print(f"{fetched} fichas de Atrápalo leídas ({len(failed)} con el navegador); {linked} eventos enlazados")
 
 
 # ---------- Revista Godot (media de críticos, sobre 5) ----------
@@ -898,7 +1052,7 @@ def film_sources(page, title):
     nt = norm(title)
     srcs, orig, year = [], "", None
     try:
-        page.goto("https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(title) + "&stype=title",
+        page.goto("https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(strip_promos(title)) + "&stype=title",
                   wait_until="domcontentloaded", timeout=30000)
         page.wait_for_timeout(800)
         if re.search(r"/film\d+\.html", page.url):  # un único resultado: FilmAffinity redirige a la ficha
@@ -1072,15 +1226,20 @@ def main():
         seen = set(data["seen"])
         new = [h for h in found if h not in seen]
         stale = not data["atrapalo_at"] or NOW - datetime.fromisoformat(data["atrapalo_at"]) > timedelta(hours=12)
+        for lst in ("atrapalo", "fever", "godot"):  # títulos guardados por ejecuciones anteriores, con la normalización actual
+            for e in data.get(lst) or []:
+                if e.get("title"):
+                    e["n"] = norm(e["title"])
         if new or stale or first_run:
             atra = scrape_atrapalo(ctx.new_page(), atra_urls)
             print(f"{len(atra)} fichas leídas en Atrápalo")
             if atra:
                 data["atrapalo"], data["atrapalo_at"] = atra, NOW.isoformat()
-            try:
-                update_atrapalo_events(ctx.new_page(), data, found, data.get("atrapalo") or [])
-            except Exception as e:
-                print(f"AVISO: catálogo de Atrápalo no disponible: {e}", file=sys.stderr)
+        try:  # en cada ejecución, hasta que no quede ningún evento pendiente de enlazar
+            update_atrapalo_events(ctx.new_page(), data, found, data.get("atrapalo") or [])
+        except Exception as e:
+            print(f"AVISO: catálogo de Atrápalo no disponible: {e}", file=sys.stderr)
+        if new or stale or first_run:
             fever = scrape_fever(ctx.new_page(), [u.strip() for u in env("FEVER_URLS", FEVER_URLS).split(",") if u.strip()])
             print(f"{len(fever)} fichas con nota leídas en Fever")
             if fever:
@@ -1186,9 +1345,12 @@ def main():
     try:  # para revisar a mano qué se ha enlazado de forma aproximada y qué eventos siguen sin nota
         DEBUG.mkdir(exist_ok=True)
         sin = [f"{i['title']} [{i.get('venue', '')}]" for i in items.values() if not i["rating"]]
+        sin_atra = [f"{i['title']} [{i.get('venue', '')}] -> " + " | ".join(ATRA_DIAG[h][:4])
+                    for h, i in items.items() if h in ATRA_DIAG and not any(x["source"] == "Atrápalo" for x in i["ratings"])]
         (DEBUG / "matches.txt").write_text(
             f"COINCIDENCIAS APROXIMADAS ({len(approx_log)})\n" + "\n".join(approx_log) +
-            f"\n\nEVENTOS SIN NOTA ({len(sin)})\n" + "\n".join(sorted(sin)), encoding="utf-8")
+            f"\n\nEVENTOS SIN NOTA ({len(sin)})\n" + "\n".join(sorted(sin)) +
+            f"\n\nPOR QUÉ NO SE ENLAZÓ CON ATRÁPALO ({len(sin_atra)})\n" + "\n".join(sorted(sin_atra)), encoding="utf-8")
     except Exception:
         pass
     data["items"] = items
