@@ -69,8 +69,7 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
   </div>
   <div class="strip" id="strip" hidden>
     <input type="date" id="date" class="dt" aria-label="Fecha" title="Obras en cartel ese día" hidden>
-    <button class="chip" id="nw" aria-pressed="false">Nuevo</button>
-    <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
+    <button class="chip" id="nw" aria-pressed="false">Nuevo</button>    <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
     <select id="sort" class="sel" aria-label="Ordenar por">
       <option value="">Ordenar por</option>
       <option value="nota">Mejor nota</option>
@@ -117,11 +116,16 @@ $('cats').addEventListener('click', e => {
   const b = e.target.closest('.cat'); if (!b) return;
   selCat = selCat === b.dataset.c ? '' : b.dataset.c; drawCats(); render();
 });
-const provs = [...new Set(DATA.items.map(i => i.province).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
+const provs = [...new Set(DATA.items.map(i => i.province).filter(Boolean))].sort((a, b) => (b === 'Madrid') - (a === 'Madrid') || a.localeCompare(b, 'es'));
 if (provs.length) { $('prov').hidden = false; $('prov').innerHTML += provs.map(p => `<option>${esc(p)}</option>`).join(''); }
 if (DATA.items.some(i => i.start)) $('date').hidden = false;
 $('date').addEventListener('change', () => { selDate = $('date').value; render(); });
 $('prov').addEventListener('change', () => { selProv = $('prov').value; render(); });
+// con datos de funciones por día: solo las obras con función ese día; si no, el periodo en cartel
+const onDate = i => (Array.isArray(i.days) && DATA.horizon && selDate <= DATA.horizon)
+  ? i.days.includes(selDate)
+  : ((!i.start || i.start <= selDate) && (!i.end || i.end >= selDate));
+if (DATA.horizon) { $('date').min = DATA.updated.slice(0, 10); $('date').max = DATA.horizon; }
 function updateBadge() {
   const n = [selCat, selProv, selDate, on('nw')].filter(Boolean).length;
   $('fbadge').hidden = !n; $('fbadge').textContent = n;
@@ -134,7 +138,7 @@ function render() {
   updateBadge();
   const q = norm($('q').value);
   const rows = DATA.items
-    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || cats(i).includes(selCat)) && (!selProv || i.province === selProv) && (!selDate || ((!i.start || i.start <= selDate) && (!i.end || i.end >= selDate))) && (!on('nw') || isNew(i)))
+    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || cats(i).includes(selCat)) && (!selProv || i.province === selProv) && (!selDate || onDate(i)) && (!on('nw') || isNew(i)))
     .sort(sorters[$('sort').value]);
   $('count').textContent = rows.length + (rows.length === 1 ? ' obra' : ' obras');
   $('list').innerHTML = rows.length ? rows.map(i => {

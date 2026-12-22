@@ -310,6 +310,8 @@ def events_to_found(events):
         listed = (ev.get("listedType") or {}).get("name") or (types[0] if types else "")
         if listed and listed not in types:
             types.insert(0, listed)
+        if types and all(norm(t).startswith("infantil") for t in types):  # solo infantil: se descarta
+            continue
         photos = ev.get("photos") or []
         image = ""
         if photos and photos[0].get("id"):
@@ -318,8 +320,10 @@ def events_to_found(events):
         key = f"{BASE}/programacion#{slug(title)}-{slug(venue)}"
         if key in found:  # misma obra repetida: unimos categorías
             found[key]["categories"] = sorted(set(found[key]["categories"]) | set(types))
+            if ev.get("id"):
+                found[key]["ids"].append(ev["id"])
             continue
-        found[key] = {"id": ev.get("id", ""), "title": title, "venue": venue, "category": listed, "categories": types,
+        found[key] = {"id": ev.get("id", ""), "ids": [ev["id"]] if ev.get("id") else [], "title": title, "venue": venue, "category": listed, "categories": types,
                       "province": province_of(enc.get("address", "")),
                       "start": (ev.get("startAt") or "")[:10], "end": (ev.get("endAt") or "")[:10],
                       "image": image, "text": f"{title} {venue} {listed}"[:300]}
@@ -328,6 +332,70 @@ def events_to_found(events):
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()).strip("-")
+
+
+EVENTS_REQ = {}  # url y cabeceras de la petición de obras que hace la propia web
+
+
+def fetch_days(ctx, total_ids, horizon=60, budget=150):
+    """Pregunta a la API de Abonoteatro (con el filtro de fecha de su propia web) qué obras
+    tienen función cada día de los próximos días. Devuelve ({id: [fechas]}, última_fecha_cubierta)."""
+    if not EVENTS_REQ:
+        return None, None
+    base = EVENTS_REQ["url"].split("?")[0]
+    hdr = {k: v for k, v in EVENTS_REQ["headers"].items()
+           if k.lower() not in ("host", "content-length", "connection", "accept-encoding", "cookie")}
+    log = []
+
+    def collect(extra):
+        ids = set()
+        for pg in range(1, 15):
+            r = ctx.request.get(base, params={"page": pg, "itemsPerPage": 36, **extra}, headers=hdr, timeout=15000)
+            if not r.ok:
+                raise RuntimeError(f"HTTP {r.status}")
+            items = r.json().get("items") or []
+            ids |= {e.get("id") for e in items if e.get("id")}
+            if len(items) < 36:
+                break
+        return ids
+
+    variants = [lambda d: {"sessionDate": d}, lambda d: {"search[sessionDate]": d},
+                lambda d: {"sessionDate": d + "T00:00:00+00:00"},
+                lambda d: {"search[sessionDate][after]": d, "search[sessionDate][before]": d}]
+    test = (NOW + timedelta(days=3)).strftime("%Y-%m-%d")
+    mk = None
+    for i, v in enumerate(variants):
+        try:
+            got = collect(v(test))
+            log.append(f"variante {i}: {len(got)} obras el {test} (de {len(total_ids)} en total)")
+            if 0 < len(got) < 0.9 * len(total_ids):
+                mk = v
+                break
+        except Exception as e:
+            log.append(f"variante {i}: error {str(e)[:100]}")
+    DEBUG.mkdir(exist_ok=True)
+    if not mk:
+        (DEBUG / "days.txt").write_text("\n".join(log + ["NO se encontró cómo filtrar por fecha"]), encoding="utf-8")
+        print("AVISO: no pude consultar las funciones por día (ver debug/days.txt)", file=sys.stderr)
+        return None, None
+    days, last, t0 = {}, None, time.time()
+    for n in range(horizon):
+        if time.time() - t0 > budget:
+            log.append(f"presupuesto de tiempo agotado tras {n} días")
+            break
+        d = (NOW + timedelta(days=n)).strftime("%Y-%m-%d")
+        try:
+            for i in collect(mk(d)):
+                days.setdefault(i, []).append(d)
+            last = d
+        except Exception as e:
+            log.append(f"{d}: error {str(e)[:100]}")
+            break
+        time.sleep(0.1)
+    log.append(f"cubiertos hasta {last}; obras con función en ese periodo: {len(days)}")
+    (DEBUG / "days.txt").write_text("\n".join(log), encoding="utf-8")
+    print("\n".join(log[-2:]))
+    return days, last
 
 
 EVENT_TPL = ""  # plantilla de la ficha de una obra, p. ej. https://…/algo/{id}
@@ -379,6 +447,8 @@ def scrape_abono(page, listing_url):
         try:
             if "json" in (resp.headers.get("content-type") or "") and "abonoteatro" in resp.url:
                 if "/api/web/events?" in resp.url and "page=" in resp.url:
+                    if not EVENTS_REQ:  # guardamos cómo pide la web los datos (cabeceras incluidas)
+                        EVENTS_REQ.update({"url": resp.url, "headers": dict(resp.request.headers)})
                     for ev in (resp.json().get("items") or []):
                         events[ev.get("id") or len(events)] = ev
                 elif len(api) < 60:
@@ -412,6 +482,8 @@ def scrape_abono(page, listing_url):
     for it in page.evaluate(SCRAPE_JS, CATEGORIES):
         title = re.sub(r"\s+", " ", it["title"]).strip()[:120]
         venue = re.sub(r"\s+", " ", it["venue"]).strip()[:80]
+        if norm(it.get("category", "")).startswith("infantil"):
+            continue
         # Abonoteatro no da enlace propio a cada obra: usamos una clave estable y enlazamos a la programación
         key = f"{BASE}/programacion#{slug(title)}-{slug(venue)}"
         image = re.sub(r"([?&]w=)\d+", r"\g<1>384", it.get("image", ""))
@@ -473,7 +545,7 @@ def build_page(data, pages_url):
         data["items"].values(),
         key=lambda i: (-(i["rating"]["score"] if i.get("rating") else -1), i["title"].lower()),
     )
-    payload = {"updated": NOW.isoformat(), "items": items}
+    payload = {"updated": NOW.isoformat(), "items": items, "horizon": data.get("horizon") or ""}
     html = TEMPLATE.read_text(encoding="utf-8").replace("__DATA__", json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c"))
     DOCS.mkdir(exist_ok=True)
     (DOCS / "index.html").write_text(html, encoding="utf-8")
@@ -508,6 +580,15 @@ def main():
             print(f"{len(atra)} fichas leídas en Atrápalo")
             if atra:
                 data["atrapalo"], data["atrapalo_at"] = atra, NOW.isoformat()
+        days_stale = not data.get("days_at") or NOW - datetime.fromisoformat(data["days_at"]) > timedelta(hours=6)
+        if new or days_stale or first_run:
+            try:
+                all_ids = {i for it in found.values() for i in it.get("ids", [])}
+                days, last = fetch_days(ctx, all_ids)
+                if days is not None:
+                    data["days"], data["horizon"], data["days_at"] = days, last, NOW.isoformat()
+            except Exception as e:  # sin este dato el filtro de fecha usa el periodo en cartel
+                print(f"AVISO: funciones por día no disponibles: {e}", file=sys.stderr)
         browser.close()
 
     slugs_norm = {}
@@ -522,10 +603,19 @@ def main():
     if EVENT_TPL:
         data["event_tpl"] = EVENT_TPL
     tpl = EVENT_TPL or data.get("event_tpl", "")
+    # Una sola vez: las obras que ya existían antes de este cambio dejan de contar como "nuevas"
+    baseline = not data.get("baseline_done")
+    old_known = set(data["seen"])
+    day_map, has_days = data.get("days") or {}, bool(data.get("days_at"))
     items = {}
     for href, it in found.items():
         old = data["items"].get(href, {})
+        first_seen = old.get("first_seen", NOW.isoformat())
+        if baseline and href in old_known:
+            first_seen = "2026-01-01T00:00:00+00:00"
+        dd = sorted({d for i in it.get("ids", []) for d in day_map.get(i, [])}) if has_days else None
         items[href] = {
+            "days": dd,
             "href": href,
             "url": tpl.replace("{id}", it["id"]) if tpl and it.get("id") else "",
             "title": it["title"],
@@ -537,7 +627,7 @@ def main():
             "end": it.get("end", ""),
             "venue": it.get("venue", ""),
             "image": it.get("image", ""),
-            "first_seen": old.get("first_seen", NOW.isoformat()),
+            "first_seen": first_seen,
             "rating": None,
         }
         srcs = []
@@ -551,6 +641,7 @@ def main():
         items[href]["ratings"] = srcs
         items[href]["rating"] = combine(srcs) if srcs else None
     data["items"] = items
+    data["baseline_done"] = True
     data["seen"] = sorted(seen | set(found))
 
     # avisos
