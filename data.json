@@ -9376,28 +9376,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#scrooge-y-los-fantasmas-de-la-navidad-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#scrooge-y-los-fantasmas-de-la-navidad-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a1fb6c-bf0e-7188-a0c7-f66539598830",
-   "title": "Scrooge Y Los Fantasmas De La Navidad",
-   "text": "Scrooge Y Los Fantasmas De La Navidad Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-23",
-   "end": "2026-12-23",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1fb6c-bef3-70ad-804f-b33f533b0438%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-22",
@@ -9605,6 +9583,28 @@
      "url": "https://www.imdb.com/title/tt35511966/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#scrooge-y-los-fantasmas-de-la-navidad-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#scrooge-y-los-fantasmas-de-la-navidad-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a1fb6c-bf0e-7188-a0c7-f66539598830",
+   "title": "Scrooge Y Los Fantasmas De La Navidad",
+   "text": "Scrooge Y Los Fantasmas De La Navidad Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-23",
+   "end": "2026-12-23",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1fb6c-bef3-70ad-804f-b33f533b0438%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#ratones-al-ataque-operacion-navidad-mk2-palacio-de-hielo": {
    "days": [
