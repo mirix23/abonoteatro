@@ -17,6 +17,7 @@ TEMPLATE = Path("page_template.html")
 IGNORE = re.compile(r"/(auth|faq|consultas|incidencias|comprar|regala|logout|perfil|cuenta)|^(mailto|tel):", re.I)
 NOISE = {"el", "la", "los", "las", "de", "del", "y", "un", "una", "en", "madrid", "musical", "temporada", "show", "obra"}
 NOW = datetime.now(timezone.utc)
+PAGE = None
 
 
 # ---------- utilidades ----------
@@ -77,7 +78,11 @@ def login(page):
     page.wait_for_load_state("networkidle")
     page.wait_for_timeout(2000)
     if "/auth/login" in page.url:
-        raise RuntimeError("No se pudo iniciar sesión (¿usuario/contraseña correctos?)")
+        try:
+            txt = page.inner_text("body").replace("\n", " | ")[:400]
+        except Exception:
+            txt = ""
+        raise RuntimeError(f"No se pudo iniciar sesión (¿usuario/contraseña correctos?). URL={page.url}. Texto en pantalla: {txt}")
 
 
 def scrape_abono(page, listing_url):
@@ -177,6 +182,8 @@ def main():
         browser = p.chromium.launch(channel="chrome", headless=True)
         ctx = browser.new_context(locale="es-ES")
         page = ctx.new_page()
+        global PAGE
+        PAGE = page
         login(page)
         found = scrape_abono(page, listing)
         print(f"{len(found)} ofertas detectadas")
@@ -230,4 +237,13 @@ if __name__ == "__main__":
         main()
     except Exception as e:
         print(f"ERROR: {e}", file=sys.stderr)
+        try:  # captura de lo que veía el robot, para diagnosticar
+            DEBUG.mkdir(exist_ok=True)
+            if PAGE is not None:
+                print(f"URL final: {PAGE.url}", file=sys.stderr)
+                PAGE.screenshot(path=str(DEBUG / "error.png"), full_page=True)
+                (DEBUG / "error.html").write_text(PAGE.content(), encoding="utf-8")
+            (DEBUG / "error.txt").write_text(str(e), encoding="utf-8")
+        except Exception:
+            (DEBUG / "error.txt").write_text(str(e), encoding="utf-8")
         sys.exit(1)
