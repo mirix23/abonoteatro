@@ -408,8 +408,20 @@
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11040-71f3-736d-a3ab-fda7cbc8044b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 9.4,
+    "count": 25,
+    "url": "https://feverup.com/m/254068"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.4,
+     "count": 25,
+     "url": "https://feverup.com/m/254068",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio": {
    "days": [
@@ -3327,36 +3339,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
-   "title": "Sweet Space Museum – Diciembre",
-   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-02",
-   "end": "2026-12-31",
-   "venue": "Sweet Space Museum",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
    "days": [
     "2026-12-22",
@@ -3389,6 +3371,36 @@
    "end": "2027-01-10",
    "venue": "Museo de la Felicidad",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
+   "title": "Sweet Space Museum – Diciembre",
+   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-02",
+   "end": "2026-12-31",
+   "venue": "Sweet Space Museum",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4696,19 +4708,8 @@
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6af-b4ca-700e-b725-9c5eb8688730%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 2,
-    "url": "https://teatromadrid.com/espectaculo/milf-mujer-inteligente-libre-y-feliz"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 2,
-     "url": "https://teatromadrid.com/espectaculo/milf-mujer-inteligente-libre-y-feliz"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
    "days": [
@@ -4732,8 +4733,19 @@
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 2,
+    "url": "https://teatromadrid.com/espectaculo/adulto-en-practicas"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 2,
+     "url": "https://teatromadrid.com/espectaculo/adulto-en-practicas"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla": {
    "days": [
@@ -9012,8 +9024,19 @@
    "venue": "Mk2 Cine Paz (Eventos)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a284de-882b-733b-93f4-937ac8f4305d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 7.4,
+    "count": 16015,
+    "url": "https://www.imdb.com/title/tt35410859/"
+   },
+   "ratings": [
+    {
+     "source": "IMDb",
+     "score": 7.4,
+     "count": 16015,
+     "url": "https://www.imdb.com/title/tt35410859/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#preestreno-exclusivo-fjord-vose-cines-mk2-palacio-hielo-eventos": {
    "days": [
@@ -9033,8 +9056,19 @@
    "venue": "Cines Mk2 Palacio Hielo Eventos",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a284e2-38f4-7168-974b-562ceae1207f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 7.4,
+    "count": 16015,
+    "url": "https://www.imdb.com/title/tt35410859/"
+   },
+   "ratings": [
+    {
+     "source": "IMDb",
+     "score": 7.4,
+     "count": 16015,
+     "url": "https://www.imdb.com/title/tt35410859/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#nuevas-miradas-de-cine-asiatico-mk2-cine-paz-eventos": {
    "days": [
@@ -9075,33 +9109,19 @@
    "venue": "Mk2 Cine Paz (Eventos)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a288ae-7a40-72a1-a386-77d3d78d0c00%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
-   "title": "El Director",
-   "text": "El Director Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 7.4,
+    "count": 16015,
+    "url": "https://www.imdb.com/title/tt35410859/"
+   },
+   "ratings": [
+    {
+     "source": "IMDb",
+     "score": 7.4,
+     "count": 16015,
+     "url": "https://www.imdb.com/title/tt35410859/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#fatherland-mk2-palacio-de-hielo": {
    "days": [
@@ -9175,6 +9195,31 @@
    "end": "2026-12-31",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
+   "title": "El Director",
+   "text": "El Director Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9525,7 +9570,7 @@
    "score": 9.5,
    "count": 3105,
    "url": "https://www.atrapalo.com/entradas/1-2-3-magia-javi-rufo_e4951235/",
-   "n": "magia javi rufo"
+   "n": "1 2 3 magia javi rufo"
   },
   {
    "title": "Un Dios Salvaje",
@@ -9560,14 +9605,14 @@
    "score": 9,
    "count": 696,
    "url": "https://www.atrapalo.com/entradas/cupido-debe-morir-el-monologo-del-des-amor-en-gran-via-diego-dano_e4912420/",
-   "n": "cupido debe morir monologo des amor gran via diego dano"
+   "n": "cupido debe morir monologo amor gran via diego dano"
   },
   {
    "title": "Los 40: con lo que yo he sido - Patxi Zubeldia en Madrid",
    "score": 9.4,
    "count": 218,
    "url": "https://www.atrapalo.com/entradas/los-40-con-lo-que-yo-he-sido-patxi-zubeldia-en-madrid_e4917483/",
-   "n": "con lo que yo he sido patxi zubeldia"
+   "n": "40 con lo que yo he sido patxi zubeldia"
   },
   {
    "title": "Salta Conmigo, el show musical",
@@ -9581,7 +9626,7 @@
    "score": 9.8,
    "count": 1402,
    "url": "https://www.atrapalo.com/entradas/cluedo-1860-el-golem_e4928226/",
-   "n": "cluedo golem"
+   "n": "cluedo 1860 golem"
   },
   {
    "title": "El Zorro, el musical",
@@ -9609,7 +9654,7 @@
    "score": 9.3,
    "count": 215,
    "url": "https://www.atrapalo.com/entradas/hangar-52-el-mago-yunke_e4956704/",
-   "n": "hangar mago yunke"
+   "n": "hangar 52 mago yunke"
   },
   {
    "title": "El Rey León",
@@ -9637,14 +9682,14 @@
    "score": 8.5,
    "count": 21,
    "url": "https://www.atrapalo.com/entradas/the-island-of-neverland-en-madrid_e4952747/",
-   "n": "the island of neverland"
+   "n": "island of neverland"
   },
   {
    "title": "Cluedo 1910: Asesinato en la Mansión Northampton",
    "score": 9.6,
    "count": 4066,
    "url": "https://www.atrapalo.com/entradas/cluedo-1910-asesinato-en-la-mansion-northampton_e4827460/",
-   "n": "cluedo asesinato mansion northampton"
+   "n": "cluedo 1910 asesinato mansion northampton"
   }
  ],
  "atrapalo_at": "2026-12-22T14:49:50.617971+00:00",
@@ -12710,7 +12755,7 @@
    "score": 8,
    "count": 495,
    "url": "https://feverup.com/m/369296",
-   "n": "the jury experience muerte por ia",
+   "n": "jury experience muerte por ia",
    "nv": "palacio prensa"
   },
   {
@@ -12726,7 +12771,7 @@
    "score": 7.4,
    "count": 1299,
    "url": "https://feverup.com/m/382226",
-   "n": "the jury experience travesia mortal",
+   "n": "jury experience travesia mortal",
    "nv": "palacio prensa"
   },
   {
@@ -12734,7 +12779,7 @@
    "score": 8.2,
    "count": 83,
    "url": "https://feverup.com/m/730883",
-   "n": "the jury experience angel muerte piedad o asesinato",
+   "n": "jury experience angel muerte piedad o asesinato",
    "nv": "palacio prensa"
   },
   {
@@ -12766,7 +12811,7 @@
    "score": 9.4,
    "count": 563,
    "url": "https://feverup.com/m/741069",
-   "n": "the island of neverland",
+   "n": "island of neverland",
    "nv": "espacio delicias"
   },
   {
@@ -12886,7 +12931,7 @@
    "score": 9.8,
    "count": 30,
    "url": "https://feverup.com/m/478504",
-   "n": "magilocuras",
+   "n": "magilocuras 3 0",
    "nv": "sala houdini"
   },
   {
@@ -12918,7 +12963,7 @@
    "score": 9.2,
    "count": 17,
    "url": "https://feverup.com/m/176590",
-   "n": "tablao flamenco bebida bienvenida",
+   "n": "tablao flamenco 1911 1 bebida bienvenida",
    "nv": "tablao flamenco"
   },
   {
@@ -13046,7 +13091,7 @@
    "score": 9.4,
    "count": 25,
    "url": "https://feverup.com/m/254068",
-   "n": "dalmatas gran teatro caixabank principe pio",
+   "n": "101 dalmatas gran teatro caixabank principe pio",
    "nv": "gran teatro caixabank principe pio"
   },
   {
@@ -13198,7 +13243,7 @@
    "score": 9.0,
    "count": 1157,
    "url": "https://feverup.com/m/91959",
-   "n": "drag saturdays lola brunch bingo drag queens",
+   "n": "drag saturdays lola 09 brunch bingo drag queens",
    "nv": "lola"
   },
   {
@@ -13382,7 +13427,7 @@
    "score": 8.8,
    "count": 4366,
    "url": "https://feverup.com/m/708013",
-   "n": "formula lenovo gran premio espana",
+   "n": "formula 1 lenovo gran premio espana",
    "nv": "madring"
   },
   {
@@ -13430,7 +13475,7 @@
    "score": 9.2,
    "count": 41,
    "url": "https://feverup.com/m/180990",
-   "n": "con lo que yo he sido",
+   "n": "40 con lo que yo he sido",
    "nv": "soho club"
   },
   {
@@ -13462,7 +13507,7 @@
    "score": 6.8,
    "count": 14,
    "url": "https://feverup.com/m/321509",
-   "n": "noche comicas pub parada",
+   "n": "noche comicas pub parada 42",
    "nv": "pub parada"
   },
   {
@@ -13478,7 +13523,7 @@
    "score": 9.4,
    "count": 426,
    "url": "https://feverup.com/m/778825",
-   "n": "subsonico junio",
+   "n": "subsonico 18 19 junio",
    "nv": "auditorio miguel rios rivas vaciamadrid"
   },
   {
@@ -13486,7 +13531,7 @@
    "score": 9.0,
    "count": 1387,
    "url": "https://feverup.com/m/600820",
-   "n": "museo legends the home of football",
+   "n": "museo legends home of football",
    "nv": "legends the home of football"
   },
   {
@@ -13502,7 +13547,7 @@
    "score": 10,
    "count": 7,
    "url": "https://feverup.com/m/663955",
-   "n": "fantasia bebes",
+   "n": "fantasia",
    "nv": "escalera jacob"
   },
   {
@@ -13630,7 +13675,7 @@
    "score": 8.8,
    "count": 7,
    "url": "https://feverup.com/m/786563",
-   "n": "numen hipnotismo",
+   "n": "numen",
    "nv": "teatro farandula"
   },
   {
@@ -13889,7 +13934,7 @@
    "score": 7.8,
    "count": 17,
    "url": "https://revistagodot.com/valoraciones-obras-de-teatro/",
-   "n": "the book of mormon"
+   "n": "book of mormon"
   },
   {
    "title": "Vendrán los alienígenas y tendrán tus ojos",
@@ -13959,7 +14004,7 @@
    "score": 7.7,
    "count": 6,
    "url": "https://revistagodot.com/valoraciones-obras-de-teatro/",
-   "n": "rosa"
+   "n": "rosa 14"
   },
   {
    "title": "Leyendas nuevas de Zorrilla",
@@ -14127,7 +14172,7 @@
    "score": 7.3,
    "count": 9,
    "url": "https://revistagodot.com/valoraciones-obras-de-teatro/",
-   "n": ""
+   "n": "666"
   },
   {
    "title": "Contra Ana",
@@ -14435,7 +14480,7 @@
    "score": 6.8,
    "count": 5,
    "url": "https://revistagodot.com/valoraciones-obras-de-teatro/",
-   "n": "historia espana minutos"
+   "n": "historia espana 70 minutos"
   },
   {
    "title": "Saúl y la noche",
@@ -14708,7 +14753,7 @@
    "score": 5.8,
    "count": 6,
    "url": "https://revistagodot.com/valoraciones-obras-de-teatro/",
-   "n": "the island of neverland"
+   "n": "island of neverland"
   },
   {
    "title": "No soy tu gitana",
@@ -14991,6 +15036,39 @@
    "year": null,
    "title": "Talento Para Matar",
    "imdb_at": "2026-12-22T14:49:50.617971+00:00"
+  },
+  "2001 odisea espacio": {
+   "at": "2026-12-22T15:33:09.878456+00:00",
+   "srcs": [],
+   "orig": "",
+   "year": null,
+   "title": "2001: Una Odisea Del Espacio (V.O.S.E.)",
+   "imdb_at": "2026-12-22T15:33:09.878456+00:00"
+  },
+  "misterioso asesinato manhattan": {
+   "at": "2026-12-22T15:33:09.878456+00:00",
+   "srcs": [],
+   "orig": "",
+   "year": null,
+   "title": "Misterioso Asesinato En Manhattan (V.O.S.E.)",
+   "imdb_at": "2026-12-22T15:33:09.878456+00:00"
+  },
+  "fjord": {
+   "at": "2026-12-22T15:33:09.878456+00:00",
+   "srcs": [
+    {
+     "source": "IMDb",
+     "score": 7.4,
+     "count": 16015,
+     "url": "https://www.imdb.com/title/tt35410859/"
+    }
+   ],
+   "orig": "",
+   "year": null,
+   "title": "Preestreno exclusivo: FJORD (VOSE)",
+   "imdb_at": "2026-12-22T15:33:09.878456+00:00"
   }
- }
+ },
+ "atra_ev": {},
+ "atra_pages": {}
 }
