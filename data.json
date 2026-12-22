@@ -1329,32 +1329,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#el-reencuentro-teatro-de-las-aguas": {
-   "days": [
-    "2026-12-22",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-15",
-    "2027-01-26",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-reencuentro-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-f6f4-700b-b24a-2e8f55bde83b",
-   "title": "El Reencuentro",
-   "text": "El Reencuentro Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2023-03-02",
-   "end": "2027-01-27",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eff61-2e4a-721a-b15d-0266d9723c8a%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
    "days": [
     "2026-12-22",
@@ -2478,6 +2452,32 @@
      "url": "https://revistagodot.com/valoraciones-obras-de-teatro/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#el-reencuentro-teatro-de-las-aguas": {
+   "days": [
+    "2026-12-22",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-15",
+    "2027-01-26",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-reencuentro-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-f6f4-700b-b24a-2e8f55bde83b",
+   "title": "El Reencuentro",
+   "text": "El Reencuentro Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2023-03-02",
+   "end": "2027-01-27",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eff61-2e4a-721a-b15d-0266d9723c8a%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#impro-impar-show-axel-hotel-madrid": {
    "days": [
@@ -3980,6 +3980,52 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
+   "title": "Hechizos Open Mic",
+   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-25",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
    "days": [
     "2026-12-22",
@@ -4030,76 +4076,6 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
-   "days": [
-    "2026-12-22",
-    "2026-12-27",
-    "2027-01-04",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a158ff-880d-705a-aa70-d54eaff57b08",
-   "title": "Valiente Hijo",
-   "text": "Valiente Hijo La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-25",
-   "end": "2027-01-29",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a158fe-dc1d-700b-85ed-af1051d0c750%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
-   "title": "Hechizos Open Mic",
-   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -5230,6 +5206,30 @@
    "end": "2027-01-16",
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11572-bb8d-7009-ace4-4b17d6cb7431%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
+   "days": [
+    "2026-12-22",
+    "2026-12-27",
+    "2027-01-04",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a158ff-880d-705a-aa70-d54eaff57b08",
+   "title": "Valiente Hijo",
+   "text": "Valiente Hijo La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-25",
+   "end": "2027-01-29",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a158fe-dc1d-700b-85ed-af1051d0c750%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9397,58 +9397,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
-   "title": "Ahora Los Suegros Son Ellos",
-   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
-   "title": "El Director",
-   "text": "El Director Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-22",
@@ -9507,6 +9455,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
+   "title": "El Director",
+   "text": "El Director Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-23",
@@ -9528,6 +9501,33 @@
    "end": "2026-12-30",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
+   "title": "Ahora Los Suegros Son Ellos",
+   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
