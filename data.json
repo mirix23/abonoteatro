@@ -446,7 +446,7 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 8.9,
-    "count": 1305,
+    "count": 1301,
     "url": "https://www.atrapalo.com/entradas/we-will-rock-you-el-musical-en-madrid_e4917390/"
    },
    "ratings": [
@@ -462,12 +462,6 @@
      "count": 257,
      "url": "https://feverup.com/m/95238",
      "approx": true
-    },
-    {
-     "source": "Revista Godot",
-     "score": 5.0,
-     "count": 4,
-     "url": "https://revistagodot.com/valoraciones-obras-de-teatro/"
     }
    ]
   },
@@ -7414,7 +7408,7 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 9.9,
-    "count": 1277,
+    "count": 1275,
     "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
    },
    "ratings": [
@@ -7430,12 +7424,6 @@
      "count": 117,
      "url": "https://feverup.com/m/181507",
      "approx": true
-    },
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 2,
-     "url": "https://teatromadrid.com/espectaculo/si-no-lo-veo-no-lo-creo"
     }
    ]
   },
@@ -9090,59 +9078,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
-   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-4e4a-71eb-af63-1261110d7f1e",
-   "title": "Talento Para Matar",
-   "text": "Talento Para Matar Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-4e2a-7350-892f-65a10df2b8c4%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-22",
@@ -9186,6 +9121,33 @@
    "end": "2026-12-23",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-361c-7386-a44b-85a87e485a45%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-4e4a-71eb-af63-1261110d7f1e",
+   "title": "Talento Para Matar",
+   "text": "Talento Para Matar Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-4e2a-7350-892f-65a10df2b8c4%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9271,6 +9233,32 @@
    "end": "2026-12-23",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1fb6c-bef3-70ad-804f-b33f533b0438%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
+   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
