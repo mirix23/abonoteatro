@@ -69,15 +69,15 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
   </div>
   <div class="strip" id="strip" hidden>
     <input type="date" id="date" class="dt" aria-label="Fecha" title="Obras en cartel ese día" hidden>
+    <button class="chip" id="nw" aria-pressed="false">Nuevo</button>
     <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
-    <div class="cats" id="cats"></div>
-    <select id="sort" aria-label="Ordenar">
+    <select id="sort" class="sel" aria-label="Ordenar por">
+      <option value="">Ordenar por</option>
       <option value="nota">Mejor nota</option>
       <option value="nuevas">Más nuevas</option>
       <option value="az">A–Z</option>
     </select>
-    <button class="chip" id="nw" aria-pressed="false">Nuevas</button>
-    <button class="chip" id="top" aria-pressed="false">≥ 8,5</button>
+    <div class="cats" id="cats"></div>
   </div>
 </div></div>
 <main><p class="count" id="count"></p><div class="grid" id="list"></div></main>
@@ -98,6 +98,7 @@ const sorters = {
   nuevas: (a, b) => Date.parse(b.first_seen) - Date.parse(a.first_seen) || sorters.nota(a, b),
   az: (a, b) => a.title.localeCompare(b.title, 'es')
 };
+sorters[''] = sorters.nota;
 const on = id => $(id).getAttribute('aria-pressed') === 'true';
 const ORDER = ['Teatro / Teatro Musical', 'Música', 'Circo / Cabaret', 'Infantil / Familiar', 'Danza', 'Parque Temático / Exposición', 'Conferencia', 'Monólogo', 'Magia', 'Deporte', 'Visitas Guiadas / Talleres', 'Cine', 'FOOD AND DRINKS'];
 const COLORS = ['#5eead4', '#f9a8d4', '#fde047', '#c4b5fd', '#fef08a', '#fca5a5', '#7dd3fc', '#a5b4fc', '#86efac', '#bef264', '#f0abfc', '#fdba74', '#fef9c3'];
@@ -122,7 +123,7 @@ if (DATA.items.some(i => i.start)) $('date').hidden = false;
 $('date').addEventListener('change', () => { selDate = $('date').value; render(); });
 $('prov').addEventListener('change', () => { selProv = $('prov').value; render(); });
 function updateBadge() {
-  const n = [selCat, selProv, selDate, on('nw'), on('top')].filter(Boolean).length;
+  const n = [selCat, selProv, selDate, on('nw')].filter(Boolean).length;
   $('fbadge').hidden = !n; $('fbadge').textContent = n;
 }
 $('ftoggle').addEventListener('click', () => {
@@ -133,7 +134,7 @@ function render() {
   updateBadge();
   const q = norm($('q').value);
   const rows = DATA.items
-    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || cats(i).includes(selCat)) && (!selProv || i.province === selProv) && (!selDate || ((!i.start || i.start <= selDate) && (!i.end || i.end >= selDate))) && (!on('nw') || isNew(i)) && (!on('top') || score(i) >= 8.5))
+    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || cats(i).includes(selCat)) && (!selProv || i.province === selProv) && (!selDate || ((!i.start || i.start <= selDate) && (!i.end || i.end >= selDate))) && (!on('nw') || isNew(i)))
     .sort(sorters[$('sort').value]);
   $('count').textContent = rows.length + (rows.length === 1 ? ' obra' : ' obras');
   $('list').innerHTML = rows.length ? rows.map(i => {
@@ -157,7 +158,7 @@ document.addEventListener('error', e => {
 }, true);
 $('q').addEventListener('input', render);
 $('sort').addEventListener('change', render);
-['nw', 'top'].forEach(id => $(id).addEventListener('click', e => { e.target.setAttribute('aria-pressed', !on(id)); render(); }));
+['nw'].forEach(id => $(id).addEventListener('click', e => { e.target.setAttribute('aria-pressed', !on(id)); render(); }));
 drawCats();
 render();
 $('strip').scrollLeft = 0;
