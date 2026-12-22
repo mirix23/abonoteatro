@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -61,8 +62,107 @@ def match_rating(item, atrapalo):
     return best
 
 
-def rating_text(r):
-    return f"⭐ {r['score']:g}/10 · {r['count']} opiniones (Atrápalo)" if r else "Sin nota en Atrápalo (aún)"
+def rating_text(it):
+    srcs = it.get("ratings") or []
+    if not srcs:
+        return "Sin nota todavía"
+    r = it["rating"]
+    detalle = " · ".join(f"{x['source']} {x['score']:g} ({x['count']})" for x in srcs)
+    return f"⭐ {r['score']:g}/10 · {detalle}"
+
+
+# ---------- Teatro Madrid (segunda fuente de notas) ----------
+TM = "https://teatromadrid.com"
+UA = "Mozilla/5.0 (compatible; MiAbonoteatro/1.0; consulta personal de baja frecuencia)"
+TM_MAX_FETCH = 150  # fichas nuevas por ejecución, para ser amables con la web
+
+
+def http_get(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
+    return urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
+
+
+def tm_index():
+    """slug -> url de las fichas de Teatro Madrid, a partir de los mapas del sitio que ellos publican."""
+    idx = http_get(f"{TM}/sitemap_index.xml")
+    out = {}
+    for sm in [u for u in re.findall(r"<loc>([^<]+)</loc>", idx) if "/espectacle-sitemap" in u]:
+        try:
+            xml = http_get(sm)
+        except Exception as e:
+            print(f"AVISO: {sm}: {e}", file=sys.stderr)
+            continue
+        for url in re.findall(r"<loc>([^<]+)</loc>", xml):
+            m = re.search(r"/espectaculo/([^/]+)/?$", url)
+            if m:
+                out[m.group(1)] = url
+        time.sleep(0.3)
+    return out
+
+
+def tm_parse(html):
+    """Devuelve (nota sobre 10, nº de valoraciones) o None."""
+    m1 = re.search(r'"ratingValue"\s*:\s*"?([\d.,]+)"?', html)
+    m2 = re.search(r'"(?:ratingCount|reviewCount)"\s*:\s*"?(\d+)', html)
+    if m1 and m2:
+        v = float(m1.group(1).replace(",", "."))
+        return (round(v * 2 if v <= 5 else v, 1), int(m2.group(1)))
+    text = re.sub(r"<[^>]+>", " ", html)
+    m = re.search(r"(\d(?:[.,]\d)?)\s*/\s*5\s*·\s*(\d[\d.]*)\s*valoraciones", text)
+    if m:
+        return (round(float(m.group(1).replace(",", ".")) * 2, 1), int(m.group(2).replace(".", "")))
+    return None
+
+
+def tm_match(title, slugs_norm):
+    nt = norm(title)
+    best, best_sc = None, 0.0
+    for slug, ns in slugs_norm.items():
+        if not ns or not nt:
+            continue
+        if len(ns) >= 6 and f" {ns} " in f" {nt} ":
+            sc = 1 + len(ns) / 1000
+        else:
+            r = difflib.SequenceMatcher(None, nt, ns).ratio()
+            sc = r if r >= 0.86 else 0
+        if sc > best_sc:
+            best, best_sc = slug, sc
+    return best
+
+
+def update_tm(data, titles):
+    """Busca en Teatro Madrid la ficha de cada título y guarda su nota (caché de 3 días)."""
+    cache = data.setdefault("tm", {})
+    slugs = tm_index()
+    print(f"{len(slugs)} fichas en el mapa de Teatro Madrid")
+    slugs_norm = {sl: norm(sl.replace("-", " ")) for sl in slugs}
+    fetched = 0
+    for title in titles:
+        slug = tm_match(title, slugs_norm)
+        if not slug:
+            continue
+        c = cache.get(slug)
+        if c and NOW - datetime.fromisoformat(c["at"]) < timedelta(days=3):
+            continue
+        if fetched >= TM_MAX_FETCH:
+            break
+        try:
+            res = tm_parse(http_get(slugs[slug]))
+        except Exception as e:
+            print(f"AVISO: {slugs[slug]}: {e}", file=sys.stderr)
+            res = None
+        fetched += 1
+        cache[slug] = {"score": res[0] if res else None, "count": res[1] if res else 0, "url": slugs[slug], "at": NOW.isoformat()}
+        time.sleep(0.4)
+    print(f"{fetched} fichas de Teatro Madrid consultadas")
+    return slugs_norm
+
+
+def combine(ratings):
+    """Nota global = media de las fuentes ponderada por nº de opiniones."""
+    tot = sum(max(r["count"], 1) for r in ratings)
+    score = sum(r["score"] * max(r["count"], 1) for r in ratings) / tot
+    return {"score": round(score, 1), "count": sum(r["count"] for r in ratings), "url": ratings[0]["url"]}
 
 
 # ---------- scraping ----------
@@ -133,10 +233,14 @@ def login(page):
 
 
 
-SCRAPE_JS = r"""() => {
+CATEGORIES = ["Teatro / Teatro Musical", "Música", "Circo / Cabaret", "Infantil / Familiar", "Danza",
+              "Parque Temático / Exposición", "Conferencia", "Monólogo", "Magia", "Deporte",
+              "Visitas Guiadas / Talleres", "Cine", "FOOD AND DRINKS"]
+
+SCRAPE_JS = r"""(cats) => {
   // Las tarjetas de obra no son enlaces: cada una es un contenedor con UN cartel (img con alt = título),
   // el nombre de la sala y un botón con precio.
-  const out = [];
+  const cards = [];
   document.querySelectorAll('img[alt]').forEach(img => {
     const title = (img.alt || '').trim();
     if (title.length < 3 || img.closest('header, footer, nav, [role=dialog]')) return;
@@ -144,14 +248,27 @@ SCRAPE_JS = r"""() => {
     while (up && n < 7 && up.querySelectorAll('img[alt]').length === 1) { card = up; up = up.parentElement; n++; }
     const text = (card.innerText || '').trim();
     if (!/\d,\d\d\s*€/.test(text)) return;  // sin precio no es una oferta
-    const venueEl = [...card.querySelectorAll('[title]')].find(e => e.getAttribute('title').trim() !== title && e.getAttribute('title').trim().length > 2);
-    const chip = card.querySelector('span[class*="border-lime"], span[class*="rounded-md"]');
-    out.push({title: title,
-              venue: venueEl ? venueEl.getAttribute('title').trim() : '',
-              category: (chip ? chip.innerText : '').trim(),
-              text: text.replace(/\s+/g, ' ')});
+    cards.push({img, card, title, text});
   });
-  return out;
+  // Encabezados de sección (nombres de categoría) que NO están dentro de una tarjeta
+  const want = new Set(cats.map(c => c.toLowerCase()));
+  const markers = [];
+  document.querySelectorAll('body *').forEach(e => {
+    if (e.children.length) return;
+    const t = (e.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
+    if (!want.has(t) || cards.some(c => c.card.contains(e))) return;
+    markers.push({el: e, name: (e.textContent || '').replace(/\s+/g, ' ').trim()});
+  });
+  return cards.map(c => {
+    let cat = '';
+    for (const m of markers) { if (m.el.compareDocumentPosition(c.img) & Node.DOCUMENT_POSITION_FOLLOWING) cat = m.name; else break; }
+    const venueEl = [...c.card.querySelectorAll('[title]')].find(e => e.getAttribute('title').trim() !== c.title && e.getAttribute('title').trim().length > 2);
+    return {title: c.title,
+            venue: venueEl ? venueEl.getAttribute('title').trim() : '',
+            category: cat,
+            image: c.img.currentSrc || c.img.src || '',
+            text: c.text.replace(/\s+/g, ' ')};
+  });
 }"""
 
 
@@ -160,6 +277,16 @@ def slug(s):
 
 
 def scrape_abono(page, listing_url):
+    api = []
+
+    def on_resp(resp):
+        try:
+            if "json" in (resp.headers.get("content-type") or "") and "abonoteatro" in resp.url and len(api) < 60:
+                api.append({"url": resp.url, "status": resp.status, "body": resp.text()[:4000]})
+        except Exception:
+            pass
+
+    page.on("response", on_resp)
     page.goto(listing_url, wait_until="networkidle")
     print(f"Leyendo {listing_url} -> URL final: {page.url}")
     if "/auth/login" in page.url:
@@ -171,14 +298,21 @@ def scrape_abono(page, listing_url):
     DEBUG.mkdir(exist_ok=True)
     (DEBUG / "page.html").write_text(page.content(), encoding="utf-8")
     page.screenshot(path=str(DEBUG / "page.png"), full_page=False)
+    (DEBUG / "api.json").write_text(json.dumps(api, ensure_ascii=False, indent=1), encoding="utf-8")
     found = {}
-    for it in page.evaluate(SCRAPE_JS):
+    for it in page.evaluate(SCRAPE_JS, CATEGORIES):
         title = re.sub(r"\s+", " ", it["title"]).strip()[:120]
         venue = re.sub(r"\s+", " ", it["venue"]).strip()[:80]
         # Abonoteatro no da enlace propio a cada obra: usamos una clave estable y enlazamos a la programación
         key = f"{BASE}/programacion#{slug(title)}-{slug(venue)}"
-        found.setdefault(key, {"title": title, "venue": venue, "category": it["category"][:60],
-                               "text": f"{title} {venue} {it['category']}"[:300]})
+        image = re.sub(r"([?&]w=)\d+", r"\g<1>384", it.get("image", ""))
+        cur = found.get(key)
+        if cur:  # la misma obra sale en "Destacados" y en su categoría: nos quedamos con la categoría
+            if not cur["category"] and it["category"]:
+                cur["category"] = it["category"]
+            continue
+        found[key] = {"title": title, "venue": venue, "category": it["category"], "image": image,
+                      "text": f"{title} {venue} {it['category']}"[:300]}
     return found
 
 
@@ -243,7 +377,7 @@ def main():
     atra_urls = [u.strip() for u in env("ATRAPALO_URLS", "https://www.atrapalo.com/entradas/madrid/").split(",") if u.strip()]
     pages_url = env("PAGES_URL")
     first_run = not STATE.exists()
-    data = json.loads(STATE.read_text()) if not first_run else {"seen": [], "items": {}, "atrapalo": [], "atrapalo_at": None}
+    data = json.loads(STATE.read_text()) if not first_run else {"seen": [], "items": {}, "atrapalo": [], "atrapalo_at": None, "tm": {}}
 
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="chrome", headless=True)
@@ -267,6 +401,15 @@ def main():
                 data["atrapalo"], data["atrapalo_at"] = atra, NOW.isoformat()
         browser.close()
 
+    slugs_norm = {}
+    if new or stale or first_run:
+        try:
+            slugs_norm = update_tm(data, sorted({it["title"] for it in found.values()}))
+        except Exception as e:  # una fuente caída no debe romper todo
+            print(f"AVISO: Teatro Madrid no disponible: {e}", file=sys.stderr)
+    if not slugs_norm and data.get("tm"):
+        slugs_norm = {sl: norm(sl.replace("-", " ")) for sl in data["tm"]}
+
     items = {}
     for href, it in found.items():
         old = data["items"].get(href, {})
@@ -276,12 +419,20 @@ def main():
             "text": it["text"],
             "category": it.get("category", ""),
             "venue": it.get("venue", ""),
+            "image": it.get("image", ""),
             "first_seen": old.get("first_seen", NOW.isoformat()),
             "rating": None,
         }
+        srcs = []
         r = match_rating(items[href], data["atrapalo"])
         if r:
-            items[href]["rating"] = {"score": r["score"], "count": r["count"], "url": r["url"], "matched": r["title"]}
+            srcs.append({"source": "Atrápalo", "score": r["score"], "count": r["count"], "url": r["url"]})
+        slug = tm_match(it["title"], slugs_norm) if slugs_norm else None
+        c = data.get("tm", {}).get(slug) if slug else None
+        if c and c.get("score") is not None:
+            srcs.append({"source": "Teatro Madrid", "score": c["score"], "count": c["count"], "url": c["url"]})
+        items[href]["ratings"] = srcs
+        items[href]["rating"] = combine(srcs) if srcs else None
     data["items"] = items
     data["seen"] = sorted(seen | set(found))
 
@@ -292,9 +443,9 @@ def main():
     elif len(new) <= 5:
         for h in new:
             it = items[h]
-            notify(f"Nuevo: {it['title']}", rating_text(it["rating"]), h, view)
+            notify(f"Nuevo: {it['title']}", rating_text(it), h, view)
     elif new:
-        lines = [f"{items[h]['title']} — {rating_text(items[h]['rating'])}" for h in new[:8]]
+        lines = [f"{items[h]['title']} — {rating_text(items[h])}" for h in new[:8]]
         notify(f"{len(new)} novedades en Abonoteatro", "\n".join(lines), pages_url or listing)
 
     STATE.write_text(json.dumps(data, ensure_ascii=False, indent=1))
