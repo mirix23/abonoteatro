@@ -49,7 +49,7 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
 .v{display:flex;gap:5px;align-items:center;font-size:12px;font-style:italic;color:var(--mute)}
 .v svg{flex:none;width:14px;height:14px}
 .v span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.op{font-size:12px;color:var(--mute);line-height:1.5}.op a{color:var(--lime-dd);text-decoration:none}.op b{color:var(--ink)}
+.op{font-size:12px;color:var(--mute);line-height:1.5}.op a{color:var(--lime-dd);text-decoration:none}.op abbr{text-decoration:none;cursor:help;color:var(--mute)}.op b{color:var(--ink)}
 .links{margin-top:auto;padding-top:6px;display:grid;gap:6px}
 .btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.3px;padding:9px 8px;border-radius:10px;background:var(--lime-d);color:#fff}
 .ghost{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:13px;padding:7px 8px;border-radius:10px;border:1px solid var(--lime-d);color:var(--lime-dd)}
@@ -196,7 +196,7 @@ function render() {
         <h3 class="t">${esc(i.title)}</h3>
         ${i.venue ? `<div class="v">${PIN}<span>${esc(i.venue)}</span></div>` : ''}
         ${i.end ? `<div class="op">En cartel hasta el ${fmt(i.end)}</div>` : ''}
-        <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(x.url)}">${esc(x.source)} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a>${x.count > 0 ? ` <span>(${x.count.toLocaleString('es-ES')})</span>` : ''}`).join('<br>') : 'Aún sin opiniones'}</div>
+        <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(x.url)}">${esc(x.source)}${x.approx ? ' <abbr title="Coincidencia aproximada del título: comprueba que es la misma obra">≈</abbr>' : ''} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a>${x.count > 0 ? ` <span>(${x.count.toLocaleString('es-ES')})</span>` : ''}`).join('<br>') : 'Aún sin opiniones'}</div>
         <div class="links"><a class="btn" href="${esc(i.url || i.href)}">Ver en Abonoteatro</a></div>
       </div></article>`;
   }).join('') : '<p class="empty">Nada que mostrar.</p>';
