@@ -1,0 +1,233 @@
+"""Vigila Abonoteatro, busca la nota de cada obra en Atrápalo, avisa por ntfy y genera la página docs/index.html."""
+import difflib
+import json
+import os
+import re
+import sys
+import unicodedata
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+BASE = "https://www.abonoteatro.com"
+STATE = Path("data.json")
+DEBUG = Path("debug")
+DOCS = Path("docs")
+TEMPLATE = Path("page_template.html")
+IGNORE = re.compile(r"/(auth|faq|consultas|incidencias|comprar|regala|logout|perfil|cuenta)|^(mailto|tel):", re.I)
+NOISE = {"el", "la", "los", "las", "de", "del", "y", "un", "una", "en", "madrid", "musical", "temporada", "show", "obra"}
+NOW = datetime.now(timezone.utc)
+
+
+# ---------- utilidades ----------
+def env(name, default=""):
+    return os.environ.get(name) or default
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    toks = [t for t in re.sub(r"[^a-z0-9]+", " ", s).split() if t not in NOISE and not t.isdigit()]
+    return " ".join(toks)
+
+
+def notify(title, message, click=None, actions=None):
+    body = {"topic": env("NTFY_TOPIC"), "title": title, "message": message, "tags": ["performing_arts"]}
+    if click:
+        body["click"] = click
+    if actions:
+        body["actions"] = actions
+    req = urllib.request.Request(
+        "https://ntfy.sh", data=json.dumps(body).encode("utf-8"), headers={"Content-Type": "application/json"}
+    )
+    urllib.request.urlopen(req, timeout=20).read()
+
+
+def match_rating(item, atrapalo):
+    """Devuelve la ficha de Atrápalo que corresponde a la oferta, o None si no hay coincidencia clara."""
+    full, title = " " + norm(item["text"]) + " ", norm(item["title"])
+    best, best_score = None, 0.0
+    for a in atrapalo:
+        na = a["n"]
+        if len(na) >= 5 and f" {na} " in full:  # el título de Atrápalo aparece dentro del texto
+            sc = 1 + len(na) / 1000
+        elif title and na:
+            r = difflib.SequenceMatcher(None, title, na).ratio()
+            sc = r if r >= 0.88 else 0
+        else:
+            sc = 0
+        if sc > best_score:
+            best, best_score = a, sc
+    return best
+
+
+def rating_text(r):
+    return f"⭐ {r['score']:g}/10 · {r['count']} opiniones (Atrápalo)" if r else "Sin nota en Atrápalo (aún)"
+
+
+# ---------- scraping ----------
+def login(page):
+    page.goto(f"{BASE}/auth/login", wait_until="networkidle")
+    page.locator("input[type=email], input[name*=mail i]").first.fill(env("ABONO_EMAIL"))
+    pwd = page.locator("input[type=password]")
+    if pwd.count() == 0:  # login en dos pasos
+        page.keyboard.press("Enter")
+        pwd.first.wait_for(timeout=10000)
+    pwd.first.fill(env("ABONO_PASSWORD"))
+    page.keyboard.press("Enter")
+    page.wait_for_load_state("networkidle")
+    page.wait_for_timeout(2000)
+    if "/auth/login" in page.url:
+        raise RuntimeError("No se pudo iniciar sesión (¿usuario/contraseña correctos?)")
+
+
+def scrape_abono(page, listing_url):
+    page.goto(listing_url, wait_until="networkidle")
+    for _ in range(6):
+        page.mouse.wheel(0, 4000)
+        page.wait_for_timeout(700)
+    DEBUG.mkdir(exist_ok=True)
+    (DEBUG / "page.html").write_text(page.content(), encoding="utf-8")
+    page.screenshot(path=str(DEBUG / "page.png"), full_page=True)
+    items = page.evaluate(
+        """() => {
+          const root = document.querySelector('main') || document.body;
+          return [...root.querySelectorAll('a[href]')].map(a => {
+            const h = a.querySelector('h1,h2,h3,h4,h5');
+            const lines = (a.innerText || '').split('\\n').map(s => s.trim()).filter(Boolean);
+            const first = lines.find(l => l.length >= 4 && !/^[\\d€]/.test(l)) || '';
+            return {href: a.href, title: h ? h.innerText.trim() : first,
+                    text: (a.innerText || a.getAttribute('aria-label') || '').trim().replace(/\\s+/g, ' ')};
+          });
+        }"""
+    )
+    found = {}
+    for it in items:
+        href = it["href"].split("#")[0]
+        if not href.startswith(BASE) or IGNORE.search(href) or href.rstrip("/") in (BASE, listing_url.rstrip("/")):
+            continue
+        if len(it["text"]) < 4:
+            continue
+        found.setdefault(href, {"title": it["title"][:120] or it["text"][:80], "text": it["text"][:300]})
+    return found
+
+
+def scrape_atrapalo(page, urls):
+    out = {}
+    for url in urls:
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            for _ in range(8):  # hasta 8 páginas / cargas
+                for _ in range(5):
+                    page.mouse.wheel(0, 5000)
+                    page.wait_for_timeout(500)
+                rows = page.evaluate(
+                    """() => {
+                      const titles = {};
+                      document.querySelectorAll('a[title]').forEach(a => {
+                        if (!/^Reservar/i.test(a.title) && !a.href.includes('#') && !(a.href in titles)) titles[a.href] = a.title;
+                      });
+                      return [...document.querySelectorAll('a[href*="#user_rating"]')].flatMap(a => {
+                        const t = a.textContent.trim();
+                        if (!/^\\d+([.,]\\d)?$/.test(t)) return [];
+                        const url = a.href.split('#')[0];
+                        let c = a.parentElement, count = 0;
+                        for (let i = 0; i < 4 && c; i++, c = c.parentElement) {
+                          const m = (c.innerText || '').match(/([\\d.]+)\\s+opiniones/);
+                          if (m) { count = parseInt(m[1].replace(/\\./g, '')); break; }
+                        }
+                        return [{title: titles[url] || '', score: parseFloat(t.replace(',', '.')), count, url}];
+                      });
+                    }"""
+                )
+                for r in rows:
+                    if r["title"]:
+                        out[r["url"]] = r
+                nxt = page.locator("a[rel=next], a:has-text('Siguiente'), button:has-text('Ver más'), button:has-text('Mostrar más')")
+                if nxt.count() == 0 or not nxt.first.is_visible():
+                    break
+                nxt.first.click()
+                page.wait_for_timeout(2500)
+        except Exception as e:  # una fuente caída no debe romper todo
+            print(f"AVISO: no se pudo leer {url}: {e}", file=sys.stderr)
+    return [{**r, "n": norm(r["title"])} for r in out.values()]
+
+
+# ---------- salida ----------
+def build_page(data, pages_url):
+    items = sorted(
+        data["items"].values(),
+        key=lambda i: (-(i["rating"]["score"] if i.get("rating") else -1), i["title"].lower()),
+    )
+    payload = {"updated": NOW.isoformat(), "items": items}
+    html = TEMPLATE.read_text(encoding="utf-8").replace("__DATA__", json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c"))
+    DOCS.mkdir(exist_ok=True)
+    (DOCS / "index.html").write_text(html, encoding="utf-8")
+
+
+def main():
+    from playwright.sync_api import sync_playwright
+
+    listing = env("LISTING_URL", f"{BASE}/dashboard")
+    atra_urls = [u.strip() for u in env("ATRAPALO_URLS", "https://www.atrapalo.com/entradas/madrid/").split(",") if u.strip()]
+    pages_url = env("PAGES_URL")
+    first_run = not STATE.exists()
+    data = json.loads(STATE.read_text()) if not first_run else {"seen": [], "items": {}, "atrapalo": [], "atrapalo_at": None}
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(channel="chrome", headless=True)
+        ctx = browser.new_context(locale="es-ES")
+        page = ctx.new_page()
+        login(page)
+        found = scrape_abono(page, listing)
+        print(f"{len(found)} ofertas detectadas")
+        if not found:
+            raise RuntimeError("0 ofertas detectadas: revisa debug/page.html y ajusta LISTING_URL o el selector")
+
+        seen = set(data["seen"])
+        new = [h for h in found if h not in seen]
+        stale = not data["atrapalo_at"] or NOW - datetime.fromisoformat(data["atrapalo_at"]) > timedelta(hours=12)
+        if new or stale or first_run:
+            atra = scrape_atrapalo(ctx.new_page(), atra_urls)
+            print(f"{len(atra)} fichas leídas en Atrápalo")
+            if atra:
+                data["atrapalo"], data["atrapalo_at"] = atra, NOW.isoformat()
+        browser.close()
+
+    items = {}
+    for href, it in found.items():
+        old = data["items"].get(href, {})
+        items[href] = {
+            "href": href,
+            "title": it["title"],
+            "text": it["text"],
+            "first_seen": old.get("first_seen", NOW.isoformat()),
+            "rating": None,
+        }
+        r = match_rating(items[href], data["atrapalo"])
+        if r:
+            items[href]["rating"] = {"score": r["score"], "count": r["count"], "url": r["url"], "matched": r["title"]}
+    data["items"] = items
+    data["seen"] = sorted(seen | set(found))
+
+    # avisos
+    view = [{"action": "view", "label": "Ver lista con notas", "url": pages_url}] if pages_url else None
+    if first_run:
+        notify("Abonoteatro: avisos activados", f"Todo listo. Controlo {len(found)} ofertas y te aviso de las nuevas.", pages_url or listing)
+    elif len(new) <= 5:
+        for h in new:
+            it = items[h]
+            notify(f"Nuevo: {it['title']}", rating_text(it["rating"]), h, view)
+    elif new:
+        lines = [f"{items[h]['title']} — {rating_text(items[h]['rating'])}" for h in new[:8]]
+        notify(f"{len(new)} novedades en Abonoteatro", "\n".join(lines), pages_url or listing)
+
+    STATE.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    build_page(data, pages_url)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        sys.exit(1)
