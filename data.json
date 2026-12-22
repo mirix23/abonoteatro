@@ -1276,27 +1276,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#creer-que-un-cielo-en-un-infierno-cabe-corral-comedias-almagro-ciudad-real": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#creer-que-un-cielo-en-un-infierno-cabe-corral-comedias-almagro-ciudad-real",
-   "url": "https://www.abonoteatro.com/evento/01a0d344-5d8f-7194-a5bf-c12c45a2fcfb",
-   "title": "CREER QUE UN CIELO EN UN INFIERNO CABE",
-   "text": "CREER QUE UN CIELO EN UN INFIERNO CABE Corral Comedias Almagro (Ciudad Real) Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Ciudad Real",
-   "start": "2026-10-09",
-   "end": "2026-12-26",
-   "venue": "Corral Comedias Almagro (Ciudad Real)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0d7fa-688f-723e-9e48-6de123204c61%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#no-hay-burlas-con-el-amor-corral-comedias-almagro-ciudad-real": {
    "days": [
     "2026-12-27"
@@ -9397,42 +9376,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a1d760-3aac-73c2-918b-07d6408fbb23",
-   "title": "La Bola Negra",
-   "text": "La Bola Negra Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-16",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d760-3a95-7088-9d61-0f315306badf%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 25113,
-    "url": "https://www.imdb.com/title/tt35511966/"
-   },
-   "ratings": [
-    {
-     "source": "IMDb",
-     "score": 8.0,
-     "count": 25113,
-     "url": "https://www.imdb.com/title/tt35511966/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#scrooge-y-los-fantasmas-de-la-navidad-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-22",
@@ -9626,6 +9569,42 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a1d760-3aac-73c2-918b-07d6408fbb23",
+   "title": "La Bola Negra",
+   "text": "La Bola Negra Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-16",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d760-3a95-7088-9d61-0f315306badf%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 25113,
+    "url": "https://www.imdb.com/title/tt35511966/"
+   },
+   "ratings": [
+    {
+     "source": "IMDb",
+     "score": 8.0,
+     "count": 25113,
+     "url": "https://www.imdb.com/title/tt35511966/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#ratones-al-ataque-operacion-navidad-mk2-palacio-de-hielo": {
    "days": [
