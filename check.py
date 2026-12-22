@@ -112,7 +112,14 @@ def login(page):
         page.locator(PWD_SEL).first.wait_for(timeout=10000)
     shot(page, "login2.png")
     pwd = page.locator(PWD_SEL).first
-    pwd.fill(env("ABONO_PASS"))
+    secret = env("ABONO_PASSWORD")
+    if not secret:
+        raise RuntimeError("El secreto de la contraseña llega VACÍO al robot: revisa su nombre en Secrets y en check.yml")
+    print(f"Contraseña recibida: {len(secret)} caracteres")
+    pwd.click()
+    pwd.press_sequentially(secret, delay=40)
+    print(f"Caracteres escritos en el campo: {len(pwd.input_value())}")
+    shot(page, "login2b.png")
     submit(page, pwd)
     page.wait_for_load_state("networkidle")
     page.wait_for_timeout(3000)
