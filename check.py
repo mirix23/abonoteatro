@@ -330,6 +330,46 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()).strip("-")
 
 
+EVENT_TPL = ""  # plantilla de la ficha de una obra, p. ej. https://…/algo/{id}
+
+
+def discover_event_url(page, events, listing_url):
+    """Pulsa la tarjeta de una obra y mira a qué dirección navega la web. Si esa dirección
+    contiene el id de la obra, la guardamos como plantilla para enlazar todas las fichas."""
+    global EVENT_TPL
+    cands = [e for e in events if e.get("id") and (e.get("name") or "").strip()]
+    log = []
+    for ev in cands[:3]:
+        title = re.sub(r"\s+", " ", ev["name"]).strip()
+        try:
+            page.goto(listing_url, wait_until="networkidle")
+            loc = page.get_by_alt_text(title, exact=True).first
+            loc.scroll_into_view_if_needed(timeout=6000)
+            loc.click(timeout=8000)
+            page.wait_for_timeout(3500)
+        except Exception as e:
+            log.append(f"{title}: no se pudo pulsar ({str(e)[:120]})")
+            continue
+        url = page.url
+        pages = page.context.pages
+        if len(pages) > 1:  # la ficha se abrió en otra pestaña
+            url = pages[-1].url
+        log.append(f"{title} (id {ev['id']}) -> {url}")
+        DEBUG.mkdir(exist_ok=True)
+        try:
+            page.screenshot(path=str(DEBUG / "event.png"), full_page=False)
+            (DEBUG / "event.html").write_text(page.content(), encoding="utf-8")
+        except Exception:
+            pass
+        if ev["id"] in url:
+            EVENT_TPL = url.replace(ev["id"], "{id}")
+            log.append(f"PLANTILLA: {EVENT_TPL}")
+            break
+    DEBUG.mkdir(exist_ok=True)
+    (DEBUG / "event_url.txt").write_text("\n".join(log), encoding="utf-8")
+    print("\n".join(log))
+
+
 def scrape_abono(page, listing_url):
     api = []
 
@@ -361,7 +401,12 @@ def scrape_abono(page, listing_url):
     (DEBUG / "api.json").write_text(json.dumps(api, ensure_ascii=False, indent=1), encoding="utf-8")
     if len(events) >= 20:  # camino preferido: los datos estructurados que usa la propia web
         print(f"{len(events)} obras leídas de la API de Abonoteatro")
-        return events_to_found(events.values())
+        evs = list(events.values())
+        try:  # aprende la dirección de la ficha de cada obra pulsando una tarjeta
+            discover_event_url(page, evs, listing_url)
+        except Exception as e:
+            print(f"AVISO: no pude averiguar la dirección de las fichas: {e}", file=sys.stderr)
+        return events_to_found(evs)
     print("AVISO: no se recibieron datos de la API; leo las tarjetas de la pantalla", file=sys.stderr)
     found = {}
     for it in page.evaluate(SCRAPE_JS, CATEGORIES):
@@ -474,11 +519,15 @@ def main():
     if not slugs_norm and data.get("tm"):
         slugs_norm = {sl: norm(sl.replace("-", " ")) for sl in data["tm"]}
 
+    if EVENT_TPL:
+        data["event_tpl"] = EVENT_TPL
+    tpl = EVENT_TPL or data.get("event_tpl", "")
     items = {}
     for href, it in found.items():
         old = data["items"].get(href, {})
         items[href] = {
             "href": href,
+            "url": tpl.replace("{id}", it["id"]) if tpl and it.get("id") else "",
             "title": it["title"],
             "text": it["text"],
             "category": it.get("category", ""),
@@ -511,7 +560,8 @@ def main():
     elif len(new) <= 5:
         for h in new:
             it = items[h]
-            notify(f"Nuevo: {it['title']}", rating_text(it), pages_url or h, abono_btn)
+            btn = [{"action": "view", "label": "Abrir Abonoteatro", "url": it.get("url") or f"{BASE}/programacion"}]
+            notify(f"Nuevo: {it['title']}", rating_text(it), pages_url or h, btn)
     elif new:
         lines = [f"{items[h]['title']} — {rating_text(items[h])}" for h in new[:8]]
         notify(f"{len(new)} novedades en Abonoteatro", "\n".join(lines), pages_url or listing, abono_btn)

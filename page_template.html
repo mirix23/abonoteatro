@@ -147,7 +147,7 @@ function render() {
         ${i.venue ? `<div class="v">${PIN}<span>${esc(i.venue)}</span></div>` : ''}
         ${i.end ? `<div class="op">En cartel hasta el ${fmt(i.end)}</div>` : ''}
         <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(x.url)}">${esc(x.source)} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a> <span>(${x.count.toLocaleString('es-ES')})</span>`).join('<br>') : 'Aún sin opiniones'}</div>
-        <div class="links"><a class="btn" href="${esc(i.href)}">Ver en Abonoteatro</a></div>
+        <div class="links"><a class="btn" href="${esc(i.url || i.href)}">Ver en Abonoteatro</a></div>
       </div></article>`;
   }).join('') : '<p class="empty">Nada que mostrar.</p>';
 }
