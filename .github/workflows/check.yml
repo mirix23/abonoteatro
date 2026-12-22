@@ -26,7 +26,7 @@ jobs:
         run: python check.py
         env:
           ABONO_EMAIL: ${{ secrets.ABONO_EMAIL }}
-          ABONO_PASSWORD: ${{ secrets.ABONO_PASSWORD }}
+          ABONO_PASSWORD: ${{ secrets.ABONO_PASS }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           LISTING_URL: ${{ vars.LISTING_URL }}
           ATRAPALO_URLS: ${{ vars.ATRAPALO_URLS }}
