@@ -11,13 +11,14 @@
 <style>
 :root{color-scheme:light;--bg:#fff;--soft:#f4f6e6;--card:#fff;--ink:#1f2a1a;--mute:#6a7060;--line:#e3e7d3;--lime:#bccf42;--lime-d:#899a14;--lime-dd:#4a5a13;--pink:#ee2a6c;--good:#2e9e4f;--ok:#e0a526;--low:#d8453b;--none:#8b8f80;--shadow:0 2px 8px rgba(40,50,10,.08)}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.35 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header{background:var(--lime);color:#27300a;padding:14px 16px 12px}
 .top{max-width:1100px;margin:0 auto;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 h1{font-size:24px;font-weight:800;margin:0;letter-spacing:.2px;text-transform:uppercase}
 h1 span{color:#fff}
 .sub{font-size:12px;opacity:.8;white-space:nowrap}
-.tools{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+.tools{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 6px}
 .tools-in{max-width:1100px;margin:0 auto;display:grid;gap:8px}
 .row{display:flex;gap:8px;flex-wrap:wrap}
 input[type=search]{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);font:inherit}
@@ -44,11 +45,18 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
 .links{margin-top:auto;padding-top:6px;display:grid;gap:6px}
 .btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.3px;padding:9px 8px;border-radius:10px;background:var(--lime-d);color:#fff}
 .ghost{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:13px;padding:7px 8px;border-radius:10px;border:1px solid var(--lime-d);color:var(--lime-dd)}
-.cats{display:flex;flex-wrap:wrap;gap:8px 10px}
+.cats{display:contents}
+.strip{display:flex;flex-wrap:nowrap;align-items:center;gap:8px;overflow-x:auto;overflow-y:hidden;padding:2px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.strip::-webkit-scrollbar{display:none}
+.strip[hidden]{display:none}
+.strip>*,.cats>*{flex:none}
+.ftoggle{display:inline-flex;align-items:center;gap:6px;flex:none}
+.ftoggle[aria-expanded=true]{background:var(--lime-d);border-color:var(--lime-d);color:#fff}
+.fb{min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--pink);color:#fff;font-size:12px;font-weight:800;display:inline-grid;place-items:center}
 .cat{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 6px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .cat .n{min-width:26px;height:26px;padding:0 7px;border-radius:999px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#1f2a1a}
 .cat[aria-pressed=true]{border-color:var(--lime-d);box-shadow:0 0 0 2px var(--lime-d) inset}
-.sel{min-width:0;flex:0 1 220px}
+.sel{min-width:0;flex:none;max-width:200px}.dt{padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);font:inherit}
 .empty{text-align:center;color:var(--mute);padding:48px 0}
 </style>
 </head>
@@ -57,10 +65,12 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
 <div class="tools"><div class="tools-in">
   <div class="row">
     <input type="search" id="q" placeholder="Buscar obra o sala…" aria-label="Buscar">
-    <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
+    <button class="chip ftoggle" id="ftoggle" aria-expanded="false" aria-controls="strip">Filtros<span class="fb" id="fbadge" hidden></span></button>
   </div>
-  <div class="cats" id="cats"></div>
-  <div class="row">
+  <div class="strip" id="strip" hidden>
+    <input type="date" id="date" class="dt" aria-label="Fecha" title="Obras en cartel ese día" hidden>
+    <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
+    <div class="cats" id="cats"></div>
     <select id="sort" aria-label="Ordenar">
       <option value="nota">Mejor nota</option>
       <option value="nuevas">Más nuevas</option>
@@ -68,7 +78,6 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
     </select>
     <button class="chip" id="nw" aria-pressed="false">Nuevas</button>
     <button class="chip" id="top" aria-pressed="false">≥ 8,5</button>
-    <button class="chip" id="rated" aria-pressed="false">Con nota</button>
   </div>
 </div></div>
 <main><p class="count" id="count"></p><div class="grid" id="list"></div></main>
@@ -79,6 +88,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;
 const col = s => s >= 8.5 ? 'var(--good)' : s >= 7 ? 'var(--ok)' : 'var(--low)';
 const isNew = i => Date.now() - Date.parse(i.first_seen) < 48 * 3600 * 1000;
 const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const fmt = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('es-ES', {day: 'numeric', month: 'short', year: 'numeric'}) : '';
 const PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"/></svg>';
 const upd = new Date(DATA.updated);
 $('sub').textContent = DATA.items.length + ' ofertas · ' + upd.toLocaleString('es-ES', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
@@ -91,9 +101,10 @@ const sorters = {
 const on = id => $(id).getAttribute('aria-pressed') === 'true';
 const ORDER = ['Teatro / Teatro Musical', 'Música', 'Circo / Cabaret', 'Infantil / Familiar', 'Danza', 'Parque Temático / Exposición', 'Conferencia', 'Monólogo', 'Magia', 'Deporte', 'Visitas Guiadas / Talleres', 'Cine', 'FOOD AND DRINKS'];
 const COLORS = ['#5eead4', '#f9a8d4', '#fde047', '#c4b5fd', '#fef08a', '#fca5a5', '#7dd3fc', '#a5b4fc', '#86efac', '#bef264', '#f0abfc', '#fdba74', '#fef9c3'];
-let selCat = '', selProv = '';
+let selCat = '', selProv = '', selDate = '';
 const counts = {};
-DATA.items.forEach(i => { if (i.category) counts[i.category] = (counts[i.category] || 0) + 1; });
+const cats = i => (i.categories && i.categories.length ? i.categories : (i.category ? [i.category] : []));
+DATA.items.forEach(i => cats(i).forEach(c => { counts[c] = (counts[c] || 0) + 1; }));
 const catList = Object.keys(counts).sort((a, b) => (ORDER.indexOf(a) < 0 ? 99 : ORDER.indexOf(a)) - (ORDER.indexOf(b) < 0 ? 99 : ORDER.indexOf(b)));
 function drawCats() {
   $('cats').innerHTML = catList.map(c => {
@@ -107,11 +118,22 @@ $('cats').addEventListener('click', e => {
 });
 const provs = [...new Set(DATA.items.map(i => i.province).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
 if (provs.length) { $('prov').hidden = false; $('prov').innerHTML += provs.map(p => `<option>${esc(p)}</option>`).join(''); }
+if (DATA.items.some(i => i.start)) $('date').hidden = false;
+$('date').addEventListener('change', () => { selDate = $('date').value; render(); });
 $('prov').addEventListener('change', () => { selProv = $('prov').value; render(); });
+function updateBadge() {
+  const n = [selCat, selProv, selDate, on('nw'), on('top')].filter(Boolean).length;
+  $('fbadge').hidden = !n; $('fbadge').textContent = n;
+}
+$('ftoggle').addEventListener('click', () => {
+  const open = $('strip').hidden;
+  $('strip').hidden = !open; $('ftoggle').setAttribute('aria-expanded', open); $('strip').scrollLeft = 0;
+});
 function render() {
+  updateBadge();
   const q = norm($('q').value);
   const rows = DATA.items
-    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || i.category === selCat) && (!selProv || i.province === selProv) && (!on('nw') || isNew(i)) && (!on('top') || score(i) >= 8.5) && (!on('rated') || i.rating))
+    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || cats(i).includes(selCat)) && (!selProv || i.province === selProv) && (!selDate || ((!i.start || i.start <= selDate) && (!i.end || i.end >= selDate))) && (!on('nw') || isNew(i)) && (!on('top') || score(i) >= 8.5))
     .sort(sorters[$('sort').value]);
   $('count').textContent = rows.length + (rows.length === 1 ? ' obra' : ' obras');
   $('list').innerHTML = rows.length ? rows.map(i => {
@@ -123,6 +145,7 @@ function render() {
       <div class="body">
         <h3 class="t">${esc(i.title)}</h3>
         ${i.venue ? `<div class="v">${PIN}<span>${esc(i.venue)}</span></div>` : ''}
+        ${i.end ? `<div class="op">En cartel hasta el ${fmt(i.end)}</div>` : ''}
         <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(x.url)}">${esc(x.source)} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a> <span>(${x.count.toLocaleString('es-ES')})</span>`).join('<br>') : 'Aún sin opiniones'}</div>
         <div class="links"><a class="btn" href="${esc(i.href)}">Ver en Abonoteatro</a></div>
       </div></article>`;
@@ -134,9 +157,10 @@ document.addEventListener('error', e => {
 }, true);
 $('q').addEventListener('input', render);
 $('sort').addEventListener('change', render);
-['nw', 'top', 'rated'].forEach(id => $(id).addEventListener('click', e => { e.target.setAttribute('aria-pressed', !on(id)); render(); }));
+['nw', 'top'].forEach(id => $(id).addEventListener('click', e => { e.target.setAttribute('aria-pressed', !on(id)); render(); }));
 drawCats();
 render();
+$('strip').scrollLeft = 0;
 </script>
 </body>
 </html>
