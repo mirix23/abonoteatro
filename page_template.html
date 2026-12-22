@@ -58,7 +58,7 @@ function render() {
     return `<article class="card">
       <div class="score" style="background:${r ? col(r.score) : 'var(--none)'}">${r ? '<div>' + r.score.toLocaleString('es-ES', {minimumFractionDigits: 1}) + '<small>/10</small></div>' : '–'}</div>
       <div><div class="t">${isNew(i) ? '<span class="new">NUEVO</span>' : ''}${esc(i.title)}</div>
-      <div class="meta">${r ? r.count.toLocaleString('es-ES') + ' opiniones en Atrápalo' : 'Sin nota todavía'}</div>
+      <div class="meta">${i.category ? esc(i.category) + ' · ' : ''}${r ? r.count.toLocaleString('es-ES') + ' opiniones en Atrápalo' : 'Sin nota todavía'}</div>
       <div class="links"><a href="${esc(i.href)}">Abonoteatro</a>${r ? `<a href="${esc(r.url)}">Opiniones</a>` : ''}</div></div>
     </article>`;
   }).join('') : '<p class="empty">Nada que mostrar.</p>';

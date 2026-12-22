@@ -133,37 +133,55 @@ def login(page):
 
 
 
+SCRAPE_JS = r"""() => {
+  const out = [];
+  document.querySelectorAll('a[href]').forEach(a => {
+    if (a.closest('header, footer, nav, [role=dialog]')) return;
+    // la "tarjeta" es el contenedor más pequeño que tiene el enlace y un cartel (img)
+    let card = a, n = 0;
+    while (card && n < 6 && !card.querySelector('img')) { card = card.parentElement; n++; }
+    if (!card || !card.querySelector('img')) return;
+    const links = new Set([...card.querySelectorAll('a[href]')].map(x => x.href));
+    if (links.size > 3) return;  // contenedor demasiado grande (varias tarjetas)
+    const h = card.querySelector('h1,h2,h3,h4,h5,h6');
+    const img = card.querySelector('img');
+    const lines = (card.innerText || '').split('\n').map(s => s.trim()).filter(Boolean);
+    const first = lines.find(l => /[A-Za-zÁÉÍÓÚÑáéíóúñ]{3,}/.test(l) && !/€|^(ver|comprar|reservar|más info)/i.test(l)) || '';
+    const alt = (img && img.alt && img.alt.length > 3 && !/^(img|image|-)$/i.test(img.alt)) ? img.alt : '';
+    const sec = card.closest('section');
+    const sh = sec ? sec.querySelector('h1,h2,h3') : null;
+    out.push({href: a.href,
+              title: (h ? h.innerText : (first || alt)).trim(),
+              text: (card.innerText || '').trim().replace(/\s+/g, ' '),
+              category: sh ? sh.innerText.trim() : ''});
+  });
+  return out;
+}"""
+
+
 def scrape_abono(page, listing_url):
     page.goto(listing_url, wait_until="networkidle")
     if "/auth/login" in page.url:
         raise RuntimeError(f"La sesión no se inició: la web redirige al login. URL={page.url}")
-    for _ in range(6):
-        page.mouse.wheel(0, 4000)
-        page.wait_for_timeout(700)
+    for _ in range(25):  # recorre toda la página para que carguen todas las secciones
+        page.mouse.wheel(0, 1500)
+        page.wait_for_timeout(500)
+    page.wait_for_timeout(1500)
     DEBUG.mkdir(exist_ok=True)
     (DEBUG / "page.html").write_text(page.content(), encoding="utf-8")
-    page.screenshot(path=str(DEBUG / "page.png"), full_page=True)
-    items = page.evaluate(
-        """() => {
-          const root = document.querySelector('main') || document.body;
-          return [...root.querySelectorAll('a[href]')].map(a => {
-            const h = a.querySelector('h1,h2,h3,h4,h5');
-            const lines = (a.innerText || '').split('\\n').map(s => s.trim()).filter(Boolean);
-            const first = lines.find(l => l.length >= 4 && !/^[\\d€]/.test(l)) || '';
-            return {href: a.href, title: h ? h.innerText.trim() : first,
-                    text: (a.innerText || a.getAttribute('aria-label') || '').trim().replace(/\\s+/g, ' ')};
-          });
-        }"""
-    )
+    page.screenshot(path=str(DEBUG / "page.png"), full_page=False)
+    items = page.evaluate(SCRAPE_JS)
     found = {}
     for it in items:
         href = it["href"].split("#")[0]
         if not href.startswith(BASE) or IGNORE.search(href) or href.rstrip("/") in (BASE, listing_url.rstrip("/")):
             continue
-        if len(it["text"]) < 4:
+        title = re.sub(r"\s+", " ", it["title"]).strip()[:120]
+        if len(title) < 3:
             continue
-        found.setdefault(href, {"title": it["title"][:120] or it["text"][:80], "text": it["text"][:300]})
+        found.setdefault(href, {"title": title, "text": it["text"][:300], "category": it.get("category", "")})
     return found
+
 
 
 def scrape_atrapalo(page, urls):
@@ -257,6 +275,7 @@ def main():
             "href": href,
             "title": it["title"],
             "text": it["text"],
+            "category": it.get("category", ""),
             "first_seen": old.get("first_seen", NOW.isoformat()),
             "rating": None,
         }
