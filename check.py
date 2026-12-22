@@ -6,7 +6,9 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.parse
 import urllib.request
+from html.parser import HTMLParser
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -44,22 +46,40 @@ def notify(title, message, click=None, actions=None):
     urllib.request.urlopen(req, timeout=20).read()
 
 
+def same_title(a, b):
+    """Solo cuenta como el mismo evento si el título tiene exactamente las mismas palabras (ya normalizadas).
+    Nada de títulos que contengan o se parezcan: una palabra suelta como 'tour' no basta."""
+    ta, tb = a.split(), b.split()
+    if len(ta) == 1 and ta[0] in {"tour", "concierto", "espectaculo", "visita", "taller", "cine", "teatro", "entradas"}:
+        return False  # título de una sola palabra genérica: no identifica un evento
+    return bool(ta) and sorted(ta) == sorted(tb)
+
+
 def match_rating(item, atrapalo):
-    """Devuelve la ficha de Atrápalo que corresponde a la oferta, o None si no hay coincidencia clara."""
-    full, title = " " + norm(item["text"]) + " ", norm(item["title"])
-    best, best_score = None, 0.0
-    for a in atrapalo:
-        na = a["n"]
-        if len(na) >= 5 and f" {na} " in full:  # el título de Atrápalo aparece dentro del texto
-            sc = 1 + len(na) / 1000
-        elif title and na:
-            r = difflib.SequenceMatcher(None, title, na).ratio()
-            sc = r if r >= 0.88 else 0
-        else:
-            sc = 0
-        if sc > best_score:
-            best, best_score = a, sc
-    return best
+    """Devuelve la ficha de Atrápalo del mismo evento (mismas palabras en el título), o None."""
+    title = norm(item["title"])
+    hits = [a for a in atrapalo if same_title(a["n"], title)]
+    return max(hits, key=lambda a: a.get("count", 0)) if hits else None
+
+
+def match_fever(item, fever):
+    """Como match_rating, pero Fever repite títulos entre salas: si hay varios candidatos se decide por la sala
+    y, si sigue habiendo duda, no se asigna nada (mejor sin nota que una nota equivocada)."""
+    title, venue = norm(item["title"]), norm(item.get("venue", ""))
+    best = [a for a in fever if same_title(a["n"], title)]
+    if not best:
+        return None
+    generic = {"teatro", "teatros", "sala", "espacio", "gran", "club", "centro", "auditorio", "cultural"}
+    vt = set(venue.split()) - generic
+
+    def same_venue(a):  # comparten alguna palabra distintiva de la sala
+        return bool(a.get("nv")) and bool(vt & (set(a["nv"].split()) - generic))
+
+    if len(best) > 1:
+        best = [a for a in best if same_venue(a)]
+    elif best and venue and best[0].get("nv") and not same_venue(best[0]):
+        return None  # mismo título pero en otra sala: probablemente otra producción
+    return best[0] if len(best) == 1 else None
 
 
 def rating_text(it):
@@ -117,18 +137,8 @@ def tm_parse(html):
 
 def tm_match(title, slugs_norm):
     nt = norm(title)
-    best, best_sc = None, 0.0
-    for slug, ns in slugs_norm.items():
-        if not ns or not nt:
-            continue
-        if len(ns) >= 6 and f" {ns} " in f" {nt} ":
-            sc = 1 + len(ns) / 1000
-        else:
-            r = difflib.SequenceMatcher(None, nt, ns).ratio()
-            sc = r if r >= 0.86 else 0
-        if sc > best_sc:
-            best, best_sc = slug, sc
-    return best
+    hits = [slug for slug, ns in slugs_norm.items() if same_title(ns, nt)]
+    return hits[0] if len(hits) == 1 else None  # solo mismas palabras; si hay duda, sin nota
 
 
 def update_tm(data, titles):
@@ -163,10 +173,14 @@ def update_tm(data, titles):
     return slugs_norm
 
 
-def combine(ratings):
-    """Nota global = media de las fuentes ponderada por nº de opiniones."""
-    tot = sum(max(r["count"], 1) for r in ratings)
-    score = sum(r["score"] * max(r["count"], 1) for r in ratings) / tot
+def combine(ratings, equal=False):
+    """Nota global = media de las fuentes ponderada por nº de opiniones (teatro), o media simple de todas
+    las webs (cine, donde muchas fuentes no dan el número de votos)."""
+    if equal:
+        score = sum(r["score"] for r in ratings) / len(ratings)
+    else:
+        tot = sum(max(r["count"], 1) for r in ratings)
+        score = sum(r["score"] * max(r["count"], 1) for r in ratings) / tot
     return {"score": round(score, 1), "count": sum(r["count"] for r in ratings), "url": ratings[0]["url"]}
 
 
@@ -539,13 +553,271 @@ def scrape_atrapalo(page, urls):
     return [{**r, "n": norm(r["title"])} for r in out.values()]
 
 
+FEVER_URLS = ",".join(f"https://feverup.com/es/madrid/{s}" for s in (
+    "teatro-comedia-espectaculos", "teatro", "monologos", "musicales", "magia-mentalismo", "shows-improvisacion"))
+
+
+def scrape_fever(page, urls):
+    """Fever muestra en sus listados la nota de usuarios sobre 5 y el nº de valoraciones: '4.0 (495)'."""
+    out = {}
+    for url in urls:
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            page.wait_for_timeout(2500)
+            for _ in range(10):  # carga el resto de tarjetas del listado
+                page.mouse.wheel(0, 4000)
+                page.wait_for_timeout(450)
+            rows = page.evaluate(
+                """() => [...document.querySelectorAll('a[href*="/m/"]')].flatMap(a => {
+                      const t = (a.innerText || '').replace(/\\s+/g, ' ').trim();
+                      const m = t.match(/(?:^|\\s)(\\d\\.\\d)\\s*\\(([\\d.]+)\\)/);
+                      const ttl = a.getAttribute('title') || '';
+                      if (!m || !ttl) return [];
+                      return [{title: ttl, text: t, score: parseFloat(m[1]), count: parseInt(m[2].replace(/\\./g, '')), url: a.href.split('?')[0]}];
+                    })"""
+            )
+            for r in rows:
+                title, venue = r["title"], ""
+                parts = title.rsplit(" - ", 1)
+                if len(parts) == 2 and r["text"].startswith(parts[1]):  # el título acaba en " - <sala>"
+                    title, venue = parts
+                title = re.sub(r"\s+-\s+[^-]*\bde Madrid$", "", title).strip()
+                if r["score"] > 0 and r["count"] > 0:
+                    out[r["url"]] = {"title": title, "score": round(r["score"] * 2, 1), "count": r["count"],
+                                     "url": r["url"], "n": norm(title), "nv": norm(venue)}
+        except Exception as e:  # una fuente caída no debe romper todo
+            print(f"AVISO: no se pudo leer {url}: {e}", file=sys.stderr)
+    return list(out.values())
+
+
+# ---------- Revista Godot (media de críticos, sobre 5) ----------
+GODOT_URL = "https://revistagodot.com/valoraciones-obras-de-teatro/"
+
+
+class _Rows(HTMLParser):
+    """Recoge las filas de las tablas de una página como listas de textos de celda."""
+
+    def __init__(self):
+        super().__init__()
+        self.rows, self._row, self._cell = [], None, None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self._row = []
+        elif tag in ("td", "th") and self._row is not None:
+            self._cell = []
+
+    def handle_data(self, data):
+        if self._cell is not None:
+            self._cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self._row is not None and self._cell is not None:
+            self._row.append(re.sub(r"\s+", " ", "".join(self._cell)).strip())
+            self._cell = None
+        elif tag == "tr" and self._row is not None:
+            if self._row:
+                self.rows.append(self._row)
+            self._row = None
+
+
+def godot_parse(html):
+    p = _Rows()
+    p.feed(html)
+    out = []
+    for row in p.rows:
+        if len(row) < 3:
+            continue
+        try:
+            media = float(row[1].replace(",", "."))
+        except ValueError:
+            continue  # cabecera, o obra con menos de 3 valoraciones (sin media)
+        votes = sum(1 for c in row[2:] if re.fullmatch(r"\d+([.,]\d+)?", c))
+        title = re.sub(r"\([^)]*\)", " ", row[0]).strip()  # "La Verbena de la Paloma (T. Zarzuela)" -> sin la sala
+        if title and media > 0 and votes:
+            out.append({"title": title, "score": round(media * 2 if media <= 5 else media, 1), "count": votes,
+                        "url": GODOT_URL, "n": norm(title)})
+    return out
+
+
+def scrape_godot():
+    req = urllib.request.Request(GODOT_URL, headers={"User-Agent": UA})
+    return godot_parse(urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace"))
+
+
+def match_godot(item, godot):
+    title = norm(item["title"])
+    hits = [g for g in godot if same_title(g["n"], title)]
+    return hits[0] if len(hits) == 1 else None
+
+
+# ---------- Cine: FilmAffinity e IMDb (media simple, sin ponderar por votos) ----------
+# IMDb se lee de sus conjuntos de datos oficiales (datasets.imdbws.com, uso personal no comercial),
+# no de sus páginas, cuyo robots.txt prohíbe a los robots.
+FILM_BUDGET_S = 150  # tiempo máximo por ejecución; lo que falte se completa en las siguientes
+
+
+def ascii_slug(s, sep):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", sep, s).strip(sep)
+
+
+def _clean_year(t):
+    return re.sub(r"\s*\(\d{4}\)\s*$", "", t).strip()
+
+
+def film_sources(page, title):
+    """Nota de FilmAffinity (sobre 10) y, si la encuentra, el título original y el año de la película.
+    El título de Abonoteatro puede estar en español o en inglés: se acepta la ficha si el título en
+    español O el título original tienen exactamente las mismas palabras; si hay duda, no cuenta."""
+    nt = norm(title)
+    srcs, orig, year = [], "", None
+    try:
+        page.goto("https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(title) + "&stype=title",
+                  wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(800)
+        if re.search(r"/film\d+\.html", page.url):  # un único resultado: FilmAffinity redirige a la ficha
+            links = [page.url]
+        else:
+            cands = page.eval_on_selector_all('a[href*="/film"][href$=".html"]',
+                                              "els => els.map(e => ({t: (e.title || e.textContent || '').trim(), h: e.href}))")
+            exact = [c["h"] for c in cands if c["t"] and same_title(norm(_clean_year(c["t"])), nt)]
+            # título en español idéntico, o (título en inglés) los primeros resultados, que se verifican por el título original
+            links = exact[:1] or list(dict.fromkeys(c["h"] for c in cands))[:3]
+        for link in links:
+            if page.url != link:
+                page.goto(link, wait_until="domcontentloaded", timeout=30000)
+            txt = page.evaluate("""() => {
+                const r = document.querySelector('#movie-rat-avg');
+                const dd = [...document.querySelectorAll('dt')].find(d => /original/i.test(d.textContent));
+                const y = document.querySelector('[itemprop="datePublished"]');
+                const rc = document.querySelector('[itemprop="ratingCount"]');
+                return {r: r ? (r.getAttribute('content') || r.textContent) : '', o: dd && dd.nextElementSibling ? dd.nextElementSibling.textContent : '',
+                        h1: (document.querySelector('h1') || {}).textContent || '', y: y ? y.textContent : '',
+                        c: rc ? (rc.getAttribute('content') || rc.textContent) : ''};
+            }""")
+            o = re.sub(r"\s+", " ", txt.get("o") or "").strip()
+            o = re.sub(r"\s*aka.*$", "", o, flags=re.I)
+            m = re.search(r"\d+([.,]\d+)?", txt.get("r") or "")
+            if m and (same_title(norm(_clean_year(txt.get("h1", ""))), nt) or (o and same_title(norm(o), nt))):
+                fc = re.sub(r"\D", "", txt.get("c") or "")
+                srcs.append({"source": "FilmAffinity", "score": round(float(m.group(0).replace(",", ".")), 1),
+                             "count": int(fc) if fc else 0, "url": link})
+                orig = o
+                ym = re.search(r"(19|20)\d\d", txt.get("y") or "") or re.search(r"\(((?:19|20)\d\d)\)", txt.get("h1") or "")
+                year = int(ym.group(0).strip("()")) if ym else None
+                break
+    except Exception as e:
+        print(f"AVISO: FilmAffinity no disponible para {title!r}: {str(e)[:100]}", file=sys.stderr)
+    return srcs, orig, year
+
+
+def update_films(page, data, titles):
+    """Con caché: 7 días si hubo resultado, 2 días si no. Se detiene al agotar el tiempo."""
+    cache = data.setdefault("films", {})
+    t0, done = time.time(), 0
+    for title in titles:
+        nt = norm(title)
+        c = cache.get(nt)
+        if c and "title" in c and NOW - datetime.fromisoformat(c["at"]) < timedelta(days=7 if c["srcs"] else 2):
+            continue
+        if time.time() - t0 > FILM_BUDGET_S:
+            print("Tiempo máximo de notas de cine alcanzado: el resto se completa en la próxima ejecución")
+            break
+        srcs, orig, year = film_sources(page, title)
+        cache[nt] = {"at": NOW.isoformat(), "srcs": srcs, "orig": orig, "year": year, "title": title}
+        done += 1
+        time.sleep(1)
+    print(f"{done} películas consultadas")
+
+
+IMDB_BASICS = "https://datasets.imdbws.com/title.basics.tsv.gz"
+IMDB_RATINGS = "https://datasets.imdbws.com/title.ratings.tsv.gz"
+
+
+def imdb_lookup(basics, ratings, wants):
+    """basics / ratings: líneas (bytes) de los TSV oficiales de IMDb. wants: {clave: {"names": {títulos normalizados}, "year": año o None}}.
+    Devuelve {clave: (tconst, nota, votos)}. Solo se acepta una ficha si el título (original o local) tiene
+    exactamente las mismas palabras y el año coincide (±1); si hay duda, no se asigna nada."""
+    names = set().union(*(w["names"] for w in wants.values())) if wants else set()
+    index = {}
+    for raw in basics:
+        if b"\tmovie\t" not in raw:
+            continue
+        f = raw.decode("utf-8", "replace").rstrip("\n").split("\t")
+        if len(f) < 6 or f[1] != "movie":
+            continue
+        for nm in {norm(f[2]), norm(f[3])}:
+            if nm and nm in names:
+                index.setdefault(nm, []).append((f[0], int(f[5]) if f[5].isdigit() else None))
+    wanted = {t for v in index.values() for t, _ in v}
+    rates = {}
+    for raw in ratings:
+        f = raw.decode("utf-8", "replace").rstrip("\n").split("\t")
+        if len(f) >= 3 and f[0] in wanted:
+            try:
+                rates[f[0]] = (float(f[1]), int(f[2]))
+            except ValueError:
+                pass
+    out = {}
+    for key, w in wants.items():
+        cands = {}
+        for nm in w["names"]:
+            for t, y in index.get(nm, []):
+                if t in rates and (w["year"] is None or y is None or abs(y - w["year"]) <= 1):
+                    cands[t] = rates[t]
+        if len(cands) == 1 or (cands and w["year"] is not None):  # varias películas con ese título y sin año: no se arriesga
+            t = max(cands, key=lambda k: cands[k][1])
+            out[key] = (t, cands[t][0], cands[t][1])
+    return out
+
+
+def _gz_lines(url):
+    import gzip
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    return gzip.GzipFile(fileobj=urllib.request.urlopen(req, timeout=90))
+
+
+def update_imdb(data):
+    """Añade la nota de IMDb a cada película (caché: 7 días si hubo nota, 2 si no)."""
+    cache = data.get("films", {})
+    wants = {}
+    for key, c in cache.items():
+        if not c.get("title"):
+            continue
+        has = any(x["source"] == "IMDb" for x in c["srcs"])
+        if c.get("imdb_at") and NOW - datetime.fromisoformat(c["imdb_at"]) < timedelta(days=7 if has else 2):
+            continue
+        names = {n for n in (norm(c.get("orig", "")), norm(c["title"])) if n}
+        if names:
+            wants[key] = {"names": names, "year": c.get("year")}
+    if not wants:
+        return
+    print(f"Leyendo los datos oficiales de IMDb para {len(wants)} películas…")
+    res = imdb_lookup(_gz_lines(IMDB_BASICS), _gz_lines(IMDB_RATINGS), wants)
+    for key in wants:
+        c = cache[key]
+        c["srcs"] = [x for x in c["srcs"] if x["source"] != "IMDb"]
+        if key in res:
+            t, sc, votes = res[key]
+            c["srcs"].append({"source": "IMDb", "score": round(sc, 1), "count": votes, "url": f"https://www.imdb.com/title/{t}/"})
+        c["imdb_at"] = NOW.isoformat()
+    print(f"{len(res)} películas con nota de IMDb")
+
+
 # ---------- salida ----------
 def build_page(data, pages_url):
     items = sorted(
         data["items"].values(),
         key=lambda i: (-(i["rating"]["score"] if i.get("rating") else -1), i["title"].lower()),
     )
-    payload = {"updated": NOW.isoformat(), "items": items, "horizon": data.get("horizon") or ""}
+    # m = votos de referencia de la media bayesiana. Por defecto manda page_template.html (20 teatro, 500 cine);
+    # si defines las variables RATING_M_TEATRO / RATING_M_CINE en el workflow, mandan ellas.
+    m = {}
+    for k, name in (("teatro", "RATING_M_TEATRO"), ("cine", "RATING_M_CINE")):
+        if env(name).strip().isdigit() and int(env(name)) > 0:
+            m[k] = int(env(name))
+    payload = {"updated": NOW.isoformat(), "items": items, "horizon": data.get("horizon") or "", "config": {"m": m}}
     html = TEMPLATE.read_text(encoding="utf-8").replace("__DATA__", json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c"))
     DOCS.mkdir(exist_ok=True)
     (DOCS / "index.html").write_text(html, encoding="utf-8")
@@ -580,6 +852,17 @@ def main():
             print(f"{len(atra)} fichas leídas en Atrápalo")
             if atra:
                 data["atrapalo"], data["atrapalo_at"] = atra, NOW.isoformat()
+            fever = scrape_fever(ctx.new_page(), [u.strip() for u in env("FEVER_URLS", FEVER_URLS).split(",") if u.strip()])
+            print(f"{len(fever)} fichas con nota leídas en Fever")
+            if fever:
+                data["fever"] = fever
+            try:
+                godot = scrape_godot()
+                print(f"{len(godot)} obras con media en Revista Godot")
+                if godot:
+                    data["godot"] = godot
+            except Exception as e:
+                print(f"AVISO: Revista Godot no disponible: {e}", file=sys.stderr)
         days_stale = not data.get("days_at") or NOW - datetime.fromisoformat(data["days_at"]) > timedelta(hours=6)
         if new or days_stale or first_run:
             try:
@@ -589,6 +872,17 @@ def main():
                     data["days"], data["horizon"], data["days_at"] = days, last, NOW.isoformat()
             except Exception as e:  # sin este dato el filtro de fecha usa el periodo en cartel
                 print(f"AVISO: funciones por día no disponibles: {e}", file=sys.stderr)
+        film_titles = sorted({it["title"] for it in found.values()
+                              if any(norm(c).startswith("cine") for c in (it.get("categories") or [it.get("category", "")]))})
+        if film_titles:
+            try:
+                update_films(ctx.new_page(), data, film_titles)
+            except Exception as e:
+                print(f"AVISO: notas de cine no disponibles: {e}", file=sys.stderr)
+            try:
+                update_imdb(data)
+            except Exception as e:
+                print(f"AVISO: IMDb no disponible: {e}", file=sys.stderr)
         browser.close()
 
     slugs_norm = {}
@@ -634,12 +928,21 @@ def main():
         r = match_rating(items[href], data["atrapalo"])
         if r:
             srcs.append({"source": "Atrápalo", "score": r["score"], "count": r["count"], "url": r["url"]})
+        fv = match_fever(items[href], data.get("fever") or [])
+        if fv:
+            srcs.append({"source": "Fever", "score": fv["score"], "count": fv["count"], "url": fv["url"]})
         slug = tm_match(it["title"], slugs_norm) if slugs_norm else None
         c = data.get("tm", {}).get(slug) if slug else None
         if c and c.get("score") is not None:
             srcs.append({"source": "Teatro Madrid", "score": c["score"], "count": c["count"], "url": c["url"]})
+        gd = match_godot(items[href], data.get("godot") or [])
+        if gd:
+            srcs.append({"source": "Revista Godot", "score": gd["score"], "count": gd["count"], "url": gd["url"]})
+        is_film = any(norm(c).startswith("cine") for c in items[href]["categories"])
+        if is_film:
+            srcs += (data.get("films", {}).get(norm(it["title"])) or {}).get("srcs", [])
         items[href]["ratings"] = srcs
-        items[href]["rating"] = combine(srcs) if srcs else None
+        items[href]["rating"] = combine(srcs, equal=is_film) if srcs else None
     data["items"] = items
     data["baseline_done"] = True
     data["seen"] = sorted(seen | set(found))
