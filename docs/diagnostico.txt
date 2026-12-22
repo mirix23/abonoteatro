@@ -1,15 +1,12 @@
-Actualizado: 2026-12-22T16:41:04.085228+00:00
+Actualizado: 2026-12-22T17:37:24.383954+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 36 fichas con nota
-Catálogo: 0 fichas. Eventos por enlazar: 9. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 170s).
-Fichas del catálogo con 'pegados': ninguna
+Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
 
 COINCIDENCIAS APROXIMADAS (22)
-Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
+Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
 Teatro Madrid: «Swing Machine Orchestra» [Sala Galileo Galilei]  ≈  «swing machine orchestra paseando el swing»
@@ -31,7 +28,7 @@ Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier L
 Teatro Madrid: «Magia De Cerca…Muy De Cerca» [Sala Houdini]  ≈  «pablo cerastes magia de cerca muy de cerca»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (312)
+EVENTOS SIN NOTA (311)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -100,7 +97,6 @@ Divorciados Al Borde De Un Ataque De Nervios [Teatro De Las Aguas]
 Dos Gordos muy Grasiosos [La Bruja Canalla]
 EL MUERTO [Teatro De Las Aguas]
 ELLAS [Espacio Broadway]
-EN BRUTO [Sala Galileo Galilei]
 El Director [Mk2 Palacio De Hielo]
 El Gato Con Sombrero [Mk2 Palacio De Hielo]
 El Imitador [Gran Teatro Pavón]
@@ -345,13 +341,4 @@ Zanahoria [Parada 42]
 ¿VIVIR EN EL ESTRECHO? [Off Latina]
 Ávila y los 700 belenes [Burger King Plaza de Sta. Teresa de Jesús (Ávila)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (9)
-A Todo Ritmo [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-EL CRIMEN DE LA OFICINA [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-ELLAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Mágicas Navidades + Ice Festival [Parque Mágicas Navidades] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Noche De Coños [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-SE BUSCA COMPI [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-SOLTERONAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-TOC [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-UNA NOTA EN MADRID [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
