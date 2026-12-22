@@ -134,52 +134,51 @@ def login(page):
 
 
 SCRAPE_JS = r"""() => {
+  // Las tarjetas de obra no son enlaces: cada una es un contenedor con UN cartel (img con alt = título),
+  // el nombre de la sala y un botón con precio.
   const out = [];
-  document.querySelectorAll('a[href]').forEach(a => {
-    if (a.closest('header, footer, nav, [role=dialog]')) return;
-    // la "tarjeta" es el contenedor más pequeño que tiene el enlace y un cartel (img)
-    let card = a, n = 0;
-    while (card && n < 6 && !card.querySelector('img')) { card = card.parentElement; n++; }
-    if (!card || !card.querySelector('img')) return;
-    const links = new Set([...card.querySelectorAll('a[href]')].map(x => x.href));
-    if (links.size > 3) return;  // contenedor demasiado grande (varias tarjetas)
-    const h = card.querySelector('h1,h2,h3,h4,h5,h6');
-    const img = card.querySelector('img');
-    const lines = (card.innerText || '').split('\n').map(s => s.trim()).filter(Boolean);
-    const first = lines.find(l => /[A-Za-zÁÉÍÓÚÑáéíóúñ]{3,}/.test(l) && !/€|^(ver|comprar|reservar|más info)/i.test(l)) || '';
-    const alt = (img && img.alt && img.alt.length > 3 && !/^(img|image|-)$/i.test(img.alt)) ? img.alt : '';
-    const sec = card.closest('section');
-    const sh = sec ? sec.querySelector('h1,h2,h3') : null;
-    out.push({href: a.href,
-              title: (h ? h.innerText : (first || alt)).trim(),
-              text: (card.innerText || '').trim().replace(/\s+/g, ' '),
-              category: sh ? sh.innerText.trim() : ''});
+  document.querySelectorAll('img[alt]').forEach(img => {
+    const title = (img.alt || '').trim();
+    if (title.length < 3 || img.closest('header, footer, nav, [role=dialog]')) return;
+    let card = img, up = img.parentElement, n = 0;
+    while (up && n < 7 && up.querySelectorAll('img[alt]').length === 1) { card = up; up = up.parentElement; n++; }
+    const text = (card.innerText || '').trim();
+    if (!/\d,\d\d\s*€/.test(text)) return;  // sin precio no es una oferta
+    const venueEl = [...card.querySelectorAll('[title]')].find(e => e.getAttribute('title').trim() !== title && e.getAttribute('title').trim().length > 2);
+    const chip = card.querySelector('span[class*="border-lime"], span[class*="rounded-md"]');
+    out.push({title: title,
+              venue: venueEl ? venueEl.getAttribute('title').trim() : '',
+              category: (chip ? chip.innerText : '').trim(),
+              text: text.replace(/\s+/g, ' ')});
   });
   return out;
 }"""
 
 
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()).strip("-")
+
+
 def scrape_abono(page, listing_url):
     page.goto(listing_url, wait_until="networkidle")
+    print(f"Leyendo {listing_url} -> URL final: {page.url}")
     if "/auth/login" in page.url:
         raise RuntimeError(f"La sesión no se inició: la web redirige al login. URL={page.url}")
-    for _ in range(25):  # recorre toda la página para que carguen todas las secciones
+    for _ in range(30):  # recorre toda la página para que carguen todas las secciones
         page.mouse.wheel(0, 1500)
-        page.wait_for_timeout(500)
+        page.wait_for_timeout(450)
     page.wait_for_timeout(1500)
     DEBUG.mkdir(exist_ok=True)
     (DEBUG / "page.html").write_text(page.content(), encoding="utf-8")
     page.screenshot(path=str(DEBUG / "page.png"), full_page=False)
-    items = page.evaluate(SCRAPE_JS)
     found = {}
-    for it in items:
-        href = it["href"].split("#")[0]
-        if not href.startswith(BASE) or IGNORE.search(href) or href.rstrip("/") in (BASE, listing_url.rstrip("/")):
-            continue
+    for it in page.evaluate(SCRAPE_JS):
         title = re.sub(r"\s+", " ", it["title"]).strip()[:120]
-        if len(title) < 3:
-            continue
-        found.setdefault(href, {"title": title, "text": it["text"][:300], "category": it.get("category", "")})
+        venue = re.sub(r"\s+", " ", it["venue"]).strip()[:80]
+        # Abonoteatro no da enlace propio a cada obra: usamos una clave estable y enlazamos a la programación
+        key = f"{BASE}/programacion#{slug(title)}-{slug(venue)}"
+        found.setdefault(key, {"title": title, "venue": venue, "category": it["category"][:60],
+                               "text": f"{title} {venue} {it['category']}"[:300]})
     return found
 
 
@@ -240,7 +239,7 @@ def build_page(data, pages_url):
 def main():
     from playwright.sync_api import sync_playwright
 
-    listing = env("LISTING_URL", f"{BASE}/dashboard")
+    listing = env("LISTING_URL", f"{BASE}/programacion").strip()
     atra_urls = [u.strip() for u in env("ATRAPALO_URLS", "https://www.atrapalo.com/entradas/madrid/").split(",") if u.strip()]
     pages_url = env("PAGES_URL")
     first_run = not STATE.exists()
@@ -276,6 +275,7 @@ def main():
             "title": it["title"],
             "text": it["text"],
             "category": it.get("category", ""),
+            "venue": it.get("venue", ""),
             "first_seen": old.get("first_seen", NOW.isoformat()),
             "rating": None,
         }
