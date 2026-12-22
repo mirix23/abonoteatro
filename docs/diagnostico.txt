@@ -1,18 +1,19 @@
-Actualizado: 2026-12-22T16:19:37.510483+00:00
+Actualizado: 2026-12-22T16:41:04.085228+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
 Listados de Atrápalo: 36 fichas con nota
-Catálogo: 0 fichas. Eventos por enlazar: 4. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 360s).
+Catálogo: 0 fichas. Eventos por enlazar: 9. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 170s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
 
-COINCIDENCIAS APROXIMADAS (21)
+COINCIDENCIAS APROXIMADAS (22)
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
 Teatro Madrid: «Swing Machine Orchestra» [Sala Galileo Galilei]  ≈  «swing machine orchestra paseando el swing»
+Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Teatro Madrid: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «extasis erotic cabaret show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
@@ -30,7 +31,7 @@ Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier L
 Teatro Madrid: «Magia De Cerca…Muy De Cerca» [Sala Houdini]  ≈  «pablo cerastes magia de cerca muy de cerca»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (305)
+EVENTOS SIN NOTA (312)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -38,6 +39,7 @@ EVENTOS SIN NOTA (305)
 3 patas pa un banco [La Otra Movida]
 3 patas pa un banco [La Parroquia Del Humor]
 A Bocajarro [La Otra Movida]
+A Todo Ritmo [Espacio Broadway]
 A bocajarro [La Bruja Canalla]
 A la orilla de la île Saint-Louis [Sala De Teatro Bululú2120]
 AbraKidAbra [Esto Es Magia]
@@ -97,6 +99,7 @@ Distopía y astigmatismo [La Bruja Canalla]
 Divorciados Al Borde De Un Ataque De Nervios [Teatro De Las Aguas]
 Dos Gordos muy Grasiosos [La Bruja Canalla]
 EL MUERTO [Teatro De Las Aguas]
+ELLAS [Espacio Broadway]
 EN BRUTO [Sala Galileo Galilei]
 El Director [Mk2 Palacio De Hielo]
 El Gato Con Sombrero [Mk2 Palacio De Hielo]
@@ -208,6 +211,7 @@ Monólogos en La Bruja Canalla [La Bruja Canalla]
 Movistar Estudiantes . Temporada 2026/27 [Movistar Arena Baloncesto]
 Museo Lázaro Galdiano [Museo Lázaro Galdiano]
 Museo de la Felicidad [Museo de la Felicidad]
+Mágicas Navidades + Ice Festival [Parque Mágicas Navidades]
 NO DISPARES QUE TE CUENTO [Off Latina]
 NO MIRES ATRÁS... [Espacio Broadway]
 NUMERO DESCONOCIDO [Espacio Gran Vía]
@@ -239,8 +243,10 @@ Ratones Al Ataque: Operación Navidad [Mk2 Palacio De Hielo]
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo]
 Ruta Por Chinchón [Convento De Las Clarisas]
+SE BUSCA COMPI [Espacio Broadway]
 SIN PREJUICIO [Teatro De Las Aguas]
 SOLTERO Y ENTERO [Teatro De Las Aguas]
+SOLTERONAS [Espacio Broadway]
 Salvador Dali Infinito [Palacio De Gaviria]
 Scrooge Y Los Fantasmas De La Navidad [Mk2 Palacio De Hielo]
 Semen [Teatro Arlequín Gran Vía]
@@ -267,6 +273,7 @@ Sweet Space Museum – Enero [Sweet Space Museum]
 TANTRA EN CARABANCHEL [Teatro Arlequín Gran Vía]
 TARDEOKÉ: ¡El concurso musical más divertido! [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei]
+TOC [Espacio Broadway]
 TOLEDO NAVIDEÑO [Plaza De Zocodover (Toledo)]
 TRAUMATIZADES. Micro abierto [Espacio Gran Vía]
 TRIBUTO A NINA SIMONE - EUNICE [Sala Galileo Galilei]
@@ -298,6 +305,7 @@ Tres En Raya [Sala De Teatro Bululú2120]
 Trifulca [La Otra Movida]
 Trifulca [Parada 42]
 UN REGALO DIFERENTE [La Butaca Amarilla]
+UNA NOTA EN MADRID [Espacio Broadway]
 Un Argentino En Madrid [La Otra Movida]
 Un Argentino En Madrid [Parada 42]
 VILLANAS [Teatro Arlequín Gran Vía]
@@ -337,8 +345,13 @@ Zanahoria [Parada 42]
 ¿VIVIR EN EL ESTRECHO? [Off Latina]
 Ávila y los 700 belenes [Burger King Plaza de Sta. Teresa de Jesús (Ávila)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (4)
-NO MIRES ATRÁS... [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-OTRA OLA DISTÓPICA [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Ya Verás [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-¿Quién Teme Al Lobo Feroz? [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (9)
+A Todo Ritmo [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+EL CRIMEN DE LA OFICINA [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+ELLAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Mágicas Navidades + Ice Festival [Parque Mágicas Navidades] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Noche De Coños [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+SE BUSCA COMPI [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+SOLTERONAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+TOC [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+UNA NOTA EN MADRID [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
