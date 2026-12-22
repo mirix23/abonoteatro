@@ -34,8 +34,10 @@ def norm(s):
     return " ".join(toks)
 
 
-def notify(title, message, click=None, actions=None):
+def notify(title, message, click=None, actions=None, priority=None):
     body = {"topic": env("NTFY_TOPIC"), "title": title, "message": message, "tags": ["performing_arts"]}
+    if priority:
+        body["priority"] = priority
     if click:
         body["click"] = click
     if actions:
@@ -1147,7 +1149,13 @@ def main():
     data["baseline_done"] = True
     data["seen"] = sorted(seen | set(found))
 
-    # avisos
+    # avisos (el vigilante rápido, watch.py, ya avisó de las obras nuevas que vio: no se repiten)
+    try:
+        fast_seen = set(json.loads(Path("fast.json").read_text()).get("seen", [])) if Path("fast.json").exists() else set()
+    except Exception:
+        fast_seen = set()
+    new_all = new
+    new = [h for h in new if h not in fast_seen]
     abono_btn = [{"action": "view", "label": "Abrir Abonoteatro", "url": f"{BASE}/programacion"}]
     if first_run:
         notify("Abonoteatro: avisos activados", f"Todo listo. Controlo {len(found)} ofertas y te aviso de las nuevas.", pages_url or listing)
@@ -1155,10 +1163,10 @@ def main():
         for h in new:
             it = items[h]
             btn = [{"action": "view", "label": "Abrir Abonoteatro", "url": it.get("url") or f"{BASE}/programacion"}]
-            notify(f"Nuevo: {it['title']}", rating_text(it), pages_url or h, btn)
+            notify(f"Nuevo: {it['title']}", rating_text(it), pages_url or h, btn, priority=5)
     elif new:
         lines = [f"{items[h]['title']} — {rating_text(items[h])}" for h in new[:8]]
-        notify(f"{len(new)} novedades en Abonoteatro", "\n".join(lines), pages_url or listing, abono_btn)
+        notify(f"{len(new)} novedades en Abonoteatro", "\n".join(lines), pages_url or listing, abono_btn, priority=5)
 
     STATE.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     build_page(data, pages_url)
