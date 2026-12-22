@@ -21,6 +21,7 @@ IGNORE = re.compile(r"/(auth|faq|consultas|incidencias|comprar|regala|logout|per
 NOISE = {"el", "la", "los", "las", "de", "del", "y", "un", "una", "en", "madrid", "musical", "temporada", "show", "obra", "the"}
 NOW = datetime.now(timezone.utc)
 PAGE = None
+ATRA_REPORT = []   # líneas del informe de Atrápalo (debug/atrapalo.txt y docs/diagnostico.txt)
 
 
 # ---------- utilidades ----------
@@ -601,7 +602,8 @@ def scrape_atrapalo(page, urls):
     out = {}
     for url in urls:
         try:
-            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            ATRA_REPORT.append(f"Listado {url}: HTTP {resp.status if resp else '?'}, título de la página «{page.title()[:80]}»")
             for _ in range(8):  # hasta 8 páginas / cargas
                 for _ in range(5):
                     page.mouse.wheel(0, 5000)
@@ -635,6 +637,8 @@ def scrape_atrapalo(page, urls):
                 page.wait_for_timeout(2500)
         except Exception as e:  # una fuente caída no debe romper todo
             print(f"AVISO: no se pudo leer {url}: {e}", file=sys.stderr)
+            ATRA_REPORT.append(f"Listado {url}: ERROR {type(e).__name__}: {str(e)[:120]}")
+    ATRA_REPORT.append(f"Listados de Atrápalo: {len(out)} fichas con nota")
     return [{**r, "n": norm(r["title"])} for r in out.values()]
 
 
@@ -681,11 +685,27 @@ ES_MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio
              "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
 
 
-def atra_catalog():
+def atra_catalog(page=None):
     """Todas las fichas de espectáculos de Atrápalo (su sitemap público), como [{'n': título del enlace normalizado, 'url', 'slug'}]."""
     import gzip
-    req = urllib.request.Request(ATRA_SITEMAP, headers={"User-Agent": UA})
-    xml = gzip.decompress(urllib.request.urlopen(req, timeout=60).read()).decode("utf-8", "replace")
+
+    def unzip(raw):
+        try:
+            return gzip.decompress(raw).decode("utf-8", "replace")
+        except Exception:
+            return raw.decode("utf-8", "replace")  # ya viene descomprimido
+    try:
+        req = urllib.request.Request(ATRA_SITEMAP, headers={"User-Agent": UA})
+        xml = unzip(urllib.request.urlopen(req, timeout=60).read())
+    except Exception as e:  # la web puede rechazar las lecturas simples: se prueba con el navegador
+        ATRA_REPORT.append(f"Sitemap por HTTP simple: ERROR {type(e).__name__}: {str(e)[:100]}")
+        if page is None:
+            raise
+        r = page.context.request.get(ATRA_SITEMAP, timeout=60000)
+        ATRA_REPORT.append(f"Sitemap con el navegador: HTTP {r.status}, {len(r.body())} bytes")
+        if not r.ok:
+            raise RuntimeError(f"sitemap de Atrápalo: HTTP {r.status}")
+        xml = unzip(r.body())
     out = []
     for url in re.findall(r"<loc>\s*(https://www\.atrapalo\.com/entradas/[^<\s]+_e\d+/?)\s*</loc>", xml):
         slug = re.sub(r"_e\d+/?$", "", url.rstrip("/").split("/entradas/", 1)[1])
@@ -878,8 +898,9 @@ def update_atrapalo_events(page, data, found, listing):
             continue
         todo.append((href, it))
     if not todo:
+        ATRA_REPORT.append("Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)")
         return
-    catalog = atra_catalog()
+    catalog = atra_catalog(page)
     index = {}
     for e in catalog:
         for t in set(e["n"].split()) - GENERIC_TITLE:
@@ -971,22 +992,18 @@ def update_atrapalo_events(page, data, found, listing):
             if not pending:  # con fichas sin leer (tiempo agotado o error) se reintenta en la próxima ejecución
                 ev_cache[href] = {"v": ATRA_V, "at": NOW.isoformat(), "entry": None}
     print(f"{fetched} fichas de Atrápalo leídas ({len(failed)} con el navegador); {linked} eventos enlazados")
-    try:  # informe para diagnosticar: qué pasó con el catálogo, las lecturas y los eventos vigilados
-        watch = [w.strip() for w in env("ATRA_WATCH", "pegados,rosa 14,royal gag").split(",") if w.strip()]
-        lines = [f"Catálogo: {len(catalog)} fichas. Eventos por enlazar: {len(todo)}. Fichas leídas: {fetched}. "
-                 f"Fallos de lectura HTTP: {len(failed)}. Tiempo: {time.time() - t0:.0f}s (límite {budget}s).",
-                 "Fichas del catálogo con 'pegados' en el enlace: " + ", ".join(e["url"] for e in catalog if "pegados" in e["n"]) or "ninguna"]
-        if ATRA_ERR:
-            lines += ["", "ERRORES DE LECTURA (primeros 8):"] + [f"  {u} -> {m}" for u, m in list(ATRA_ERR.items())[:8]]
-        for href, it in todo:
-            if any(w in norm(it["title"]) for w in watch):
-                lines += ["", f"EVENTO: {it['title']} [{it.get('venue', '')}] {it.get('start', '')[:10]}…{it.get('end', '')[:10]}",
-                          "  candidatas: " + (", ".join(e["slug"] for e in cands[href]) or "ninguna"),
-                          "  resultado: " + ("ENLAZADO" if (ev_cache.get(href) or {}).get("entry") else " | ".join(ATRA_DIAG.get(href, ["sin datos"])))]
-        DEBUG.mkdir(exist_ok=True)
-        (DEBUG / "atrapalo.txt").write_text("\n".join(lines), encoding="utf-8")
-    except Exception as ex:
-        print(f"AVISO: no se pudo escribir debug/atrapalo.txt: {ex}", file=sys.stderr)
+    watch = [w.strip() for w in env("ATRA_WATCH", "pegados,rosa 14,royal gag").split(",") if w.strip()]
+    ATRA_REPORT.append(f"Catálogo: {len(catalog)} fichas. Eventos por enlazar: {len(todo)}. Fichas leídas: {fetched}. "
+                       f"Fallos de lectura HTTP: {len(failed)}. Tiempo: {time.time() - t0:.0f}s (límite {budget}s).")
+    ATRA_REPORT.append("Fichas del catálogo con 'pegados': " + (", ".join(e["url"] for e in catalog if "pegados" in e["n"]) or "ninguna"))
+    if ATRA_ERR:
+        ATRA_REPORT.append("ERRORES DE LECTURA (primeros 8):")
+        ATRA_REPORT.extend(f"  {u} -> {m}" for u, m in list(ATRA_ERR.items())[:8])
+    for href, it in todo:
+        if any(w in norm(it["title"]) for w in watch):
+            ATRA_REPORT.extend([f"EVENTO: {it['title']} [{it.get('venue', '')}] {it.get('start', '')[:10]}…{it.get('end', '')[:10]}",
+                                "  candidatas: " + (", ".join(e["slug"] for e in cands[href]) or "ninguna"),
+                                "  resultado: " + ("ENLAZADO" if (ev_cache.get(href) or {}).get("entry") else " | ".join(ATRA_DIAG.get(href, ["sin datos"])))])
 
 
 # ---------- Revista Godot (media de críticos, sobre 5) ----------
@@ -1248,7 +1265,8 @@ def main():
             for e in data.get(lst) or []:
                 if e.get("title"):
                     e["n"] = norm(e["title"])
-        if new or stale or first_run:
+        manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+        if new or stale or first_run or manual:
             atra = scrape_atrapalo(ctx.new_page(), atra_urls)
             print(f"{len(atra)} fichas leídas en Atrápalo")
             if atra:
@@ -1257,6 +1275,12 @@ def main():
             update_atrapalo_events(ctx.new_page(), data, found, data.get("atrapalo") or [])
         except Exception as e:
             print(f"AVISO: catálogo de Atrápalo no disponible: {e}", file=sys.stderr)
+            ATRA_REPORT.append(f"ERROR en el catálogo de Atrápalo: {type(e).__name__}: {str(e)[:200]}")
+        try:
+            DEBUG.mkdir(exist_ok=True)
+            (DEBUG / "atrapalo.txt").write_text("\n".join(ATRA_REPORT or ["(la parte de Atrápalo no se ejecutó en esta pasada)"]), encoding="utf-8")
+        except Exception:
+            pass
         if new or stale or first_run:
             fever = scrape_fever(ctx.new_page(), [u.strip() for u in env("FEVER_URLS", FEVER_URLS).split(",") if u.strip()])
             print(f"{len(fever)} fichas con nota leídas en Fever")
