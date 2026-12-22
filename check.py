@@ -66,27 +66,70 @@ def rating_text(r):
 
 
 # ---------- scraping ----------
+def vis(sel):
+    return ", ".join(s.strip() + ":visible" for s in sel.split(","))
+
+
+EMAIL_SEL = vis("input[type=email], input[name*=mail i], input[id*=mail i], input[placeholder*=mail i]")
+PWD_SEL = vis("input[type=password]")
+SUBMIT_SEL = "button[type=submit], button:has-text('Iniciar sesión'), button:has-text('Continuar'), button:has-text('Entrar'), button:has-text('Siguiente')"
+
+
+def shot(page, name):
+    DEBUG.mkdir(exist_ok=True)
+    page.screenshot(path=str(DEBUG / name), full_page=True)
+
+
+def submit(page, anchor):
+    """Pulsa el botón de envío del formulario/ventana donde está el campo `anchor`."""
+    for scope in (anchor.locator("xpath=ancestor::form[1]"), page.locator("[role=dialog]")):
+        if scope.count():
+            btn = scope.locator(SUBMIT_SEL)
+            if btn.count():
+                btn.last.click()
+                return
+    page.keyboard.press("Enter")
+
+
 def login(page):
     page.goto(f"{BASE}/auth/login", wait_until="networkidle")
-    page.locator("input[type=email], input[name*=mail i]").first.fill(env("ABONO_EMAIL"))
-    pwd = page.locator("input[type=password]")
-    if pwd.count() == 0:  # login en dos pasos
-        page.keyboard.press("Enter")
-        pwd.first.wait_for(timeout=10000)
-    pwd.first.fill(env("ABONO_PASSWORD"))
-    page.keyboard.press("Enter")
+    if page.locator(EMAIL_SEL).count() == 0:  # el formulario sale al pulsar "Iniciar sesión"
+        opener = page.get_by_role("button", name=re.compile(r"iniciar sesi", re.I)).all()
+        opener += page.get_by_role("link", name=re.compile(r"iniciar sesi", re.I)).all()
+        for b in opener:
+            try:
+                b.click(timeout=3000)
+                page.locator(EMAIL_SEL).first.wait_for(timeout=4000)
+                break
+            except Exception:
+                continue
+    shot(page, "login1.png")
+    email = page.locator(EMAIL_SEL).first
+    email.wait_for(timeout=8000)
+    email.fill(env("ABONO_EMAIL"))
+    if page.locator(PWD_SEL).count() == 0:  # acceso en dos pasos: primero email
+        submit(page, email)
+        page.locator(PWD_SEL).first.wait_for(timeout=10000)
+    shot(page, "login2.png")
+    pwd = page.locator(PWD_SEL).first
+    pwd.fill(env("ABONO_PASSWORD"))
+    submit(page, pwd)
     page.wait_for_load_state("networkidle")
-    page.wait_for_timeout(2000)
-    if "/auth/login" in page.url:
+    page.wait_for_timeout(3000)
+    shot(page, "login3.png")
+    if page.locator(PWD_SEL).count() > 0:
         try:
             txt = page.inner_text("body").replace("\n", " | ")[:400]
         except Exception:
             txt = ""
-        raise RuntimeError(f"No se pudo iniciar sesión (¿usuario/contraseña correctos?). URL={page.url}. Texto en pantalla: {txt}")
+        raise RuntimeError(f"El formulario sigue visible tras enviar: ¿credenciales incorrectas? URL={page.url}. Texto: {txt}")
+
 
 
 def scrape_abono(page, listing_url):
     page.goto(listing_url, wait_until="networkidle")
+    if "/auth/login" in page.url:
+        raise RuntimeError(f"La sesión no se inició: la web redirige al login. URL={page.url}")
     for _ in range(6):
         page.mouse.wheel(0, 4000)
         page.wait_for_timeout(700)
