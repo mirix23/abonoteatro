@@ -8,6 +8,7 @@
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor",
   "https://www.abonoteatro.com/programacion#a-bocajarro-la-bruja-canalla",
   "https://www.abonoteatro.com/programacion#a-bocajarro-la-otra-movida",
+  "https://www.abonoteatro.com/programacion#a-la-orilla-de-la-ile-saint-louis-sala-de-teatro-bululu2120",
   "https://www.abonoteatro.com/programacion#abrakidabra-esto-es-magia",
   "https://www.abonoteatro.com/programacion#adulto-en-practica-abuelo-en-serio-la-otra-movida",
   "https://www.abonoteatro.com/programacion#adulto-en-practica-abuelo-en-serio-parada-42",
@@ -32,6 +33,7 @@
   "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway",
   "https://www.abonoteatro.com/programacion#bingo-risa-platea-teatro-rivas-vaciamadrid-nueva-direccion",
   "https://www.abonoteatro.com/programacion#buitrago-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion",
+  "https://www.abonoteatro.com/programacion#caballo-azul-sala-de-teatro-bululu2120",
   "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria",
   "https://www.abonoteatro.com/programacion#cabaretero-la-bruja-canalla",
   "https://www.abonoteatro.com/programacion#calla-la-otra-movida",
@@ -332,6 +334,7 @@
   "https://www.abonoteatro.com/programacion#tour-por-san-lorenzo-del-escorial-ayuntamiento-de-san-lorenzo-de-el-escorial",
   "https://www.abonoteatro.com/programacion#tour-toletum-plaza-de-zocodover-toledo",
   "https://www.abonoteatro.com/programacion#traumatizades-micro-abierto-espacio-gran-via",
+  "https://www.abonoteatro.com/programacion#tres-en-raya-sala-de-teatro-bululu2120",
   "https://www.abonoteatro.com/programacion#tributo-a-nina-simone-eunice-sala-galileo-galilei",
   "https://www.abonoteatro.com/programacion#trifulca-la-otra-movida",
   "https://www.abonoteatro.com/programacion#trifulca-parada-42",
@@ -493,14 +496,14 @@
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
    "rating": {
     "score": 8.4,
-    "count": 35,
+    "count": 36,
     "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
    },
    "ratings": [
     {
      "source": "Atrápalo",
      "score": 8.4,
-     "count": 35,
+     "count": 36,
      "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
     }
    ]
@@ -538,8 +541,19 @@
    "venue": "Gran Teatro Pavón",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f89be-f246-7320-80f0-1d6a65fa2f50%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 3,
+    "url": "https://teatromadrid.com/espectaculo/pegados-un-musical-diferente"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 3,
+     "url": "https://teatromadrid.com/espectaculo/pegados-un-musical-diferente"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
    "href": "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
@@ -1103,8 +1117,19 @@
    "venue": "Corral Comedias Almagro (Ciudad Real)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fd182-321c-7109-b146-3229a1beb43d%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 6.0,
+    "count": 1,
+    "url": "https://teatromadrid.com/espectaculo/no-hay-burlas-con-el-amor"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 6.0,
+     "count": 1,
+     "url": "https://teatromadrid.com/espectaculo/no-hay-burlas-con-el-amor"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
    "href": "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway",
@@ -1285,8 +1310,19 @@
    "venue": "Espacio Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a208e4-2804-70a0-9ef5-fe40fd7105f7%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 1,
+    "url": "https://teatromadrid.com/espectaculo/el-desconocido"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 1,
+     "url": "https://teatromadrid.com/espectaculo/el-desconocido"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#la-perra-roja-nave-73": {
    "href": "https://www.abonoteatro.com/programacion#la-perra-roja-nave-73",
@@ -1578,8 +1614,19 @@
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed4f4-8014-7053-b55b-779c00d40f19%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 8.0,
+    "count": 1,
+    "url": "https://teatromadrid.com/espectaculo/reiniciando"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 8.0,
+     "count": 1,
+     "url": "https://teatromadrid.com/espectaculo/reiniciando"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
    "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
@@ -1790,6 +1837,42 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#tres-en-raya-sala-de-teatro-bululu2120": {
+   "href": "https://www.abonoteatro.com/programacion#tres-en-raya-sala-de-teatro-bululu2120",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-9106-72fd-bd75-9e7697e2260b",
+   "title": "Tres En Raya",
+   "text": "Tres En Raya Sala De Teatro Bululú2120 Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-05-10",
+   "end": "2027-01-28",
+   "venue": "Sala De Teatro Bululú2120",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5a3-56ab-7032-bc75-9e39bb7da77f%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T12:40:05.397458+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#a-la-orilla-de-la-ile-saint-louis-sala-de-teatro-bululu2120": {
+   "href": "https://www.abonoteatro.com/programacion#a-la-orilla-de-la-ile-saint-louis-sala-de-teatro-bululu2120",
+   "url": "https://www.abonoteatro.com/evento/01a15a22-50fb-7393-8f84-4091603e053a",
+   "title": "A la orilla de la île Saint-Louis",
+   "text": "A la orilla de la île Saint-Louis Sala De Teatro Bululú2120 Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-06",
+   "end": "2027-01-15",
+   "venue": "Sala De Teatro Bululú2120",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a15a22-09bc-70f2-9bde-8e3c0446a174%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T12:40:05.397458+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#la-habitacion-sala-komodia": {
    "href": "https://www.abonoteatro.com/programacion#la-habitacion-sala-komodia",
    "url": "https://www.abonoteatro.com/evento/019f4267-8c84-72e9-8e85-25e06eeaceba",
@@ -1823,6 +1906,24 @@
    "venue": "Sala Komodia",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1cb1d-f023-7090-bc86-bd76e9520565%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#caballo-azul-sala-de-teatro-bululu2120": {
+   "href": "https://www.abonoteatro.com/programacion#caballo-azul-sala-de-teatro-bululu2120",
+   "url": "https://www.abonoteatro.com/evento/01a15a1e-97d3-70a0-a814-1d536f20cc4a",
+   "title": "Caballo Azul",
+   "text": "Caballo Azul Sala De Teatro Bululú2120 Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-21",
+   "end": "2027-01-22",
+   "venue": "Sala De Teatro Bululú2120",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a15a1e-65bd-70cf-aee6-8f87996e6517%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T12:40:05.397458+00:00",
    "rating": null,
    "ratings": []
   },
@@ -1942,8 +2043,19 @@
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed537-8621-715d-b9aa-c5d8ea31e0f4%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 1,
+    "url": "https://teatromadrid.com/espectaculo/pablo-navarro-the-brass-band"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 1,
+     "url": "https://teatromadrid.com/espectaculo/pablo-navarro-the-brass-band"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#little-lara-sings-the-blues-sala-galileo-galilei": {
    "href": "https://www.abonoteatro.com/programacion#little-lara-sings-the-blues-sala-galileo-galilei",
@@ -2852,8 +2964,19 @@
    "venue": "Gran Teatro Pavón",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f6b50-e89f-71b8-849f-5d411ad4c855%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 1,
+    "url": "https://teatromadrid.com/espectaculo/patricia-donn-a-cuerda-y-tacon"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 1,
+     "url": "https://teatromadrid.com/espectaculo/patricia-donn-a-cuerda-y-tacon"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#entrada-exposiciones-caixaforum-madrid-caixaforum-madrid": {
    "href": "https://www.abonoteatro.com/programacion#entrada-exposiciones-caixaforum-madrid-caixaforum-madrid",
@@ -3691,8 +3814,19 @@
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6af-b4ca-700e-b725-9c5eb8688730%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 2,
+    "url": "https://teatromadrid.com/espectaculo/milf-mujer-inteligente-libre-y-feliz"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 2,
+     "url": "https://teatromadrid.com/espectaculo/milf-mujer-inteligente-libre-y-feliz"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
    "href": "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor",
@@ -6619,8 +6753,19 @@
    "venue": "Plaza De Zocodover (Toledo)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edfd5-44d8-73d8-8724-e6d360261aea%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T11:36:28.825177+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 1,
+    "url": "https://teatromadrid.com/espectaculo/el-desconocido"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 1,
+     "url": "https://teatromadrid.com/espectaculo/el-desconocido"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#taller-meditacion-para-el-bienestar-emocional-centro-de-bienestar-vidaes": {
    "href": "https://www.abonoteatro.com/programacion#taller-meditacion-para-el-bienestar-emocional-centro-de-bienestar-vidaes",
@@ -7246,7 +7391,7 @@
   {
    "title": "Mi Día de Suerte",
    "score": 9.3,
-   "count": 213,
+   "count": 216,
    "url": "https://www.atrapalo.com/entradas/mi-dia-de-suerte_e4948791/",
    "n": "mi dia suerte"
   },
@@ -7267,7 +7412,7 @@
   {
    "title": "Primera cita - 5ª Temporada",
    "score": 9.2,
-   "count": 2024,
+   "count": 2025,
    "url": "https://www.atrapalo.com/entradas/primera-cita-5-temporada_e4877817/",
    "n": "primera cita 5a"
   },
@@ -7295,14 +7440,14 @@
   {
    "title": "¡Vaya por Dios!",
    "score": 8.4,
-   "count": 35,
+   "count": 36,
    "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/",
    "n": "vaya por dios"
   },
   {
    "title": "La función que sale mal",
    "score": 8.7,
-   "count": 2294,
+   "count": 2295,
    "url": "https://www.atrapalo.com/entradas/la-funcion-que-sale-mal_e4894786/",
    "n": "funcion que sale mal"
   },
@@ -7421,7 +7566,7 @@
   {
    "title": "Cluedo 1860: El Golem",
    "score": 9.8,
-   "count": 1400,
+   "count": 1402,
    "url": "https://www.atrapalo.com/entradas/cluedo-1860-el-golem_e4928226/",
    "n": "cluedo golem"
   },
@@ -7484,12 +7629,12 @@
   {
    "title": "Cluedo 1910: Asesinato en la Mansión Northampton",
    "score": 9.6,
-   "count": 4064,
+   "count": 4066,
    "url": "https://www.atrapalo.com/entradas/cluedo-1910-asesinato-en-la-mansion-northampton_e4827460/",
    "n": "cluedo asesinato mansion northampton"
   }
  ],
- "atrapalo_at": "2026-12-22T12:19:43.780728+00:00",
+ "atrapalo_at": "2026-12-22T12:40:05.397458+00:00",
  "tm": {
   "101-dalmatas": {
    "score": null,
@@ -8108,6 +8253,162 @@
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/me-veo-en-wallapop-diego-arjona",
    "at": "2026-12-22T12:19:43.780728+00:00"
+  },
+  "a-la-orilla-de-la-ile-saint-louis": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/a-la-orilla-de-la-ile-saint-louis",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "caballo-azul": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/caballo-azul",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "mecano-tributo-un-ano-mas": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/mecano-tributo-un-ano-mas",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "milf-mujer-inteligente-libre-y-feliz": {
+   "score": 10.0,
+   "count": 2,
+   "url": "https://teatromadrid.com/espectaculo/milf-mujer-inteligente-libre-y-feliz",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "lazaro": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/lazaro",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "felicidad": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/felicidad",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "no-dispares-que-te-cuento": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/no-dispares-que-te-cuento",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "no-hay-burlas-con-el-amor": {
+   "score": 6.0,
+   "count": 1,
+   "url": "https://teatromadrid.com/espectaculo/no-hay-burlas-con-el-amor",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "nube-busca-casa": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/nube-busca-casa",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "el-desconocido": {
+   "score": 10.0,
+   "count": 1,
+   "url": "https://teatromadrid.com/espectaculo/el-desconocido",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "nunca-es-tarde": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/nunca-es-tarde",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "nada-es-lo-que-parece": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/nada-es-lo-que-parece",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "comicas": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/comicas",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "patricia-donn-a-cuerda-y-tacon": {
+   "score": 10.0,
+   "count": 1,
+   "url": "https://teatromadrid.com/espectaculo/patricia-donn-a-cuerda-y-tacon",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "pegados-un-musical-diferente": {
+   "score": 10.0,
+   "count": 3,
+   "url": "https://teatromadrid.com/espectaculo/pegados-un-musical-diferente",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "mentalismo": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/mentalismo",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "pablo-navarro-the-brass-band": {
+   "score": 10.0,
+   "count": 1,
+   "url": "https://teatromadrid.com/espectaculo/pablo-navarro-the-brass-band",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "paraiso": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/paraiso",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "piensa-en-wilbur": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/piensa-en-wilbur",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "plan-b": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/plan-b",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "preestreno": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/preestreno",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "protocolo": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/protocolo",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "puzzle-el-show-que-te-hara-cuestionarte-la-realidad": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/puzzle-el-show-que-te-hara-cuestionarte-la-realidad",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "una-de-ratones": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/una-de-ratones",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "reiniciando": {
+   "score": 8.0,
+   "count": 1,
+   "url": "https://teatromadrid.com/espectaculo/reiniciando",
+   "at": "2026-12-22T12:40:05.397458+00:00"
+  },
+  "sin-prejuicio": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/sin-prejuicio",
+   "at": "2026-12-22T12:40:05.397458+00:00"
   }
  },
  "event_tpl": "https://www.abonoteatro.com/evento/{id}"
