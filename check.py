@@ -112,7 +112,7 @@ def login(page):
         page.locator(PWD_SEL).first.wait_for(timeout=10000)
     shot(page, "login2.png")
     pwd = page.locator(PWD_SEL).first
-    pwd.fill(env("ABONO_PASSWORD"))
+    pwd.fill(env("ABONO_PASS"))
     submit(page, pwd)
     page.wait_for_load_state("networkidle")
     page.wait_for_timeout(3000)
