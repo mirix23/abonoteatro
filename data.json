@@ -445,8 +445,8 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed510-c3c1-7050-b4df-bb7596adf08c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 8.8,
-    "count": 1048,
+    "score": 8.9,
+    "count": 1305,
     "url": "https://www.atrapalo.com/entradas/we-will-rock-you-el-musical-en-madrid_e4917390/"
    },
    "ratings": [
@@ -455,6 +455,13 @@
      "score": 8.8,
      "count": 1044,
      "url": "https://www.atrapalo.com/entradas/we-will-rock-you-el-musical-en-madrid_e4917390/"
+    },
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 257,
+     "url": "https://feverup.com/m/95238",
+     "approx": true
     },
     {
      "source": "Revista Godot",
@@ -996,8 +1003,20 @@
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f6f71-4f30-73c5-aad5-8fa8cb162792%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 4,
+    "url": "https://teatromadrid.com/espectaculo/the-royal-gag-orchestra"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 4,
+     "url": "https://teatromadrid.com/espectaculo/the-royal-gag-orchestra",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#magallanes-elcano-teatro-serrano": {
    "days": [],
@@ -1637,8 +1656,20 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 9.2,
+    "count": 14,
+    "url": "https://feverup.com/m/666981"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 14,
+     "url": "https://feverup.com/m/666981",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#las-gayshas-off-latina": {
    "days": [
@@ -3044,8 +3075,20 @@
    "venue": "Axel Hotel Madrid",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e6-1165-72b2-bb10-a155b7d9fb42%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 9.2,
+    "count": 17,
+    "url": "https://feverup.com/m/631965"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 17,
+     "url": "https://feverup.com/m/631965",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
    "days": [
@@ -3075,8 +3118,20 @@
    "venue": "Axel Hotel Madrid",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5fa-b8bc-73dc-b61a-bb8331be5415%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 9.6,
+    "count": 71,
+    "url": "https://feverup.com/m/631963"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 71,
+     "url": "https://feverup.com/m/631963",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#gran-circo-holiday-suenos-bajo-la-carpa-recinto-ferial-de-alcobendas": {
    "days": [
@@ -3278,59 +3333,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria",
-   "url": "https://www.abonoteatro.com/evento/01a23757-d4df-7000-8ecd-2f123281197c",
-   "title": "Salvador Dali Infinito",
-   "text": "Salvador Dali Infinito Palacio De Gaviria Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-31",
-   "venue": "Palacio De Gaviria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
    "days": [
     "2026-12-22",
@@ -3393,6 +3395,59 @@
    "end": "2027-01-10",
    "venue": "Museo de la Felicidad",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria",
+   "url": "https://www.abonoteatro.com/evento/01a23757-d4df-7000-8ecd-2f123281197c",
+   "title": "Salvador Dali Infinito",
+   "text": "Salvador Dali Infinito Palacio De Gaviria Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-31",
+   "venue": "Palacio De Gaviria",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4035,8 +4090,20 @@
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida": {
    "days": [
@@ -4114,8 +4181,20 @@
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed671-c9e3-7264-8989-14aaca3b6b2f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-bruja-canalla": {
    "days": [
@@ -4368,8 +4447,20 @@
    "venue": "Espacio Gran Vía (F)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a29d07-0b2f-739c-8501-ddba08a3f297%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 9.4,
+    "count": 10,
+    "url": "https://feverup.com/m/687568"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.4,
+     "count": 10,
+     "url": "https://feverup.com/m/687568",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#no-es-lo-que-parece-la-bruja-canalla": {
    "days": [
@@ -4776,8 +4867,20 @@
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed674-900a-73dc-9fdd-4998f9dd15d6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 6,
+    "url": "https://feverup.com/m/357512"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 10,
+     "count": 6,
+     "url": "https://feverup.com/m/357512",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
    "days": [
@@ -5284,8 +5387,20 @@
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9df-8ae7-73ac-a017-b887add4132f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 7.2,
+    "count": 5,
+    "url": "https://feverup.com/m/347165"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 7.2,
+     "count": 5,
+     "url": "https://feverup.com/m/347165",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-la-parroquia-del-humor": {
    "days": [
@@ -7299,7 +7414,7 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 9.9,
-    "count": 1160,
+    "count": 1277,
     "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
    },
    "ratings": [
@@ -7308,6 +7423,13 @@
      "score": 9.9,
      "count": 1158,
      "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
+    },
+    {
+     "source": "Fever",
+     "score": 9.8,
+     "count": 117,
+     "url": "https://feverup.com/m/181507",
+     "approx": true
     },
     {
      "source": "Teatro Madrid",
@@ -7395,33 +7517,20 @@
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed654-8436-712e-873c-b73b6769a3c5%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
-   "days": [
-    "2026-12-22",
-    "2026-12-27",
-    "2026-12-28",
-    "2027-01-01",
-    "2027-01-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-dedc-709c-9288-b8708f96a6c7",
-   "title": "Piénsatelo Bien",
-   "text": "Piénsatelo Bien Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2021-12-23",
-   "end": "2027-01-07",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1349a-055d-71d2-93c4-24a78d2c3f70%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 213,
+    "url": "https://feverup.com/m/184221"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 10,
+     "count": 213,
+     "url": "https://feverup.com/m/184221",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
    "days": [
@@ -7721,6 +7830,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
+   "days": [
+    "2026-12-22",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01",
+    "2027-01-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-dedc-709c-9288-b8708f96a6c7",
+   "title": "Piénsatelo Bien",
+   "text": "Piénsatelo Bien Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2021-12-23",
+   "end": "2027-01-07",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1349a-055d-71d2-93c4-24a78d2c3f70%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#destinos-la-escalera-de-jacob": {
    "days": [
     "2026-12-27"
@@ -7787,11 +7921,18 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed658-b480-7237-b9d3-c76cdaf02484%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 6.0,
-    "count": 2,
-    "url": "https://teatromadrid.com/espectaculo/jaque-a-lo-imposible"
+    "score": 9.5,
+    "count": 72,
+    "url": "https://feverup.com/m/182701"
    },
    "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 70,
+     "url": "https://feverup.com/m/182701",
+     "approx": true
+    },
     {
      "source": "Teatro Madrid",
      "score": 6.0,
@@ -7969,8 +8110,20 @@
    "venue": "Off Latina",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eda19-0e3f-728f-b608-58986fec632b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 8.8,
+    "count": 9,
+    "url": "https://feverup.com/m/571774"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8.8,
+     "count": 9,
+     "url": "https://feverup.com/m/571774",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#imposible-javier-luxor-off-latina": {
    "days": [
@@ -7993,8 +8146,20 @@
    "venue": "Off Latina",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eda1a-4fe9-7157-854f-d8c631373ce6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 9.8,
+    "count": 14,
+    "url": "https://feverup.com/m/571779"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.8,
+     "count": 14,
+     "url": "https://feverup.com/m/571779",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini": {
    "days": [
@@ -8017,8 +8182,20 @@
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a08afe-bc07-735d-ad18-d5ccb0f78a49%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 10.0,
+    "count": 1,
+    "url": "https://teatromadrid.com/espectaculo/joe-monty-magia-y-humor-muy-de-cerca"
+   },
+   "ratings": [
+    {
+     "source": "Teatro Madrid",
+     "score": 10.0,
+     "count": 1,
+     "url": "https://teatromadrid.com/espectaculo/joe-monty-magia-y-humor-muy-de-cerca",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
    "days": [
@@ -8064,8 +8241,20 @@
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0ecfb-ca68-73ef-bcfa-f896aad7c805%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 9.8,
+    "count": 8,
+    "url": "https://feverup.com/m/405414"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.8,
+     "count": 8,
+     "url": "https://feverup.com/m/405414",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#movistar-estudiantes-temporada-2026-27-movistar-arena-baloncesto": {
    "days": [
@@ -8714,33 +8903,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
-   "title": "En Toledo: Cinesur Luz Del Tajo",
-   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Toledo",
-   "start": "2019-04-22",
-   "end": "2026-12-31",
-   "venue": "Centro Comercial Luz Del Tajo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#en-fuengirola-mk2-cinesur-miramar-mk2-cinesur-miramar-fuengirola": {
    "days": [
     "2026-12-23",
@@ -8789,6 +8951,33 @@
    "end": "2026-12-31",
    "venue": "Mk2 Cinesur El Ingenio",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed79a-5d5d-7122-a123-4ee258a234dc%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
+   "title": "En Toledo: Cinesur Luz Del Tajo",
+   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Toledo",
+   "start": "2019-04-22",
+   "end": "2026-12-31",
+   "venue": "Centro Comercial Luz Del Tajo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
