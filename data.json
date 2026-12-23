@@ -1363,27 +1363,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#numero-desconocido-espacio-gran-via": {
-   "days": [
-    "2026-12-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#numero-desconocido-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/01a208e4-8079-7294-bd59-6fc7816e755b",
-   "title": "NUMERO DESCONOCIDO",
-   "text": "NUMERO DESCONOCIDO Espacio Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-02",
-   "end": "2026-12-23",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a208e4-2804-70a0-9ef5-fe40fd7105f7%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
    "days": [
     "2026-12-23",
@@ -1904,8 +1883,19 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff95-0e07-73e0-8a74-ab0b2918ac2b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/rompe-bodas_e4952194/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/rompe-bodas_e4952194/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
    "days": [
@@ -1925,8 +1915,19 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f551-ad5a-732a-bb5a-d417054b56d6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
    "days": [
@@ -2157,8 +2158,19 @@
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a288cb-1e61-712f-bcb5-29bb22503d9c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 8.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/miente-mas-que-pinocho_e4957325/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 8.0,
+     "count": 8,
+     "url": "https://www.atrapalo.com/entradas/miente-mas-que-pinocho_e4957325/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
    "days": [
@@ -2181,8 +2193,19 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff78-7efd-7288-b0b2-453130d7c275%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/desquiciadas_e4952192/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/desquiciadas_e4952192/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#lorca-en-la-habana-teatro-de-las-aguas": {
    "days": [
@@ -2253,8 +2276,19 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff6a-cc59-7188-8f4d-3cfb593cc224%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/se-busca-compi_e4952199/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/se-busca-compi_e4952199/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#otra-ola-distopica-off-latina": {
    "days": [
@@ -2426,40 +2460,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#ni-aunque-la-muerte-nos-separe-espacio-gran-via": {
-   "days": [
-    "2027-01-09",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ni-aunque-la-muerte-nos-separe-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-1bc7-72c5-8480-0da8710186e1",
-   "title": "Ni Aunque La Muerte Nos Separe",
-   "text": "Ni Aunque La Muerte Nos Separe Espacio Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-05-09",
-   "end": "2027-01-23",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ffad4-026f-7308-900d-b1011c51adc8%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-23T11:36:16.005026+00:00",
-   "rating": {
-    "score": 9.4,
-    "count": 18,
-    "url": "https://feverup.com/m/637126"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.4,
-     "count": 18,
-     "url": "https://feverup.com/m/637126",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#las-cosillas-del-querer-la-butaca-amarilla": {
    "days": [
     "2027-01-10",
@@ -2581,8 +2581,19 @@
    "venue": "Sala De Teatro Bululú2120",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a29e8b-5301-72a5-90e0-9395067d3487%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 8.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/tres-en-raya_e4945229/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 8.0,
+     "count": 8,
+     "url": "https://www.atrapalo.com/entradas/tres-en-raya_e4945229/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#a-la-orilla-de-la-ile-saint-louis-sala-de-teatro-bululu2120": {
    "days": [
@@ -2679,8 +2690,19 @@
    "venue": "Sala De Teatro Bululú2120",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a15a1e-65bd-70cf-aee6-8f87996e6517%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 7.0,
+    "count": 7,
+    "url": "https://www.atrapalo.com/entradas/caballo-azul_e4955765/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 7.0,
+     "count": 7,
+     "url": "https://www.atrapalo.com/entradas/caballo-azul_e4955765/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas": {
    "days": [
@@ -2701,8 +2723,53 @@
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2361c-7aa0-73e9-855a-ffe393b6a29c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 5.0,
+    "count": 5,
+    "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 5.0,
+     "count": 5,
+     "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#ni-aunque-la-muerte-nos-separe-espacio-gran-via": {
+   "days": [
+    "2027-01-09",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#ni-aunque-la-muerte-nos-separe-espacio-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-1bc7-72c5-8480-0da8710186e1",
+   "title": "Ni Aunque La Muerte Nos Separe",
+   "text": "Ni Aunque La Muerte Nos Separe Espacio Gran Vía Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-05-09",
+   "end": "2027-01-23",
+   "venue": "Espacio Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ffad4-026f-7308-900d-b1011c51adc8%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-23T11:36:16.005026+00:00",
+   "rating": {
+    "score": 9.4,
+    "count": 18,
+    "url": "https://feverup.com/m/637126"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.4,
+     "count": 18,
+     "url": "https://feverup.com/m/637126",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#luisa-sala-de-teatro-bululu2120": {
    "days": [
@@ -2743,8 +2810,19 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fd69f-42ec-7283-89be-cdaa41ae9f3d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/magic-tributo-a-disney_e4952043/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 6.0,
+     "count": 6,
+     "url": "https://www.atrapalo.com/entradas/magic-tributo-a-disney_e4952043/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#y-tu-que-buscas-sala-komodia": {
    "days": [
@@ -2764,27 +2842,6 @@
    "venue": "Sala Komodia",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d5d2-1950-7058-8a50-ee6e902d3fd0%252Fraw&w=384&q=75",
    "first_seen": "2026-12-23T17:38:57.329700+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#la-boda-anton-chejov-sala-de-teatro-bululu2120": {
-   "days": [
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-boda-anton-chejov-sala-de-teatro-bululu2120",
-   "url": "https://www.abonoteatro.com/evento/01a2a235-53f8-7226-99cd-b2bc6aa3f755",
-   "title": "La Boda (Antón Chéjov)",
-   "text": "La Boda (Antón Chéjov) Sala De Teatro Bululú2120 Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2027-01-24",
-   "end": "2027-01-31",
-   "venue": "Sala De Teatro Bululú2120",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2a234-ec73-7139-a3a3-2ef17563ebca%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-23T09:38:37.667334+00:00",
    "rating": null,
    "ratings": []
   },
@@ -2825,6 +2882,38 @@
    "venue": "Sala De Teatro Bululú2120",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0b53e-056b-7239-ba0f-870326f02080%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T15:51:24.859577+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/palabra-alada_e4955291/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/palabra-alada_e4955291/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#la-boda-anton-chejov-sala-de-teatro-bululu2120": {
+   "days": [
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-boda-anton-chejov-sala-de-teatro-bululu2120",
+   "url": "https://www.abonoteatro.com/evento/01a2a235-53f8-7226-99cd-b2bc6aa3f755",
+   "title": "La Boda (Antón Chéjov)",
+   "text": "La Boda (Antón Chéjov) Sala De Teatro Bululú2120 Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "venue": "Sala De Teatro Bululú2120",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2a234-ec73-7139-a3a3-2ef17563ebca%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-23T09:38:37.667334+00:00",
    "rating": null,
    "ratings": []
   },
@@ -2850,8 +2939,19 @@
    "venue": "Ambigú Del Teatro Pavón",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed562-3ae7-71ac-b4be-80db2221d9b0%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/canajazz_e4943963/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/canajazz_e4943963/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#swing-machine-orchestra-sala-galileo-galilei": {
    "days": [
@@ -2890,8 +2990,19 @@
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed537-8621-715d-b9aa-c5d8ea31e0f4%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/pablo-navarro-i-the-brass-band_e4943609/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 4.0,
+     "count": 4,
+     "url": "https://www.atrapalo.com/entradas/pablo-navarro-i-the-brass-band_e4943609/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#little-lara-sings-the-blues-sala-galileo-galilei": {
    "days": [],
@@ -2927,30 +3038,6 @@
    "end": "2027-02-22",
    "venue": "Sala Galileo Galilei",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25bed-d728-7048-8a5e-5298b2058df1%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
-   "days": [
-    "2026-12-23",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-a039-7102-a30b-9692ad235e07",
-   "title": "Tablao Flamenco - Vallekas Flamenka",
-   "text": "Tablao Flamenco - Vallekas Flamenka Taberna Flamenca El Cortijo Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2024-01-21",
-   "end": "2026-12-30",
-   "venue": "Taberna Flamenca El Cortijo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5c0-3e61-73af-95c6-016cce0ee551%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -3017,8 +3104,19 @@
    "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1c4e6-6a21-7061-88cb-9ce052146b97%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#canta-bingo-espacio-gran-via": {
    "days": [
@@ -3037,6 +3135,41 @@
    "end": "2026-12-26",
    "venue": "Espacio Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f613b-4436-71e6-b647-c96ffd6d5d49%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/canta-bingo_e4944187/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 4.0,
+     "count": 4,
+     "url": "https://www.atrapalo.com/entradas/canta-bingo_e4944187/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
+   "days": [
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-a039-7102-a30b-9692ad235e07",
+   "title": "Tablao Flamenco - Vallekas Flamenka",
+   "text": "Tablao Flamenco - Vallekas Flamenka Taberna Flamenca El Cortijo Música",
+   "category": "Música",
+   "categories": [
+    "Música"
+   ],
+   "province": "Madrid",
+   "start": "2024-01-21",
+   "end": "2026-12-30",
+   "venue": "Taberna Flamenca El Cortijo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5c0-3e61-73af-95c6-016cce0ee551%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -3080,8 +3213,19 @@
    "venue": "Off Latina",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5db-a28e-72ff-895d-d8f49feb93d7%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/feeling-good_e4948913/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/feeling-good_e4948913/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#himnos-del-pop-espacio-gran-via": {
    "days": [
@@ -3255,8 +3399,19 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1904-301d-7130-a901-e8c888d3ddad%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/una-nota-en-madrid_e4949991/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/una-nota-en-madrid_e4949991/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#a-todo-ritmo-espacio-broadway": {
    "days": [
@@ -4034,136 +4189,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-la-otra-movida-la-otra-movida": {
-   "days": [
-    "2026-12-23",
-    "2027-01-09",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-la-otra-movida-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-6a37-7117-9a4c-b8c606de849f",
-   "title": "La Noche De Los Camareros, En La Otra Movida",
-   "text": "La Noche De Los Camareros, En La Otra Movida La Otra Movida Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-10-10",
-   "end": "2027-01-27",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ee05e-d4f2-73db-8008-ecddb1576f81%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
-   "days": [
-    "2026-12-23",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-2f54-7226-b00c-74eb9258ab1f",
-   "title": "La Otra Movida Comedy",
-   "text": "La Otra Movida Comedy La Otra Movida Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-09-11",
-   "end": "2027-01-31",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-e38d-717f-9ae8-46d4aacabb80%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.0,
-    "count": 33,
-    "url": "https://feverup.com/m/458389"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.0,
-     "count": 33,
-     "url": "https://feverup.com/m/458389"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
-   "days": [
-    "2026-12-23",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c3af-5556-709f-bfb7-434820874db4",
-   "title": "Monólogos en La Bruja Canalla",
-   "text": "Monólogos en La Bruja Canalla La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
    "days": [
     "2026-12-23",
@@ -4328,27 +4353,55 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida": {
+  "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
    "days": [
     "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
     "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
     "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19",
     "2027-01-20",
-    "2027-01-27"
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29"
    ],
-   "href": "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-10bb-7098-bd2d-4d948758f0c1",
-   "title": "Palomitas Open Mic",
-   "text": "Palomitas Open Mic La Otra Movida Monólogo",
+   "href": "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c3af-5556-709f-bfb7-434820874db4",
+   "title": "Monólogos en La Bruja Canalla",
+   "text": "Monólogos en La Bruja Canalla La Bruja Canalla Monólogo",
    "category": "Monólogo",
    "categories": [
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2025-09-11",
-   "end": "2027-01-27",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed664-8205-7372-a4b3-5947a6f4b6d9%252Fraw&w=384&q=75",
+   "start": "2026-09-25",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4431,7 +4484,7 @@
    ],
    "province": "Madrid",
    "start": "2026-10-30",
-   "end": "2027-01-02",
+   "end": "2026-12-26",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1355c-0c46-7265-be31-8d8bf99dbaf4%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -4554,6 +4607,60 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
+   "days": [
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-2f54-7226-b00c-74eb9258ab1f",
+   "title": "La Otra Movida Comedy",
+   "text": "La Otra Movida Comedy La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-09-11",
+   "end": "2027-01-31",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-e38d-717f-9ae8-46d4aacabb80%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.0,
+    "count": 33,
+    "url": "https://feverup.com/m/458389"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.0,
+     "count": 33,
+     "url": "https://feverup.com/m/458389"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#la-parada-comedy-club-parada-42": {
    "days": [
@@ -5718,6 +5825,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida": {
+   "days": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-10bb-7098-bd2d-4d948758f0c1",
+   "title": "Palomitas Open Mic",
+   "text": "Palomitas Open Mic La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-09-11",
+   "end": "2027-01-27",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed664-8205-7372-a4b3-5947a6f4b6d9%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#huertas-comedy-show-la-parroquia-del-humor": {
    "days": [
     "2027-01-02",
@@ -6677,6 +6809,29 @@
    "end": "2027-01-30",
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed685-600c-71e1-a6ef-02d257065279%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-la-otra-movida-la-otra-movida": {
+   "days": [
+    "2026-12-23",
+    "2027-01-09",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-la-otra-movida-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-6a37-7117-9a4c-b8c606de849f",
+   "title": "La Noche De Los Camareros, En La Otra Movida",
+   "text": "La Noche De Los Camareros, En La Otra Movida La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-10-10",
+   "end": "2027-01-27",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ee05e-d4f2-73db-8008-ecddb1576f81%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8044,30 +8199,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
-   "days": [
-    "2026-12-23",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-06"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-ece2-703a-bb34-880e770a69a0",
-   "title": "Historias Desde El Magi-Allá 2.0.",
-   "text": "Historias Desde El Magi-Allá 2.0. Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-04-20",
-   "end": "2027-01-06",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65b-803d-739b-b110-e042d37c8c4e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#impresionante-sala-houdini": {
    "days": [
     "2026-12-25"
@@ -8444,6 +8575,30 @@
    "end": "2027-01-07",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1349a-055d-71d2-93c4-24a78d2c3f70%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
+   "days": [
+    "2026-12-23",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-06"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-ece2-703a-bb34-880e770a69a0",
+   "title": "Historias Desde El Magi-Allá 2.0.",
+   "text": "Historias Desde El Magi-Allá 2.0. Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-04-20",
+   "end": "2027-01-06",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65b-803d-739b-b110-e042d37c8c4e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9566,57 +9721,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
-   "title": "Ahora Los Suegros Son Ellos",
-   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
-   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-23",
@@ -9693,6 +9797,57 @@
    "end": "2026-12-23",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1fb6c-bef3-70ad-804f-b33f533b0438%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
+   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
+   "title": "Ahora Los Suegros Son Ellos",
+   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -16005,13 +16160,19 @@
    }
   },
   "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Desquiciadas",
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/desquiciadas_e4952192/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#una-noche-con-federico-teatro-de-las-aguas": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
@@ -16041,14 +16202,20 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Rompe Bodas",
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/rompe-bodas_e4952194/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
    "v": 4,
@@ -16077,8 +16244,8 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-gayshas-off-latina": {
@@ -16157,13 +16324,13 @@
    }
   },
   "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-cosillas-del-querer-la-butaca-amarilla": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#reiniciando-teatro-de-las-aguas": {
@@ -16172,43 +16339,55 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "¡No abras la puerta!",
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#servicio-de-habitaciones-axel-hotel-madrid": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#miente-mas-que-pinocho-teatro-de-las-aguas": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Miente más que Pinocho",
+    "score": 8.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/miente-mas-que-pinocho_e4957325/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#lorca-en-la-habana-teatro-de-las-aguas": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#divorciados-al-borde-de-un-ataque-de-nervios-teatro-de-las-aguas": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#en-la-penumbra-sala-komodia": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-tarotista-off-latina": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-kellys-off-latina": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla": {
@@ -16217,24 +16396,30 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-ventajas-de-conocerse-sala-de-teatro-bululu2120": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-reencuentro-teatro-de-las-aguas": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#impro-impar-show-axel-hotel-madrid": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tres-en-raya-sala-de-teatro-bululu2120": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Tres en Raya",
+    "score": 8.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/tres-en-raya_e4945229/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#a-la-orilla-de-la-ile-saint-louis-sala-de-teatro-bululu2120": {
    "v": 4,
@@ -16248,34 +16433,58 @@
    }
   },
   "https://www.abonoteatro.com/programacion#la-habitacion-sala-komodia": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#plan-b-sala-komodia": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#caballo-azul-sala-de-teatro-bululu2120": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Caballo Azul",
+    "score": 7.0,
+    "count": 7,
+    "url": "https://www.atrapalo.com/entradas/caballo-azul_e4955765/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Doña Rosita, la nuestra",
+    "score": 5.0,
+    "count": 5,
+    "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#magic-tributo-a-disney-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Magic, Tributo a Disney",
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/magic-tributo-a-disney_e4952043/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#palabra-alada-sala-de-teatro-bululu2120": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Palabra Alada",
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/palabra-alada_e4955291/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#rock-en-familia-christmas-party-sala-la-riviera": {
    "v": 3,
@@ -16283,9 +16492,15 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#canajazz-ambigu-del-teatro-pavon": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "CanaJazz",
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/canajazz_e4943963/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#holy-wood-band-gran-teatro-caixabank-principe-pio": {
    "v": 2,
@@ -16293,28 +16508,34 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#swing-machine-orchestra-sala-galileo-galilei": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#pablo-navarro-the-brass-band-gran-teatro-caixabank-principe-pio": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Pablo Navarro & The Brass Band",
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/pablo-navarro-i-the-brass-band_e4943609/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#little-lara-sings-the-blues-sala-galileo-galilei": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tributo-a-nina-simone-eunice-sala-galileo-galilei": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
@@ -16323,24 +16544,36 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#generacion-2000-yasta-club": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#mecano-tributo-un-ano-mas-yasta-club": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tardeoke-el-concurso-musical-mas-divertido-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "TARDEOKÉ: ¡El concurso musical más divertido!",
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#canta-bingo-espacio-gran-via": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Canta Bingo",
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/canta-bingo_e4944187/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#conciertode-navidad-rock-con-n-the-new-valdemoro-el-reston": {
    "v": 4,
@@ -16348,13 +16581,19 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#feeling-good-off-latina": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Feeling Good",
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/feeling-good_e4948913/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#himnos-del-pop-espacio-gran-via": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria": {
@@ -16373,8 +16612,8 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#high-school-musical-el-tributo-axel-hotel-madrid": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#jurado-100-la-bruja-canalla": {
@@ -16940,8 +17179,8 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#baby-y-boomer-la-otra-movida": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#solo-amalio-en-huertas-la-parroquia-del-humor": {
@@ -17560,18 +17799,18 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#quien-teme-al-lobo-feroz-off-latina": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#otra-ola-distopica-off-latina": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ya-veras-off-latina": {
@@ -17580,14 +17819,20 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-crimen-de-la-oficina-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#se-busca-compi-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Se busca compi",
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/se-busca-compi_e4952199/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#toc-espacio-broadway": {
    "v": 4,
@@ -17595,23 +17840,35 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#solteronas-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ellas-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Ellas",
+    "score": 2.0,
+    "count": 2,
+    "url": "https://www.atrapalo.com/entradas/ellas_e4952193/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#una-nota-en-madrid-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
-   "entry": null
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Una NOTA en Madrid",
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/una-nota-en-madrid_e4949991/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#a-todo-ritmo-espacio-broadway": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway": {
@@ -17630,8 +17887,8 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#luisa-sala-de-teatro-bululu2120": {
-   "v": 3,
-   "at": "2026-12-23T09:38:37.667334+00:00",
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#a-clase-de-rock-la-historia-de-la-musica-mas-rebelde-sala-galileo-galilei": {
@@ -17694,6 +17951,22 @@
    "v": 4,
    "at": "2026-12-23T17:38:57.329700+00:00",
    "entry": null
+  },
+  "https://www.abonoteatro.com/programacion#ni-aunque-la-muerte-nos-separe-espacio-gran-via": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": null
+  },
+  "https://www.abonoteatro.com/programacion#y-tu-que-buscas-sala-komodia": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "entry": {
+    "title": "Y tú, ¿qué buscas?",
+    "score": 2.0,
+    "count": 2,
+    "url": "https://www.atrapalo.com/entradas/y-tu-que-buscas_e4956975/",
+    "approx": false
+   }
   }
  },
  "atra_pages": {
@@ -18125,7 +18398,391 @@
    "end": "",
    "score": 6.0,
    "count": 6
+  },
+  "https://www.atrapalo.com/entradas/una-noche-con-federico_e4919729/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/reiniciando_e4893744/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false,
+   "err": true
+  },
+  "https://www.atrapalo.com/entradas/rompe-bodas_e4952194/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Rompe Bodas",
+   "venue": "Espacio Broadway (Madrid)",
+   "start": "",
+   "end": "",
+   "score": 1.0,
+   "count": 0
+  },
+  "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "¡No abras la puerta!",
+   "venue": "Espacio Broadway (Madrid)",
+   "start": "",
+   "end": "",
+   "score": 1.0,
+   "count": 0
+  },
+  "https://www.atrapalo.com/entradas/baby-y-boomer_e4957103/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/protocolo_e4918997/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/el-crimen-de-la-oficina_e4949986/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/y-si-funciona_e4949987/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/quien-teme-al-lobo-feroz_e4901572/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/quien-teme-al-lobo-feroz_e4923138/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/servicio-de-habitaciones_e4894227/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/no-mires-atras-_e4952109/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/miente-mas-que-pinocho_e4957325/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Miente más que Pinocho",
+   "venue": "Teatro de las Aguas",
+   "start": "",
+   "end": "",
+   "score": 8.0,
+   "count": 8
+  },
+  "https://www.atrapalo.com/entradas/desquiciadas_e4952192/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Desquiciadas",
+   "venue": "Espacio Broadway (Madrid)",
+   "start": "",
+   "end": "",
+   "score": 3.0,
+   "count": 3
+  },
+  "https://www.atrapalo.com/entradas/lorca-en-la-habana_e4949401/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/divorciados-al-borde-de-un-ataque-de-nervios_e4921378/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/se-busca-compi_e4952199/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Se busca compi",
+   "venue": "Espacio Broadway (Madrid)",
+   "start": "",
+   "end": "",
+   "score": 1.0,
+   "count": 0
+  },
+  "https://www.atrapalo.com/entradas/otra-ola-distopica_e4957694/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/en-la-penumbra_e4948507/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/la-tarotista_e4924182/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/las-kellys_e4925986/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/solteronas_e4952201/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/las-cosillas-del-querer_e4939506/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/las-ventajas-de-conocerse_e4931112/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/el-reencuentro_e4890252/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/el-reencuentro_e4958129/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/impro-impar-show_e4949879/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/tres-en-raya_e4945229/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Tres en Raya",
+   "venue": "Sala de Teatro Bululú2120",
+   "start": "",
+   "end": "",
+   "score": 8.0,
+   "count": 8
+  },
+  "https://www.atrapalo.com/entradas/la-habitacion_e4950259/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/plan-b_e4937378/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/plan-b_e4957676/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/caballo-azul_e4955765/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Caballo Azul",
+   "venue": "Sala de Teatro Bululú2120",
+   "start": "",
+   "end": "",
+   "score": 7.0,
+   "count": 7
+  },
+  "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Doña Rosita, la nuestra",
+   "venue": "Teatro de las Aguas",
+   "start": "",
+   "end": "",
+   "score": 5.0,
+   "count": 5
+  },
+  "https://www.atrapalo.com/entradas/ni-aunque-la-muerte-nos-separe_e4944184/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/luisa_e4957876/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/magic-tributo-a-disney_e4952043/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Magic, Tributo a Disney",
+   "venue": "Espacio Broadway (Madrid)",
+   "start": "",
+   "end": "",
+   "score": 6.0,
+   "count": 6
+  },
+  "https://www.atrapalo.com/entradas/y-tu-que-buscas_e4939535/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/y-tu-que-buscas_e4956975/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Y tú, ¿qué buscas?",
+   "venue": "Sala Komodia",
+   "start": "",
+   "end": "",
+   "score": 2.0,
+   "count": 2
+  },
+  "https://www.atrapalo.com/entradas/ellas_e4952193/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Ellas",
+   "venue": "Espacio Broadway (Madrid)",
+   "start": "",
+   "end": "",
+   "score": 2.0,
+   "count": 2
+  },
+  "https://www.atrapalo.com/entradas/palabra-alada_e4955291/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Palabra Alada",
+   "venue": "Sala de Teatro Bululú2120",
+   "start": "",
+   "end": "",
+   "score": 1.0,
+   "count": 0
+  },
+  "https://www.atrapalo.com/entradas/canajazz_e4943963/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "CanaJazz",
+   "venue": "Gran Teatro Pavón",
+   "start": "",
+   "end": "",
+   "score": 3.0,
+   "count": 3
+  },
+  "https://www.atrapalo.com/entradas/swing-machine-orchestra-paseando-el-swing_e4922302/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/pablo-navarro-i-the-brass-band_e4943609/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Pablo Navarro & The Brass Band",
+   "venue": "Gran teatro Caixabank Príncipe Pío",
+   "start": "",
+   "end": "",
+   "score": 4.0,
+   "count": 4
+  },
+  "https://www.atrapalo.com/entradas/little-lara-sings-the-blues_e4956731/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/tributo-a-nina-simone-eunice_e4957751/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/generacion-2000_e4957136/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/un-ano-mas-tributo-a-mecano_e4917749/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "TARDEOKÉ: ¡El concurso musical más divertido!",
+   "venue": "Platea Café Teatro Rivas Vaciamadrid",
+   "start": "",
+   "end": "",
+   "score": 1.0,
+   "count": 0
+  },
+  "https://www.atrapalo.com/entradas/canta-bingo_e4944187/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Canta Bingo",
+   "venue": "Espacio Gran Vía",
+   "start": "",
+   "end": "",
+   "score": 4.0,
+   "count": 4
+  },
+  "https://www.atrapalo.com/entradas/feeling-good_e4948913/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Feeling Good",
+   "venue": "OFF LATINA",
+   "start": "",
+   "end": "",
+   "score": 3.0,
+   "count": 3
+  },
+  "https://www.atrapalo.com/entradas/himnos-del-pop_e4949803/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/bingo-musical-dalpao_e4949992/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/high-school-musical-el-tributo_e4895942/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/una-nota-en-madrid_e4949991/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": true,
+   "h1": "Una NOTA en Madrid",
+   "venue": "Espacio Broadway (Madrid)",
+   "start": "",
+   "end": "",
+   "score": 1.0,
+   "count": 0
+  },
+  "https://www.atrapalo.com/entradas/a-todo-ritmo_e4923884/": {
+   "v": 4,
+   "at": "2026-12-23T18:39:43.596680+00:00",
+   "ok": false
   }
  },
- "atra_list_try": "2026-12-23T17:38:57.329700+00:00"
+ "atra_list_try": "2026-12-23T18:39:43.596680+00:00"
 }
