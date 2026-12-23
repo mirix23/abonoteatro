@@ -20,6 +20,12 @@ TEMPLATE = Path("page_template.html")
 IGNORE = re.compile(r"/(auth|faq|consultas|incidencias|comprar|regala|logout|perfil|cuenta)|^(mailto|tel):", re.I)
 NOISE = {"el", "la", "los", "las", "de", "del", "y", "un", "una", "en", "madrid", "musical", "temporada", "show", "obra", "the"}
 NOW = datetime.now(timezone.utc)
+START = time.time()
+TOTAL_BUDGET_S = 780   # GitHub corta a los 15 min: cada fase reparte lo que queda
+
+
+def left():
+    return TOTAL_BUDGET_S - (time.time() - START)
 PAGE = None
 ATRA_REPORT = []   # líneas del informe de Atrápalo (debug/atrapalo.txt y docs/diagnostico.txt)
 
@@ -279,7 +285,7 @@ def update_tm(data, titles):
     fetched = 0
     t0 = time.time()
     for title in titles:
-        if time.time() - t0 > TM_BUDGET_S:
+        if time.time() - t0 > min(TM_BUDGET_S, max(0, left() - 40)):
             print("Tiempo máximo de Teatro Madrid alcanzado: el resto se completa en la próxima ejecución")
             break
         slug = tm_match(title, slugs_norm)
@@ -753,6 +759,8 @@ def atra_sitemap(page=None):
         if not r.ok:
             raise RuntimeError(f"sitemap de Atrápalo: HTTP {r.status}")
         xml = unzip(r.body())
+    if is_blocked(xml) or "<loc>" not in xml:
+        raise RuntimeError("el sitemap devolvió la comprobación anti-robots (no el listado)")
     out = []
     for url in re.findall(r"<loc>\s*(https://www\.atrapalo\.com/entradas/[^<\s]+_e\d+/?)\s*</loc>", xml):
         slug = re.sub(r"_e\d+/?$", "", url.rstrip("/").split("/entradas/", 1)[1])
@@ -787,48 +795,91 @@ class _LinkList(HTMLParser):
 ATRA_LIST = "https://www.atrapalo.com/entradas/lista-espectaculos/"
 
 
+BLOCK_RE = re.compile(r"Client Challenge|Just a moment|Checking your browser|Attention Required|Access Denied", re.I)
+
+
+def is_blocked(html):
+    """Páginas de 'comprobación del navegador' que Atrápalo muestra a las lecturas automáticas."""
+    return bool(html) and bool(BLOCK_RE.search(html[:6000])) and len(html) < 60000
+
+
+def pw_html(page, url, wait_s=14):
+    """Abre la página con el navegador y espera a que pase la comprobación inicial (como haría una persona)."""
+    page.goto(url, wait_until="domcontentloaded", timeout=30000)
+    t0 = time.time()
+    while time.time() - t0 < wait_s and BLOCK_RE.search(page.title() or ""):
+        page.wait_for_timeout(800)
+    page.wait_for_timeout(300)
+    return page.content()
+
+
 def atra_robots_ok(url, page=None):
     """Respeta el robots.txt de Atrápalo: si no se puede leer o la ruta está prohibida, no se usa."""
     import urllib.robotparser
     rp = urllib.robotparser.RobotFileParser()
     try:
-        rp.parse(get_text("https://www.atrapalo.com/robots.txt", page).splitlines())
+        txt = get_text("https://www.atrapalo.com/robots.txt", page)
+        if is_blocked(txt) or "<html" in txt[:500].lower():
+            raise RuntimeError("robots.txt bloqueado por la comprobación del navegador")
+        rp.parse(txt.splitlines())
     except Exception as e:
         ATRA_REPORT.append(f"robots.txt de Atrápalo: no se pudo leer ({type(e).__name__}: {str(e)[:80]})")
         return False
     return rp.can_fetch("*", url)
 
 
-def atra_list_catalog(page=None):
-    """La lista A–Z de todos los espectáculos de Atrápalo (con su título real), en varias páginas."""
-    from concurrent.futures import ThreadPoolExecutor
+def atra_list_catalog(page=None, data=None):
+    """La lista A–Z de todos los espectáculos de Atrápalo (con su título real), en varias páginas.
+    Se guarda 24 h para no volver a leerla en cada ejecución."""
+    cache = (data or {}).get("atra_list") or {}
+    if cache.get("items") and NOW - datetime.fromisoformat(cache["at"]) < timedelta(hours=24):
+        ATRA_REPORT.append(f"Lista de espectáculos de Atrápalo: {len(cache['items'])} espectáculos (guardados hace menos de 24 h)")
+        return [dict(zip(("url", "title", "n", "n2", "slug"), it)) for it in cache["items"]]
+    tried = (data or {}).get("atra_list_try")
+    if tried and NOW - datetime.fromisoformat(tried) < timedelta(minutes=60) and cache.get("items"):
+        return [dict(zip(("url", "title", "n", "n2", "slug"), it)) for it in cache["items"]]
+    if data is not None:
+        data["atra_list_try"] = NOW.isoformat()
     if not atra_robots_ok(ATRA_LIST, page):
         ATRA_REPORT.append("Lista de espectáculos de Atrápalo: no permitida por su robots.txt (o no se pudo comprobar): no se usa")
         return []
-    first = get_text(ATRA_LIST, page)
+    use_pw = False
+    try:
+        first = get_text(ATRA_LIST, page)
+        if is_blocked(first) or not re.search(r"_e\d+/", first):
+            raise RuntimeError("comprobación anti-robots")
+    except Exception as e:
+        ATRA_REPORT.append(f"Lista por HTTP simple: no disponible ({type(e).__name__}: {str(e)[:70]}); se usa el navegador, más despacio")
+        if page is None:
+            return []
+        use_pw = True
+        first = pw_html(page, ATRA_LIST)
+        if not re.search(r"_e\d+/", first):
+            ATRA_REPORT.append("Lista de espectáculos de Atrápalo: el navegador tampoco la pudo leer (comprobación anti-robots); no se usa")
+            return []
     last = min(max([int(x) for x in re.findall(r"lista-espectaculos/p-(\d+)", first)] or [1]), 80)
-    pages, missing = {1: first}, []
-
-    def get(n):
+    pages, bad = {1: first}, 0
+    t0, budget = time.time(), min(LIST_BUDGET_S, max(30, left() - 500))
+    for n in range(2, last + 1):
+        if time.time() - t0 > budget:
+            ATRA_REPORT.append(f"Lista de espectáculos: tiempo agotado en la página {n} de {last}")
+            break
         try:
-            time.sleep(0.3)
-            return n, fetch_text(f"{ATRA_LIST}p-{n}")
+            h = pw_html(page, f"{ATRA_LIST}p-{n}") if use_pw else get_text(f"{ATRA_LIST}p-{n}", page)
+            if is_blocked(h) or not re.search(r"_e\d+/", h):
+                bad += 1
+                if bad >= 3:
+                    ATRA_REPORT.append("Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene")
+                    break
+                continue
+            bad = 0
+            pages[n] = h
         except Exception as e:
             ATRA_ERR[f"lista p-{n}"] = f"{type(e).__name__}: {str(e)[:100]}"
-            return n, None
-    with ThreadPoolExecutor(max_workers=3) as ex:
-        for n, h in ex.map(get, range(2, last + 1)):
-            if h:
-                pages[n] = h
-            else:
-                missing.append(n)
-    if page is not None:  # las que la lectura simple no consiguió, con el navegador
-        for n in missing[:60]:
-            try:
-                pages[n] = get_text(f"{ATRA_LIST}p-{n}", page)
-                time.sleep(0.3)
-            except Exception as e:
-                ATRA_ERR[f"lista p-{n} (navegador)"] = f"{type(e).__name__}: {str(e)[:100]}"
+            bad += 1
+            if bad >= 3:
+                break
+        time.sleep(0.8 if use_pw else 0.3)
     seen, out = set(), []
     for h in pages.values():
         p = _LinkList()
@@ -839,15 +890,21 @@ def atra_list_catalog(page=None):
                 continue
             seen.add(url)
             out.append({"n": norm(t), "n2": norm(_slug_words(url)), "url": url, "slug": _slug_words(url).replace(" ", "-"), "title": t})
-    ATRA_REPORT.append(f"Lista de espectáculos de Atrápalo: {len(pages)} de {last} páginas leídas, {len(out)} espectáculos")
+    ATRA_REPORT.append(f"Lista de espectáculos de Atrápalo: {len(pages)} de {last} páginas leídas, {len(out)} espectáculos"
+                       f"{' (con el navegador)' if use_pw else ''}")
+    if data is not None and len(out) >= 300:
+        data["atra_list"] = {"at": NOW.isoformat(), "items": [[e["url"], e["title"], e["n"], e["n2"], e["slug"]] for e in out]}
     return out
 
 
-def atra_catalog(page=None):
+LIST_BUDGET_S = 200   # tiempo máximo para leer la lista de espectáculos de Atrápalo
+
+
+def atra_catalog(page=None, data=None):
     """Todas las fichas de Atrápalo que conocemos: su sitemap y su lista A–Z de espectáculos, sin duplicados."""
     merged = {}
     try:
-        for e in atra_list_catalog(page):
+        for e in atra_list_catalog(page, data):
             merged[e["url"]] = e
     except Exception as e:
         ATRA_REPORT.append(f"Lista de espectáculos: ERROR {type(e).__name__}: {str(e)[:100]}")
@@ -1024,7 +1081,7 @@ def fetch_atra_http(url):
     return parse_atra_html(fetch_text(url, timeout=20))
 
 
-ATRA_V = 3          # versión de la lógica de cruce: al subirla, se vuelven a evaluar los eventos sin ficha
+ATRA_V = 4          # versión de la lógica de cruce: al subirla, se vuelven a evaluar los eventos sin ficha
 ATRA_BUDGET_S = 150         # segundos por ejecución programada; lo que falte se completa en las siguientes
 ATRA_BUDGET_MANUAL_S = 300  # y en las ejecuciones manuales
 ATRA_DIAG = {}      # href -> motivos por los que no se enlazó (se vuelcan en debug/matches.txt)
@@ -1054,7 +1111,7 @@ def update_atrapalo_events(page, data, found, listing):
     if not todo:
         ATRA_REPORT.append("Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)")
         return
-    catalog = atra_catalog(page)
+    catalog = atra_catalog(page, data)
     index = {}
     for e in catalog:
         for t in (set(e["n"].split()) | set((e.get("n2") or "").split())) - GENERIC_TITLE:
@@ -1075,49 +1132,74 @@ def update_atrapalo_events(page, data, found, listing):
             if e["url"] not in seen_u and not pg_ok(e["url"]):
                 seen_u.add(e["url"])
                 urls.append(e["url"])
-    budget = ATRA_BUDGET_MANUAL_S if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" else ATRA_BUDGET_S
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    budget = min(ATRA_BUDGET_MANUAL_S if manual else ATRA_BUDGET_S, max(30, left() - 330))
     t0, fetched, failed = time.time(), 0, []
+    reliable = len(catalog) >= 300   # con un catálogo pequeño (lectura bloqueada), "no encontrado" no es fiable y no se guarda
+
+    def store(u, raw):
+        parsed = parse_atra_page(raw["h1"], raw["venue"], raw["text"])
+        pg_cache[u] = {"v": ATRA_V, "at": NOW.isoformat(), "ok": bool(parsed), **(parsed or {})}
+
+    def bad(u):
+        pg_cache[u] = {"v": ATRA_V, "at": NOW.isoformat(), "ok": False, "err": True}
+
+    def http_one(u):
+        raw = fetch_atra_http(u)
+        return None if (not raw.get("h1") or is_blocked(raw.get("text", "")[:3000])) else raw
 
     def work(u):
         if time.time() - t0 > budget:
             return u, "skip"
         try:
-            raw = fetch_atra_http(u)
+            raw = http_one(u)
             time.sleep(0.5)
             return u, raw
         except Exception as ex:
             ATRA_ERR[u] = f"{type(ex).__name__}: {str(ex)[:100]}"
             return u, None
 
-    def store(u, raw):
-        parsed = parse_atra_page(raw["h1"], raw["venue"], raw["text"])
-        pg_cache[u] = {"v": ATRA_V, "at": NOW.isoformat(), "ok": bool(parsed), **(parsed or {})}
+    def via_browser(u):
+        try:
+            raw = parse_atra_html(pw_html(page, u))
+            if raw.get("h1") and not is_blocked(raw.get("text", "")[:3000]):
+                store(u, raw)
+                return True
+        except Exception as ex:
+            ATRA_ERR[u + " (navegador)"] = f"{type(ex).__name__}: {str(ex)[:100]}"
+        bad(u)
+        return False
 
     if urls:
-        with ThreadPoolExecutor(max_workers=3) as ex:
-            for u, raw in ex.map(work, urls):
-                if raw == "skip":
-                    continue
-                if not raw or not raw.get("h1"):
-                    failed.append(u)
-                    continue
-                store(u, raw)
-                fetched += 1
-        for u in failed[:40]:  # si la web bloquea las lecturas simples, se prueba con el navegador
-            if time.time() - t0 > budget:
-                break
-            try:
-                page.goto(u, wait_until="domcontentloaded", timeout=30000)
-                page.wait_for_timeout(700)
-                raw = parse_atra_html(page.content())
-                if raw.get("h1"):
+        try:  # sondeo: ¿pasan las lecturas simples o Atrápalo muestra su comprobación anti-robots?
+            probe = http_one(urls[0])
+        except Exception as ex:
+            ATRA_ERR[urls[0]] = f"{type(ex).__name__}: {str(ex)[:100]}"
+            probe = None
+        if probe is None:
+            ATRA_REPORT.append("Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)")
+            for u in urls:
+                if time.time() - t0 > budget:
+                    break
+                fetched += 1 if via_browser(u) else 0
+                time.sleep(0.8)
+        else:
+            store(urls[0], probe)
+            fetched += 1
+            with ThreadPoolExecutor(max_workers=3) as ex:
+                for u, raw in ex.map(work, urls[1:]):
+                    if raw == "skip":
+                        continue
+                    if not raw:
+                        failed.append(u)
+                        continue
                     store(u, raw)
                     fetched += 1
-                    continue
-            except Exception as e:
-                print(f"AVISO: no se pudo leer {u}: {str(e)[:80]}", file=sys.stderr)
-            pg_cache[u] = {"v": ATRA_V, "at": NOW.isoformat(), "ok": False, "err": True}
-            time.sleep(0.6)
+            for u in failed[:40]:
+                if time.time() - t0 > budget:
+                    break
+                fetched += 1 if via_browser(u) else 0
+                time.sleep(0.6)
     linked = 0
     for href, it in todo:
         entry, why, pending = None, [], False
@@ -1143,10 +1225,12 @@ def update_atrapalo_events(page, data, found, listing):
             linked += 1
         else:
             ATRA_DIAG[href] = why
-            if not pending:  # con fichas sin leer (tiempo agotado o error) se reintenta en la próxima ejecución
+            if not pending and reliable:  # con fichas sin leer o catálogo incompleto, se reintenta en la próxima ejecución
                 ev_cache[href] = {"v": ATRA_V, "at": NOW.isoformat(), "entry": None}
     print(f"{fetched} fichas de Atrápalo leídas ({len(failed)} con el navegador); {linked} eventos enlazados")
     watch = [w.strip() for w in env("ATRA_WATCH", "pegados,rosa 14,royal gag").split(",") if w.strip()]
+    if not reliable:
+        ATRA_REPORT.append(f"AVISO: el catálogo de Atrápalo solo tiene {len(catalog)} fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan")
     ATRA_REPORT.append(f"Catálogo: {len(catalog)} fichas. Eventos por enlazar: {len(todo)}. Fichas leídas: {fetched}. "
                        f"Fallos de lectura HTTP: {len(failed)}. Tiempo: {time.time() - t0:.0f}s (límite {budget}s).")
     ATRA_REPORT.append("Fichas del catálogo con 'pegados': " + (", ".join(e["url"] for e in catalog if "pegados" in e["n"] or "pegados" in (e.get("n2") or "")) or "ninguna"))
@@ -1249,6 +1333,10 @@ def film_sources(page, title):
         resp = page.goto("https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(strip_promos(title)) + "&stype=title",
                          wait_until="domcontentloaded", timeout=30000)
         page.wait_for_timeout(800)
+        for _ in range(12):
+            if not BLOCK_RE.search(page.title() or ""):
+                break
+            page.wait_for_timeout(800)
         d.append(f"búsqueda: HTTP {resp.status if resp else '?'}, título de la página «{page.title()[:50]}»")
         if re.search(r"/film\d+\.html", page.url):  # un único resultado: FilmAffinity redirige a la ficha
             links = [page.url]
@@ -1291,19 +1379,25 @@ def film_sources(page, title):
 
 
 def update_films(page, data, titles):
-    """Con caché: 7 días si hubo resultado, 2 días si no. Se detiene al agotar el tiempo."""
+    """Con caché: 7 días si FilmAffinity dio nota, 2 días si no (y siempre se reintenta en las ejecuciones manuales).
+    Se detiene al agotar el tiempo. Guarda los pasos de la búsqueda para el informe."""
     cache = data.setdefault("films", {})
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
     t0, done = time.time(), 0
     for title in titles:
         nt = norm(title)
         c = cache.get(nt)
-        if c and "title" in c and NOW - datetime.fromisoformat(c["at"]) < timedelta(days=7 if c["srcs"] else 2):
+        has_fa = bool(c) and any(x["source"] == "FilmAffinity" for x in c.get("srcs", []))
+        age = (NOW - datetime.fromisoformat(c["at"])) if c and c.get("at") else None
+        if c and "title" in c and age is not None and age < timedelta(days=7 if has_fa else 2) and not (manual and not has_fa and age > timedelta(minutes=30)):
             continue
-        if time.time() - t0 > FILM_BUDGET_S:
+        if time.time() - t0 > min(FILM_BUDGET_S, max(0, left() - 240)):
             print("Tiempo máximo de notas de cine alcanzado: el resto se completa en la próxima ejecución")
             break
         srcs, orig, year = film_sources(page, title)
-        cache[nt] = {"at": NOW.isoformat(), "srcs": srcs, "orig": orig, "year": year, "title": title}
+        keep = [x for x in (c or {}).get("srcs", []) if x["source"] != "FilmAffinity"]   # IMDb se conserva
+        cache[nt] = {"at": NOW.isoformat(), "srcs": srcs + keep, "orig": orig or (c or {}).get("orig", ""),
+                     "year": year or (c or {}).get("year"), "title": title, "diag": FILM_DIAG.get(title, [])}
         done += 1
         time.sleep(1)
     print(f"{done} películas consultadas")
@@ -1486,7 +1580,7 @@ def main():
                 for t in film_titles[:40]:
                     c = data.get("films", {}).get(norm(t)) or {}
                     got = ", ".join(f"{x['source']} {x['score']}" for x in c.get("srcs", [])) or "sin nota"
-                    lines.append(f"{t} -> {got} :: " + (" | ".join(FILM_DIAG.get(t, [])) or "(en caché, no se volvió a consultar)"))
+                    lines.append(f"{t} -> {got} :: " + (" | ".join(FILM_DIAG.get(t) or c.get("diag") or []) or "(sin datos)"))
                 DEBUG.mkdir(exist_ok=True)
                 (DEBUG / "peliculas.txt").write_text("\n".join(lines), encoding="utf-8")
             except Exception:
