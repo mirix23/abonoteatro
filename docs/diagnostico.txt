@@ -1,13 +1,10 @@
-Actualizado: 2026-12-23T21:29:34.369080+00:00
+Actualizado: 2026-12-23T22:13:09.549927+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap de Atrápalo: 3281 fichas
-Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
-Catálogo: 3290 fichas. Eventos por enlazar: 9. Fichas leídas: 4. Fallos de lectura HTTP: 0. Tiempo: 14s (límite 150s).
+Catálogo: 3290 fichas. Eventos por enlazar: 5. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
-ERRORES DE LECTURA (primeros 8):
-  https://www.atrapalo.com/entradas/madame-blablasky_e4940009/ (navegador) -> Error: Page.title: Execution context was destroyed, most likely because of a navigation
 
 =====
 
@@ -61,7 +58,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (283)
+EVENTOS SIN NOTA (282)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -147,7 +144,6 @@ High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
 Humor De Parejas [Teatro Escondido Gran Vía]
-Impresionante [Sala Houdini]
 Impro Impar Show [Axel Hotel Madrid]
 Iphonsi Desconectado [Teatro Escondido Gran Vía]
 Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía]
@@ -346,13 +342,9 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (9)
-Fugaz, Por Javier Luxor [Off Latina] -> fugaz-por-javier-luxor: ficha sin opiniones
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (5)
 LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío] -> luis-alvarez-un-angel-en-la-tierra: no se pudo leer la ficha
-La Magia Existe – Alexander Main [Teatro Escondido Gran Vía] -> la-magia-existe-en-madrid: ficha sin opiniones
 Madame Blablasky [Off Latina] -> madame-blablasky: no se pudo leer la ficha
-Magia De Cerca…Muy De Cerca [Sala Houdini] -> magia-de-cerca-muy-de-cerca: ficha sin opiniones | grada-magica-magia-muy-de-cerca: ficha sin opiniones | joe-monty-magia-y-humor-muy-de-cerca: ficha sin opiniones
 Reiniciando [Teatro De Las Aguas] -> reiniciando: no se pudo leer la ficha
 THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei] -> the-all-night-long-big-band: no se pudo leer la ficha
 TRAUMATIZADES. Micro abierto [Espacio Gran Vía] -> traumatizades-micro-abierto: no se pudo leer la ficha
-¡Imposible! Javier Luxor [Off Latina] -> imposible-javier-luxor: ficha sin opiniones

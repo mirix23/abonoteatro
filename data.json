@@ -1548,31 +1548,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019fff51-717d-71e9-832b-88f8a72c1866",
-   "title": "¿LOCA , YO?",
-   "text": "¿LOCA , YO? Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-13",
-   "end": "2027-03-28",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff50-90ac-70ce-a340-9932b2ff06dd%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#vivir-en-el-estrecho-off-latina": {
    "days": [
     "2026-12-27"
@@ -2063,6 +2038,31 @@
    "venue": "Off Latina",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c90c-7b8d-731c-ab87-818cb38c00f9%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T16:19:37.510483+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019fff51-717d-71e9-832b-88f8a72c1866",
+   "title": "¿LOCA , YO?",
+   "text": "¿LOCA , YO? Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-13",
+   "end": "2027-03-28",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff50-90ac-70ce-a340-9932b2ff06dd%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -8369,27 +8369,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#impresionante-sala-houdini": {
-   "days": [
-    "2026-12-25"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#impresionante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e23e-7161-b1db-233413caf191",
-   "title": "Impresionante",
-   "text": "Impresionante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-28",
-   "end": "2026-12-25",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06677-ba58-7258-b0c0-c17a3ed066f1%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T14:49:50.617971+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
    "days": [
     "2026-12-25",
@@ -9870,30 +9849,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-23",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
-   "title": "El Director",
-   "text": "El Director Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-23",
@@ -10015,6 +9970,30 @@
    "end": "2026-12-31",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1fb6c-b456-72bb-881d-13a378cc5eaf%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-23",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-2ddb-70ef-abc9-deb802d25552",
+   "title": "El Director",
+   "text": "El Director Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -19765,5 +19744,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-23T21:29:34.369080+00:00"
+ "atra_list_try": "2026-12-23T22:13:09.549927+00:00"
 }
