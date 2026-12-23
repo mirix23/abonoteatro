@@ -9870,27 +9870,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#scrooge-y-los-fantasmas-de-la-navidad-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#scrooge-y-los-fantasmas-de-la-navidad-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a1fb6c-bf0e-7188-a0c7-f66539598830",
-   "title": "Scrooge Y Los Fantasmas De La Navidad",
-   "text": "Scrooge Y Los Fantasmas De La Navidad Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-23",
-   "end": "2026-12-23",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1fb6c-bef3-70ad-804f-b33f533b0438%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-director-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-23",
@@ -17869,18 +17848,18 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#fugaz-por-javier-luxor-off-latina": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#imposible-javier-luxor-off-latina": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
@@ -17889,8 +17868,8 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-magia-existe-alexander-main-teatro-escondido-gran-via": {
-   "v": 3,
-   "at": "2026-12-23T08:33:19.163035+00:00",
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#movistar-estudiantes-temporada-2026-27-movistar-arena-baloncesto": {
@@ -19758,7 +19737,33 @@
    "v": 4,
    "at": "2026-12-23T20:30:31.964975+00:00",
    "ok": false
+  },
+  "https://www.atrapalo.com/entradas/madame-blablasky_e4940009/": {
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
+   "ok": false,
+   "err": true
+  },
+  "https://www.atrapalo.com/entradas/fugaz-por-javier-luxor_e4923094/": {
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/imposible-javier-luxor_e4818608/": {
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/grada-magica-magia-muy-de-cerca_e300284/": {
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/la-magia-existe-en-madrid_e4950104/": {
+   "v": 4,
+   "at": "2026-12-23T21:29:34.369080+00:00",
+   "ok": false
   }
  },
- "atra_list_try": "2026-12-23T20:30:31.964975+00:00"
+ "atra_list_try": "2026-12-23T21:29:34.369080+00:00"
 }
