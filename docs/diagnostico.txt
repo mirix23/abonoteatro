@@ -1,8 +1,7 @@
-Actualizado: 2026-12-23T15:40:12.845806+00:00
+Actualizado: 2026-12-23T16:40:13.096932+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listado https://www.atrapalo.com/entradas/madrid/: ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
-Listados de Atrápalo: 0 fichas con nota
+Listados de Atrápalo: 34 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
@@ -21,28 +20,27 @@ EVENTO: THE ROYAL GAG ORCHESTRA – YLLANA [Gran Teatro Caixabank Príncipe Pío
 
 =====
 
-Películas en Abonoteatro: 21. Con nota de alguna fuente: 3.
+Películas en Abonoteatro: 19. Con nota de alguna fuente: 3.
+IMDb: 1 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Cine Yelmo España -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 El Director -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 El Gato Con Sombrero -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 En Fuengirola: Mk2 Cinesur Miramar -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 En Toledo: Cinesur Luz Del Tajo -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 En Vélez-Málaga: Mk2 Cinesur El Ingenio -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Fatherland -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 La Bola Negra -> IMDb 8.0 :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Los Juegos Del Hambre: Amanecer En La Cosecha -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Misterioso Asesinato En Manhattan (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Mk2 Cine Paz -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Nuevas Miradas De Cine Asiático -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Preestreno exclusivo: FJORD (VOSE) -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Primavera (2026) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ratones Al Ataque: Operación Navidad -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Scrooge Y Los Fantasmas De La Navidad -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Sesión exclusiva: FJORD -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
+YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 
 =====
 
@@ -67,7 +65,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (338)
+EVENTOS SIN NOTA (336)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -114,7 +112,6 @@ Carlos Martínez En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Carlos Martínez- Monólogo [La Butaca Amarilla]
 Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía]
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
-Cine Yelmo España [Cine Yelmo]
 Cinesa España [Cinesa]
 Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)]
 Comedia A Las 6 [La Parroquia Del Humor]
@@ -156,7 +153,6 @@ Especialistos, En Atocha [Parada 42]
 Estupefacto [La Bruja Canalla]
 Estupefacto [La Otra Movida]
 FIN DE IMPRO [Collage Burlesque]
-Fatherland [Mk2 Palacio De Hielo]
 Feeling Good [Off Latina]
 Fuego & Frecuencia [Sala Zenith]
 GEN X [Teatro Arlequín Gran Vía]
@@ -289,7 +285,6 @@ Paradiso [La Parroquia Del Humor]
 Piensa En Wilbur [Teatro Serrano]
 Piénsatelo Bien [Sala Houdini]
 Plan B [Sala Komodia]
-Primavera (2026) [Mk2 Palacio De Hielo]
 Protocolo [Teatro De Las Aguas]
 ROMPE BODAS [Espacio Broadway]
 RUTA SENDERISTA ZARZALEJO A SILLA DE FELIPE II [Iglesia Nuestra Señora De La Asunción (Zarzalejo)]
@@ -380,6 +375,7 @@ Visita Guiada A Sigüenza. La Ciudad Del Doncel [Sigüenza]
 Visita Guiada Aranjuez [Aranjuez]
 Visto Y No Visto - Magia Con Álvaro [Off Latina]
 Whitney Houston Hologram Tour [Gran Teatro Caixabank Príncipe Pío]
+YELMO CINES ESPAÑA [Cine Yelmo]
 Ya Verás [Off Latina]
 Ya soy abuelo, bro [La Bruja Canalla]
 Yo Solita - Dianela Padrón [La Parroquia Del Humor]
