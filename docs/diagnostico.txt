@@ -1,10 +1,12 @@
-Actualizado: 2026-12-22T22:10:48.243372+00:00
+Actualizado: 2026-12-23T06:50:05.806113+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 35 fichas con nota
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
 
-COINCIDENCIAS APROXIMADAS (22)
+COINCIDENCIAS APROXIMADAS (21)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
@@ -18,7 +20,6 @@ Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al V
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
 Teatro Madrid: «No es lo que parece» [La Bruja Canalla]  ≈  «no lo parece»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
-Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Teatro Madrid: «Me Parto La Magia» [La Butaca Amarilla]  ≈  «me parto la magia con marco el alusionista»
@@ -28,7 +29,7 @@ Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier L
 Teatro Madrid: «Magia De Cerca…Muy De Cerca» [Sala Houdini]  ≈  «pablo cerastes magia de cerca muy de cerca»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (309)
+EVENTOS SIN NOTA (311)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -127,6 +128,8 @@ Hechizos Open Mic [La Bruja Canalla]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
+Huertas Comedy Open Mic [La Parroquia Del Humor]
+Huertas Comedy Show [La Parroquia Del Humor]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impresionante [Sala Houdini]
 Impro Impar Show [Axel Hotel Madrid]
