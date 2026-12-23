@@ -1,6 +1,33 @@
-Actualizado: 2026-12-23T08:51:30.055654+00:00
+Actualizado: 2026-12-23T09:03:36.440897+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 35 fichas con nota
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
+
+=====
+
+Películas en Abonoteatro: 21. Con nota de alguna fuente: 3.
+2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: (en caché, no se volvió a consultar)
+Ahora Los Suegros Son Ellos -> sin nota :: (en caché, no se volvió a consultar)
+Cine Yelmo España -> sin nota :: (en caché, no se volvió a consultar)
+Cinesa España -> sin nota :: (en caché, no se volvió a consultar)
+El Director -> sin nota :: (en caché, no se volvió a consultar)
+El Gato Con Sombrero -> sin nota :: (en caché, no se volvió a consultar)
+En Fuengirola: Mk2 Cinesur Miramar -> sin nota :: (en caché, no se volvió a consultar)
+En Toledo: Cinesur Luz Del Tajo -> sin nota :: (en caché, no se volvió a consultar)
+En Vélez-Málaga: Mk2 Cinesur El Ingenio -> sin nota :: (en caché, no se volvió a consultar)
+Fatherland -> sin nota :: (en caché, no se volvió a consultar)
+La Bola Negra -> IMDb 8.0 :: (en caché, no se volvió a consultar)
+Los Juegos Del Hambre: Amanecer En La Cosecha -> sin nota :: (en caché, no se volvió a consultar)
+Misterioso Asesinato En Manhattan (V.O.S.E.) -> sin nota :: (en caché, no se volvió a consultar)
+Mk2 Cine Paz -> sin nota :: (en caché, no se volvió a consultar)
+Nuevas Miradas De Cine Asiático -> sin nota :: (en caché, no se volvió a consultar)
+Preestreno exclusivo: FJORD (VOSE) -> IMDb 7.4 :: (en caché, no se volvió a consultar)
+Primavera (2026) -> sin nota :: (en caché, no se volvió a consultar)
+Ratones Al Ataque: Operación Navidad -> sin nota :: (en caché, no se volvió a consultar)
+Scrooge Y Los Fantasmas De La Navidad -> sin nota :: (en caché, no se volvió a consultar)
+Sesión exclusiva: FJORD -> IMDb 7.4 :: (en caché, no se volvió a consultar)
+Talento Para Matar -> sin nota :: (en caché, no se volvió a consultar)
 
 =====
 
