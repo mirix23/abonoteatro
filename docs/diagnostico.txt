@@ -1,7 +1,7 @@
-Actualizado: 2026-12-23T13:52:06.246788+00:00
+Actualizado: 2026-12-23T14:44:10.644369+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Comprar entradas en Madrid - Atrapalo.com»
-Listados de Atrápalo: 35 fichas con nota
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 34 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
@@ -67,7 +67,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (333)
+EVENTOS SIN NOTA (335)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -96,6 +96,7 @@ Baby y Boomer! [La Otra Movida]
 Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Barrancas]
 Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
+Bingo! La Noche De Nicole [Axel Hotel Madrid]
 Buitrago En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
 CONCIERTO DE NAVIDAD CON SWING "TRIBUTO A LUIS MIGUEL Y BUBLÉ" [Sala La Imaginaria]
@@ -118,7 +119,6 @@ Cinesa España [Cinesa]
 Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)]
 Comedia A Las 6 [La Parroquia Del Humor]
 Con Monty Y A Lo Loco [Sala Houdini]
-Conexión, con el mago Vic [Sala La Imaginaria]
 Cosas de autista [La Otra Movida]
 Cosas de autista [La Parroquia Del Humor]
 Croquetas De Cocido [La Otra Movida]
@@ -126,7 +126,6 @@ CÓMICOS CENSURADOS [Collage Burlesque]
 CÓMO MANEJAR LA ANSIEDAD: ADIÓS ANSIEDAD, HOLA CALMA [Centro De Bienestar Vidaes]
 DANI DELACÁMARA - GILIPOLLECES INTELIGENTES [Teatro Arlequín Gran Vía]
 DESQUICIADAS [Espacio Broadway]
-DESTINOS [La Escalera De Jacob]
 DOÑA ROSITA LA NUESTRA [Teatro De Las Aguas]
 Diabluras Por David Asecas [Sala Houdini]
 Disfruta: Magia mental [La Butaca Amarilla]
@@ -232,6 +231,7 @@ Madame Blablasky [Off Latina]
 Maestrissimo - Yllana [Gran Teatro Caixabank Príncipe Pío]
 Magia A Lo Loco [Teatro Escondido Gran Vía]
 Magia De Cerca…Muy De Cerca [Sala Houdini]
+Magia Familiar, Conexión con el Mago Vic [Sala La Imaginaria]
 Magia en La Bruja Canalla [La Bruja Canalla]
 Magicomedia [Collage Burlesque]
 Mago Krestón [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
@@ -258,6 +258,7 @@ Movistar Estudiantes . Temporada 2026/27 [Movistar Arena Baloncesto]
 Museo Lázaro Galdiano [Museo Lázaro Galdiano]
 Museo de la Felicidad [Museo de la Felicidad]
 Mágicas Navidades + Ice Festival [Parque Mágicas Navidades]
+NI TRUCO NI TRATO [Teatro Arlequín Gran Vía]
 NO DISPARES QUE TE CUENTO [Off Latina]
 NO HAY BURLAS CON EL AMOR [Corral Comedias Almagro (Ciudad Real)]
 NO MIRES ATRÁS... [Espacio Broadway]
@@ -293,6 +294,7 @@ Rafa Carmona En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ratones Al Ataque: Operación Navidad [Mk2 Palacio De Hielo]
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Reiniciando [Teatro De Las Aguas]
+Relatos infames [Teseo Teatro]
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo]
 Ruta Por Chinchón [Convento De Las Clarisas]
@@ -451,7 +453,6 @@ Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía] -> ninguna fich
 Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Comedia A Las 6 [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Con Monty Y A Lo Loco [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Conexión, con el mago Vic [Sala La Imaginaria] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Cosas de autista [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Cosas de autista [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Croquetas De Cocido [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -460,7 +461,6 @@ CÓMICOS CENSURADOS [Collage Burlesque] -> ninguna ficha del catálogo de Atráp
 CÓMO MANEJAR LA ANSIEDAD: ADIÓS ANSIEDAD, HOLA CALMA [Centro De Bienestar Vidaes] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 DANI DELACÁMARA - GILIPOLLECES INTELIGENTES [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 DESQUICIADAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-DESTINOS [La Escalera De Jacob] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 DOÑA ROSITA LA NUESTRA [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Diabluras Por David Asecas [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Disfruta: Magia mental [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -576,6 +576,7 @@ Madame Blablasky [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene 
 Maestrissimo - Yllana [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magia A Lo Loco [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magia De Cerca…Muy De Cerca [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Magia Familiar, Conexión con el Mago Vic [Sala La Imaginaria] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magia en La Bruja Canalla [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magia, Humor Y Lo Que Surja [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magicomedia [Collage Burlesque] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -603,6 +604,7 @@ Movistar Estudiantes . Temporada 2026/27 [Movistar Arena Baloncesto] -> ninguna 
 Museo Lázaro Galdiano [Museo Lázaro Galdiano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Museo de la Felicidad [Museo de la Felicidad] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Mágicas Navidades + Ice Festival [Parque Mágicas Navidades] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+NI TRUCO NI TRATO [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 NO DISPARES QUE TE CUENTO [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 NO HAY BURLAS CON EL AMOR [Corral Comedias Almagro (Ciudad Real)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 NO MIRES ATRÁS... [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -626,7 +628,6 @@ PALABRA ALADA [Sala De Teatro Bululú2120] -> ninguna ficha del catálogo de Atr
 PATRICIA DONN - A CUERDA Y TACÓN [Gran Teatro Pavón] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 PEGADOS - UN MUSICAL DIFERENTE [Gran Teatro Pavón] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 PISTA DE HIELO DE SUEÑARGANDA [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-POWER : Magia y Mentalismo [La Escalera De Jacob] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Pablo Navarro & The Brass Band [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Palomitas Open Mic [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Paradiso [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -640,6 +641,7 @@ RUTA SENDERISTA ZARZALEJO A SILLA DE FELIPE II [Iglesia Nuestra Señora De La As
 Rafa Carmona En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Reiniciando [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Relatos infames [Teseo Teatro] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruta Por Chinchón [Convento De Las Clarisas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
