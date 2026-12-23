@@ -1264,32 +1264,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway": {
-   "days": [
-    "2026-12-23",
-    "2026-12-30",
-    "2027-01-06",
-    "2027-01-13",
-    "2027-01-20",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019fff9d-a35c-71c1-bd47-8f73462f6462",
-   "title": "ROMPE BODAS",
-   "text": "ROMPE BODAS Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-16",
-   "end": "2027-03-31",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff95-0e07-73e0-8a74-ab0b2918ac2b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
    "days": [
     "2026-12-23",
@@ -1326,6 +1300,33 @@
    "venue": "Collage Burlesque",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#toc-espacio-broadway": {
+   "days": [
+    "2027-01-08",
+    "2027-01-13",
+    "2027-01-15",
+    "2027-01-20",
+    "2027-01-22",
+    "2027-01-27",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#toc-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019fd69d-7fd4-707f-ba8c-0d6f6d30293a",
+   "title": "TOC",
+   "text": "TOC Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-08-28",
+   "end": "2027-03-26",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fd69d-0659-7004-87ff-8079ea8ca4fb%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
    "rating": null,
    "ratings": []
   },
@@ -1477,42 +1478,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019f190c-e620-737d-bfd7-2c2fb24ac690",
-   "title": "¿Y SI FUNCIONA?",
-   "text": "¿Y SI FUNCIONA? Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-04",
-   "end": "2027-03-27",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.2,
-    "count": 14,
-    "url": "https://feverup.com/m/666981"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 14,
-     "url": "https://feverup.com/m/666981",
-     "approx": true
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#las-gayshas-off-latina": {
    "days": [
@@ -1821,6 +1786,32 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway": {
+   "days": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019fff9d-a35c-71c1-bd47-8f73462f6462",
+   "title": "ROMPE BODAS",
+   "text": "ROMPE BODAS Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-16",
+   "end": "2027-03-31",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff95-0e07-73e0-8a74-ab0b2918ac2b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
    "days": [
     "2026-12-30"
@@ -1896,6 +1887,42 @@
      "score": 9.0,
      "count": 26,
      "url": "https://feverup.com/m/658214"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019f190c-e620-737d-bfd7-2c2fb24ac690",
+   "title": "¿Y SI FUNCIONA?",
+   "text": "¿Y SI FUNCIONA? Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-04",
+   "end": "2027-03-27",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.2,
+    "count": 14,
+    "url": "https://feverup.com/m/666981"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 14,
+     "url": "https://feverup.com/m/666981",
+     "approx": true
     }
    ]
   },
@@ -2159,33 +2186,6 @@
    "venue": "Off Latina",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed501-de72-723e-a6e4-35b16276e138%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#toc-espacio-broadway": {
-   "days": [
-    "2027-01-08",
-    "2027-01-13",
-    "2027-01-15",
-    "2027-01-20",
-    "2027-01-22",
-    "2027-01-27",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#toc-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019fd69d-7fd4-707f-ba8c-0d6f6d30293a",
-   "title": "TOC",
-   "text": "TOC Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-08-28",
-   "end": "2027-03-26",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fd69d-0659-7004-87ff-8079ea8ca4fb%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
    "rating": null,
    "ratings": []
   },
@@ -3220,6 +3220,41 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-2e9e-7159-b662-e14d3d514377",
+   "title": "Noche De Coños",
+   "text": "Noche De Coños Espacio Broadway Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-06",
+   "end": "2027-03-27",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e0-78d4-72e2-b141-35c3029f1269%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
+   "rating": {
+    "score": 9.2,
+    "count": 26,
+    "url": "https://feverup.com/m/631996"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 26,
+     "url": "https://feverup.com/m/631996"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
    "days": [
     "2026-12-26",
@@ -3319,41 +3354,6 @@
      "count": 71,
      "url": "https://feverup.com/m/631963",
      "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-2e9e-7159-b662-e14d3d514377",
-   "title": "Noche De Coños",
-   "text": "Noche De Coños Espacio Broadway Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-06",
-   "end": "2027-03-27",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e0-78d4-72e2-b141-35c3029f1269%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": {
-    "score": 9.2,
-    "count": 26,
-    "url": "https://feverup.com/m/631996"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 26,
-     "url": "https://feverup.com/m/631996"
     }
    ]
   },
@@ -3545,6 +3545,41 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
+   "days": [
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
+   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
+   "title": "Museo de la Felicidad",
+   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-03",
+   "end": "2027-01-10",
+   "venue": "Museo de la Felicidad",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
    "days": [
     "2026-12-23",
@@ -3624,41 +3659,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
-   "days": [
-    "2026-12-23",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
-   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
-   "title": "Museo de la Felicidad",
-   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-03",
-   "end": "2027-01-10",
-   "venue": "Museo de la Felicidad",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
    "days": [
     "2026-12-23"
@@ -3673,7 +3673,7 @@
    ],
    "province": "Madrid",
    "start": "2026-11-14",
-   "end": "2026-12-23",
+   "end": "2026-12-26",
    "venue": "Parque Mágicas Navidades",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T16:41:04.085228+00:00",
@@ -17237,5 +17237,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-23T10:08:22.346593+00:00"
+ "atra_list_try": "2026-12-23T10:42:19.306464+00:00"
 }

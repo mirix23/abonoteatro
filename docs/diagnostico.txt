@@ -1,13 +1,10 @@
-Actualizado: 2026-12-23T10:08:22.346593+00:00
+Actualizado: 2026-12-23T10:42:19.306464+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
-Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 352. Fichas leídas: 4. Fallos de lectura HTTP: 0. Tiempo: 11s (límite 300s).
+Catálogo: 50 fichas. Eventos por enlazar: 350. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 EVENTO: PEGADOS - UN MUSICAL DIFERENTE [Gran Teatro Pavón] 2026-10-28…2027-02-07
   candidatas: ninguna
@@ -22,7 +19,6 @@ EVENTO: THE ROYAL GAG ORCHESTRA – YLLANA [Gran Teatro Caixabank Príncipe Pío
 =====
 
 Películas en Abonoteatro: 21. Con nota de alguna fuente: 3.
-IMDb: 20 películas consultadas, 2 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cine Yelmo España -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
