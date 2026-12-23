@@ -65,8 +65,20 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
 .cat .n{min-width:26px;height:26px;padding:0 7px;border-radius:999px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#1f2a1a}
 .cat[aria-pressed=true]{border-color:var(--lime-d);box-shadow:0 0 0 2px var(--lime-d) inset}
 .sel{min-width:0;flex:none;max-width:200px}.dt{padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);font:inherit}
+.addsrc{margin-top:6px;padding:4px 10px;border:1px dashed var(--line);border-radius:999px;background:none;color:var(--mute);font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+.delsrc{border:0;background:none;color:var(--mute);cursor:pointer;font-size:12px;padding:0 3px}
+dialog{border:1px solid var(--line);border-radius:16px;padding:18px;width:min(380px,92vw);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.4)}
+dialog h2{margin:0 0 4px;font-size:17px}dialog p{margin:0 0 6px;font-size:13px;color:var(--mute)}
+dialog label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+dialog input,dialog select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--soft);color:var(--ink)}
+.drow{display:flex;gap:8px}.drow>div{flex:1}
+.dbtns{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.dbtns button{padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.dbtns .ok{background:var(--lime-d);border-color:var(--lime-d);color:#fff}
+.derr{color:#b3261e;font-size:13px;min-height:18px;margin-top:8px}
 .dgrp{display:flex;flex-direction:column;align-items:flex-start;gap:3px;flex:none}
-.reset{padding:0 2px;border:0;background:none;color:var(--mute);font:inherit;font-size:11px;font-weight:600;text-decoration:underline;cursor:pointer}
+.reset{padding:4px 6px;border:0;background:none;color:var(--ink);font:inherit;font-size:14px;font-weight:600;text-decoration:underline;cursor:pointer}
 .reset:disabled{opacity:.4;text-decoration:none;cursor:default}
 .empty{text-align:center;color:var(--mute);padding:48px 0}
 </style>
@@ -90,11 +102,24 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
     <div class="cats" id="cats"></div>
   </div>
 </div></div>
+<dialog id="dlg"><form id="dForm">
+  <h2>Añadir fuente de valoración</h2><p id="dlgTitle"></p>
+  <p>Pega el enlace de la ficha (por ejemplo, de Atrápalo), abre la página, y apunta aquí la nota que ves. Entrará en la media. <span id="dlgWhere"></span></p>
+  <label for="dUrl">Enlace</label><input id="dUrl" type="url" inputmode="url" placeholder="https://www.atrapalo.com/entradas/…">
+  <div class="dbtns" style="margin-top:6px;justify-content:flex-start"><button type="button" id="dOpen">Abrir enlace</button></div>
+  <label for="dSrc">Fuente</label><input id="dSrc" type="text" placeholder="Atrápalo">
+  <div class="drow"><div><label for="dScore">Nota</label><input id="dScore" type="text" inputmode="decimal" placeholder="8,3"></div>
+  <div><label for="dScale">Sobre</label><select id="dScale"><option value="10">10</option><option value="5">5</option></select></div>
+  <div><label for="dCount">Opiniones</label><input id="dCount" type="text" inputmode="numeric" placeholder="opcional"></div></div>
+  <div class="derr" id="dErr" role="alert"></div>
+  <div class="dbtns"><button type="button" id="dCancel">Cancelar</button><button type="submit" class="ok">Guardar</button></div>
+</form></dialog>
 <main><p class="count" id="count"></p><div class="grid" id="list"></div></main>
 <script>
 const DATA = __DATA__;
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
 const isNew = i => Date.now() - Date.parse(i.first_seen) < 48 * 3600 * 1000;
 const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const fmt = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('es-ES', {day: 'numeric', month: 'short', year: 'numeric'}) : '';
@@ -109,6 +134,37 @@ const score = i => i.rating ? i.rating.score : -1;
 const kind0 = i => ((i.categories && i.categories.length ? i.categories : [i.category || '']).some(c => norm(c).startsWith('cine'))) ? 'cine' : 'teatro';
 const votes = i => !i.rating ? 0 : kind0(i) === 'cine' ? (i.ratings || []).length : (i.rating.count > 0 ? i.rating.count : 0);   // 0 = desconocido o sin valoraciones
 const kind = i => ((i.categories && i.categories.length ? i.categories : [i.category || '']).some(c => norm(c).startsWith('cine'))) ? 'cine' : 'teatro';
+// ---- Fuentes añadidas a mano (se guardan solo en este navegador) ----
+// Dirección de la hoja de Google compartida (aplicación web de apps-script/Code.gs). Vacía = cada navegador guarda lo suyo.
+const MANUAL_URL = 'https://script.google.com/macros/s/AKfycbw2u9zMNkVfEHaiFu7k5EtUenPHS3qrcC7WKisj_JcNkTK51Or_WiftVrLYyI2iqrK24Q/exec';
+const MKEY = 'abono_manual_v1';
+let SHARED = null;   // fuentes compartidas por todos (de la hoja); null = sin hoja o aún sin cargar
+const manualOf = i => (SHARED ? SHARED[i.href] : MANUAL[i.href]) || [];
+let MANUAL = {};
+try { MANUAL = JSON.parse(localStorage.getItem(MKEY) || '{}') || {}; } catch (e) { MANUAL = {}; }
+const saveManual = () => { try { localStorage.setItem(MKEY, JSON.stringify(MANUAL)); } catch (e) {} };
+const SRC_NAMES = [[/atrapalo\./, 'Atrápalo'], [/feverup\./, 'Fever'], [/teatromadrid\./, 'Teatro Madrid'], [/filmaffinity\./, 'FilmAffinity'],
+  [/imdb\./, 'IMDb'], [/revistagodot\./, 'Revista Godot'], [/entradas\.com/, 'Entradas.com'], [/ticketmaster\./, 'Ticketmaster'], [/timeout\./, 'Time Out']];
+function srcFromUrl(u) {
+  for (const [re, n] of SRC_NAMES) if (re.test(u.toLowerCase())) return n;
+  try { return new URL(u).hostname.replace(/^www\./, '').split('.')[0].replace(/^./, c => c.toUpperCase()); } catch (e) { return ''; }
+}
+function combineJS(rs, equal) {   // misma regla que el robot: teatro, media ponderada por opiniones; cine, media simple
+  if (!rs.length) return null;
+  let sc;
+  if (equal) sc = rs.reduce((a, r) => a + r.score, 0) / rs.length;
+  else { const tot = rs.reduce((a, r) => a + Math.max(r.count || 0, 1), 0); sc = rs.reduce((a, r) => a + r.score * Math.max(r.count || 0, 1), 0) / tot; }
+  return {score: Math.round(sc * 10) / 10, count: rs.reduce((a, r) => a + (r.count || 0), 0), url: rs[0].url};
+}
+function applyManual(i) {
+  if (!i._base) i._base = {ratings: i.ratings || [], rating: i.rating || null};
+  const man = manualOf(i).map(m => Object.assign({manual: true}, m));
+  if (!man.length) { i.ratings = i._base.ratings; i.rating = i._base.rating; return; }
+  const names = new Set(man.map(m => m.source));   // lo añadido a mano sustituye a la fuente automática del mismo nombre
+  i.ratings = i._base.ratings.filter(x => !names.has(x.source)).concat(man);
+  i.rating = combineJS(i.ratings, kind0(i) === 'cine');
+}
+DATA.items.forEach(applyManual);
 const rated = DATA.items.filter(i => i.rating && i.rating.score > 0);
 const mean = xs => xs.reduce((a, b) => a + b, 0) / xs.length;
 const CAT_MEAN = {};   // C: nota media del catálogo de cada tipo (solo obras con nota)
@@ -199,7 +255,8 @@ function render() {
         <h3 class="t">${esc(i.title)}</h3>
         ${i.venue ? `<div class="v">${PIN}<span>${esc(i.venue)}</span></div>` : ''}
         ${i.end ? `<div class="op">En cartel hasta el ${fmt(i.end)}</div>` : ''}
-        <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(x.url)}">${esc(x.source)}${x.approx ? ' <abbr title="Coincidencia aproximada del título: comprueba que es la misma obra">≈</abbr>' : ''} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a>${x.count > 0 ? ` <span>(${x.count.toLocaleString('es-ES')})</span>` : ''}`).join('<br>') : 'Aún sin opiniones'}</div>
+        <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(safeUrl(x.url))}">${esc(x.source)}${x.approx ? ' <abbr title="Coincidencia aproximada del título: comprueba que es la misma obra">≈</abbr>' : ''} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a>${x.count > 0 ? ` <span>(${x.count.toLocaleString('es-ES')})</span>` : ''}${x.manual ? ` <span title="Añadida a mano">✎</span><button class="delsrc" type="button" title="Quitar esta fuente" data-h="${esc(i.href)}" data-s="${esc(x.source)}">✕</button>` : ''}`).join('<br>') : 'Aún sin opiniones'}</div>
+        <button class="addsrc" type="button" data-h="${esc(i.href)}">+ Añadir fuente</button>
         <div class="links"><a class="btn" href="${esc(i.url || i.href)}">Ver en Abonoteatro</a></div>
       </div></article>`;
   }).join('') : '<p class="empty">Nada que mostrar.</p>';
@@ -209,6 +266,67 @@ document.addEventListener('error', e => {
   if (e.target.tagName === 'IMG') { e.target.parentNode.classList.add('noimg'); e.target.remove(); }
 }, true);
 $('q').addEventListener('input', render);
+const dlg = $('dlg');
+let dlgItem = null;
+function openDlg(h) {
+  dlgItem = DATA.items.find(i => i.href === h);
+  if (!dlgItem) return;
+  $('dlgTitle').textContent = dlgItem.title;
+  ['dUrl', 'dSrc', 'dScore', 'dCount'].forEach(id => { $(id).value = ''; });
+  delete $('dSrc').dataset.touched;
+  $('dScale').value = '10'; $('dErr').textContent = '';
+  $('dlgWhere').textContent = MANUAL_URL ? 'Se guarda para todo el mundo.' : 'Se guarda solo en este navegador.';
+  dlg.showModal();
+}
+$('dUrl').addEventListener('input', () => { const n = srcFromUrl($('dUrl').value.trim()); if (n && !$('dSrc').dataset.touched) $('dSrc').value = n; });
+$('dSrc').addEventListener('input', () => { $('dSrc').dataset.touched = '1'; });
+$('dOpen').addEventListener('click', () => { const u = $('dUrl').value.trim(); if (/^https?:\/\//i.test(u)) window.open(u, '_blank', 'noopener'); });
+$('dCancel').addEventListener('click', () => dlg.close());
+async function sendShared(payload) {
+  const r = await fetch(MANUAL_URL, {method: 'POST', body: JSON.stringify(payload)});   // texto plano: no necesita permisos especiales
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || 'No se pudo guardar');
+}
+const sameSrc = (a, b) => String(a).toLowerCase() === String(b).toLowerCase();
+$('dForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const src = $('dSrc').value.trim(), url = $('dUrl').value.trim(), scale = parseFloat($('dScale').value);
+  const sc = parseFloat($('dScore').value.replace(',', '.'));
+  const err = m => { $('dErr').textContent = m; };
+  if (!src) return err('Indica la fuente (por ejemplo, Atrápalo).');
+  if (url && !/^https:\/\//i.test(url)) return err('El enlace debe empezar por https://');
+  if (!(sc > 0 && sc <= scale)) return err('La nota debe estar entre 0 y ' + scale + '.');
+  const entry = {source: src, url: url || dlgItem.url || dlgItem.href, score: Math.round(sc * (10 / scale) * 10) / 10, count: parseInt($('dCount').value, 10) || 0};
+  const h = dlgItem.href;
+  if (MANUAL_URL) {
+    const ok = $('dForm').querySelector('.ok'); ok.disabled = true; err('Guardando…');
+    try { await sendShared(Object.assign({action: 'add', key: h, title: dlgItem.title}, entry)); }
+    catch (x) { ok.disabled = false; return err((x && x.message) || 'No se pudo guardar. Inténtalo de nuevo.'); }
+    ok.disabled = false;
+    SHARED = SHARED || {};
+    SHARED[h] = (SHARED[h] || []).filter(m => !sameSrc(m.source, src)).concat(entry);
+  } else {
+    MANUAL[h] = (MANUAL[h] || []).filter(m => !sameSrc(m.source, src)).concat(entry);
+    saveManual();
+  }
+  applyManual(dlgItem); dlg.close(); render();
+});
+$('list').addEventListener('click', async e => {
+  const a = e.target.closest('.addsrc');
+  if (a) return openDlg(a.dataset.h);
+  const d = e.target.closest('.delsrc');
+  if (!d) return;
+  const h = d.dataset.h, src = d.dataset.s;
+  if (MANUAL_URL) {
+    try { await sendShared({action: 'remove', key: h, source: src}); } catch (x) { return; }
+    SHARED[h] = (SHARED[h] || []).filter(m => !sameSrc(m.source, src));
+  } else {
+    MANUAL[h] = (MANUAL[h] || []).filter(m => !sameSrc(m.source, src));
+    if (!MANUAL[h].length) delete MANUAL[h];
+    saveManual();
+  }
+  applyManual(DATA.items.find(i => i.href === h)); render();
+});
 $('reset').addEventListener('click', () => {
   selCat = ''; selProv = ''; selDate = '';
   $('date').value = ''; $('prov').value = ''; $('q').value = ''; $('sort').value = 'nota';
@@ -220,6 +338,35 @@ $('sort').addEventListener('change', render);
 drawCats();
 render();
 $('strip').scrollLeft = 0;
+// ---- Fuentes compartidas (hoja de Google) ----
+function setShared(items) {
+  SHARED = {};
+  (items || []).forEach(x => {
+    if (!x || !x.key || !(x.score > 0 && x.score <= 10)) return;
+    (SHARED[x.key] = SHARED[x.key] || []).push({source: String(x.source).slice(0, 40), url: safeUrl(x.url), score: Number(x.score), count: Number(x.count) || 0});
+  });
+  DATA.items.forEach(applyManual); render();
+}
+async function migrateLocal() {   // lo que ya habías añadido en este navegador, se sube una vez a la hoja compartida
+  const keys = Object.keys(MANUAL);
+  if (!keys.length) return;
+  for (const h of keys) for (const m of MANUAL[h]) {
+    if ((SHARED[h] || []).some(x => sameSrc(x.source, m.source))) continue;
+    const it = DATA.items.find(i => i.href === h);
+    try { await sendShared({action: 'add', key: h, title: it ? it.title : '', source: m.source, url: m.url, score: m.score, count: m.count}); (SHARED[h] = SHARED[h] || []).push(m); }
+    catch (x) { return; }
+  }
+  MANUAL = {}; saveManual(); DATA.items.forEach(applyManual); render();
+}
+if (MANUAL_URL) {
+  const SKEY = 'abono_shared_cache_v1';
+  try { const c = JSON.parse(localStorage.getItem(SKEY) || 'null'); if (c) setShared(c); } catch (e) {}
+  fetch(MANUAL_URL).then(r => r.json()).then(j => {
+    if (!j || !j.ok) return;
+    try { localStorage.setItem(SKEY, JSON.stringify(j.items)); } catch (e) {}
+    setShared(j.items); migrateLocal();
+  }).catch(() => {});
+}
 </script>
 </body>
 </html>

@@ -178,7 +178,41 @@ def rating_text(it):
 TM = "https://teatromadrid.com"
 UA = "Mozilla/5.0 (compatible; MiAbonoteatro/1.0; consulta personal de baja frecuencia)"
 TM_MAX_FETCH = 150  # fichas nuevas por ejecución, para ser amables con la web
+TM_MIN_COUNT = 3   # Teatro Madrid solo cuenta si tiene MÁS de 3 opiniones
 TM_BUDGET_S = 120   # tiempo máximo (segundos) dedicado a Teatro Madrid en cada ejecución
+
+
+def fetch_text(url, timeout=20):
+    """Descarga una página respetando su codificación (la lista de espectáculos de Atrápalo viene en ISO-8859-1)."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        raw, cs = r.read(), r.headers.get_content_charset()
+    for enc in ([cs] if cs else []) + ["utf-8", "latin-1"]:
+        try:
+            return raw.decode(enc)
+        except Exception:
+            continue
+    return raw.decode("utf-8", "ignore")
+
+
+def get_text(url, page=None, timeout=20):
+    """Descarga una página; si la lectura simple falla y hay navegador disponible, lo reintenta con él."""
+    try:
+        return fetch_text(url, timeout)
+    except Exception:
+        if page is None:
+            raise
+        r = page.context.request.get(url, timeout=timeout * 1000)
+        if not r.ok:
+            raise RuntimeError(f"HTTP {r.status}")
+        raw = r.body()
+        m = re.search(r"charset=([\w-]+)", r.headers.get("content-type", ""), re.I)
+        for enc in ([m.group(1)] if m else []) + ["utf-8", "latin-1"]:
+            try:
+                return raw.decode(enc)
+            except Exception:
+                continue
+        return raw.decode("utf-8", "ignore")
 
 
 def http_get(url, timeout=12):
@@ -685,8 +719,12 @@ ES_MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio
              "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
 
 
-def atra_catalog(page=None):
-    """Todas las fichas de espectáculos de Atrápalo (su sitemap público), como [{'n': título del enlace normalizado, 'url', 'slug'}]."""
+def _slug_words(url):
+    return re.sub(r"_e\d+/?$", "", url.rstrip("/").split("/entradas/", 1)[1]).replace("-", " ")
+
+
+def atra_sitemap(page=None):
+    """Fichas del sitemap público de Atrápalo: [{'n': título del enlace normalizado, 'url', 'slug'}]."""
     import gzip
 
     def unzip(raw):
@@ -711,6 +749,112 @@ def atra_catalog(page=None):
         slug = re.sub(r"_e\d+/?$", "", url.rstrip("/").split("/entradas/", 1)[1])
         out.append({"n": norm(slug.replace("-", " ")), "url": url.rstrip("/") + "/", "slug": slug})
     return out
+
+
+class _LinkList(HTMLParser):
+    """Enlaces a fichas de espectáculo (…_e123/) con su texto."""
+
+    def __init__(self):
+        super().__init__()
+        self.out, self._h, self._t, self._title = [], None, [], ""
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            a = dict(attrs)
+            h = a.get("href") or ""
+            if re.search(r"/entradas/[^?#]+_e\d+/?$", h):
+                self._h, self._t, self._title = h, [], a.get("title") or ""
+
+    def handle_data(self, d):
+        if self._h:
+            self._t.append(d)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self._h:
+            self.out.append((urllib.parse.urljoin("https://www.atrapalo.com", self._h), (" ".join(self._t).strip() or self._title).strip()))
+            self._h = None
+
+
+ATRA_LIST = "https://www.atrapalo.com/entradas/lista-espectaculos/"
+
+
+def atra_robots_ok(url, page=None):
+    """Respeta el robots.txt de Atrápalo: si no se puede leer o la ruta está prohibida, no se usa."""
+    import urllib.robotparser
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        rp.parse(get_text("https://www.atrapalo.com/robots.txt", page).splitlines())
+    except Exception as e:
+        ATRA_REPORT.append(f"robots.txt de Atrápalo: no se pudo leer ({type(e).__name__}: {str(e)[:80]})")
+        return False
+    return rp.can_fetch("*", url)
+
+
+def atra_list_catalog(page=None):
+    """La lista A–Z de todos los espectáculos de Atrápalo (con su título real), en varias páginas."""
+    from concurrent.futures import ThreadPoolExecutor
+    if not atra_robots_ok(ATRA_LIST, page):
+        ATRA_REPORT.append("Lista de espectáculos de Atrápalo: no permitida por su robots.txt (o no se pudo comprobar): no se usa")
+        return []
+    first = get_text(ATRA_LIST, page)
+    last = min(max([int(x) for x in re.findall(r"lista-espectaculos/p-(\d+)", first)] or [1]), 80)
+    pages, missing = {1: first}, []
+
+    def get(n):
+        try:
+            time.sleep(0.3)
+            return n, fetch_text(f"{ATRA_LIST}p-{n}")
+        except Exception as e:
+            ATRA_ERR[f"lista p-{n}"] = f"{type(e).__name__}: {str(e)[:100]}"
+            return n, None
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        for n, h in ex.map(get, range(2, last + 1)):
+            if h:
+                pages[n] = h
+            else:
+                missing.append(n)
+    if page is not None:  # las que la lectura simple no consiguió, con el navegador
+        for n in missing[:60]:
+            try:
+                pages[n] = get_text(f"{ATRA_LIST}p-{n}", page)
+                time.sleep(0.3)
+            except Exception as e:
+                ATRA_ERR[f"lista p-{n} (navegador)"] = f"{type(e).__name__}: {str(e)[:100]}"
+    seen, out = set(), []
+    for h in pages.values():
+        p = _LinkList()
+        p.feed(h)
+        for href, t in p.out:
+            url = href.split("#")[0].rstrip("/") + "/"
+            if url in seen or not norm(t):
+                continue
+            seen.add(url)
+            out.append({"n": norm(t), "n2": norm(_slug_words(url)), "url": url, "slug": _slug_words(url).replace(" ", "-"), "title": t})
+    ATRA_REPORT.append(f"Lista de espectáculos de Atrápalo: {len(pages)} de {last} páginas leídas, {len(out)} espectáculos")
+    return out
+
+
+def atra_catalog(page=None):
+    """Todas las fichas de Atrápalo que conocemos: su sitemap y su lista A–Z de espectáculos, sin duplicados."""
+    merged = {}
+    try:
+        for e in atra_list_catalog(page):
+            merged[e["url"]] = e
+    except Exception as e:
+        ATRA_REPORT.append(f"Lista de espectáculos: ERROR {type(e).__name__}: {str(e)[:100]}")
+    try:
+        sm = atra_sitemap(page)
+        ATRA_REPORT.append(f"Sitemap de Atrápalo: {len(sm)} fichas")
+        for e in sm:
+            if e["url"] in merged:
+                merged[e["url"]].setdefault("n2", e["n"])
+            else:
+                merged[e["url"]] = e
+    except Exception as e:
+        ATRA_REPORT.append(f"Sitemap: ERROR {type(e).__name__}: {str(e)[:100]}")
+    if not merged:
+        raise RuntimeError("no se pudo obtener ningún catálogo de Atrápalo")
+    return list(merged.values())
 
 
 def title_variants(title):
@@ -738,11 +882,12 @@ def atra_candidates(title, catalog_index, k=6):
                 pool[e["url"]] = e
         exact, approx = [], []
         for e in pool.values():
-            kind = title_kind(nt, e["n"], None)
-            if kind == "exact":
+            ns = [n for n in (e["n"], e.get("n2")) if n]
+            kinds = [title_kind(nt, n, None) for n in ns]
+            if "exact" in kinds:
                 exact.append(e)
-            elif kind == "approx":
-                approx.append((difflib.SequenceMatcher(None, nt, e["n"]).ratio(), e))
+            elif "approx" in kinds:
+                approx.append((max(difflib.SequenceMatcher(None, nt, n).ratio() for n in ns), e))
         approx.sort(key=lambda x: -x[0])
         for e in exact[:k] + [e for _, e in approx[: max(0, k - len(exact))]]:
             if e["url"] not in seen_urls:
@@ -867,12 +1012,12 @@ def parse_atra_html(html):
 
 
 def fetch_atra_http(url):
-    return parse_atra_html(http_get(url, timeout=20))
+    return parse_atra_html(fetch_text(url, timeout=20))
 
 
-ATRA_V = 2          # versión de la lógica de cruce: al subirla, se vuelven a evaluar los eventos sin ficha
-ATRA_BUDGET_S = 170         # segundos por ejecución programada; lo que falte se completa en las siguientes
-ATRA_BUDGET_MANUAL_S = 360  # y en las ejecuciones manuales
+ATRA_V = 3          # versión de la lógica de cruce: al subirla, se vuelven a evaluar los eventos sin ficha
+ATRA_BUDGET_S = 150         # segundos por ejecución programada; lo que falte se completa en las siguientes
+ATRA_BUDGET_MANUAL_S = 300  # y en las ejecuciones manuales
 ATRA_DIAG = {}      # href -> motivos por los que no se enlazó (se vuelcan en debug/matches.txt)
 ATRA_ERR = {}       # url -> error de lectura (se vuelca en debug/atrapalo.txt)
 
@@ -903,7 +1048,7 @@ def update_atrapalo_events(page, data, found, listing):
     catalog = atra_catalog(page)
     index = {}
     for e in catalog:
-        for t in set(e["n"].split()) - GENERIC_TITLE:
+        for t in (set(e["n"].split()) | set((e.get("n2") or "").split())) - GENERIC_TITLE:
             index.setdefault(t, []).append(e)
     cands = {href: atra_candidates(it["title"], index) for href, it in todo}
     print(f"{len(catalog)} fichas en el catálogo de Atrápalo; {len(todo)} eventos por enlazar "
@@ -995,7 +1140,7 @@ def update_atrapalo_events(page, data, found, listing):
     watch = [w.strip() for w in env("ATRA_WATCH", "pegados,rosa 14,royal gag").split(",") if w.strip()]
     ATRA_REPORT.append(f"Catálogo: {len(catalog)} fichas. Eventos por enlazar: {len(todo)}. Fichas leídas: {fetched}. "
                        f"Fallos de lectura HTTP: {len(failed)}. Tiempo: {time.time() - t0:.0f}s (límite {budget}s).")
-    ATRA_REPORT.append("Fichas del catálogo con 'pegados': " + (", ".join(e["url"] for e in catalog if "pegados" in e["n"]) or "ninguna"))
+    ATRA_REPORT.append("Fichas del catálogo con 'pegados': " + (", ".join(e["url"] for e in catalog if "pegados" in e["n"] or "pegados" in (e.get("n2") or "")) or "ninguna"))
     if ATRA_ERR:
         ATRA_REPORT.append("ERRORES DE LECTURA (primeros 8):")
         ATRA_REPORT.extend(f"  {u} -> {m}" for u, m in list(ATRA_ERR.items())[:8])
@@ -1374,7 +1519,7 @@ def main():
         if not covered(prim):  # el resto de fuentes solo complementan lo que falte de Atrápalo / Fever
             slug, kind = tm_match2(it["title"], slugs_norm) if slugs_norm else (None, None)
             c = data.get("tm", {}).get(slug) if slug else None
-            if c and c.get("score") is not None:
+            if c and c.get("score") is not None and (c.get("count") or 0) > TM_MIN_COUNT:  # solo con más de 3 opiniones
                 add("Teatro Madrid", {**c, "title": slug.replace("-", " ")}, kind)
             gd, kind = match_godot(items[href], data.get("godot") or [])
             if gd:
