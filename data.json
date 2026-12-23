@@ -8536,6 +8536,27 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#avila-y-los-700-belenes-burger-king-plaza-de-sta-teresa-de-jesus-avila": {
+   "days": [
+    "2026-12-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#avila-y-los-700-belenes-burger-king-plaza-de-sta-teresa-de-jesus-avila",
+   "url": "https://www.abonoteatro.com/evento/01a1b0c0-80fb-716b-83e6-0a1a0330e753",
+   "title": "Ávila y los 700 belenes",
+   "text": "Ávila y los 700 belenes Burger King Plaza de Sta. Teresa de Jesús (Ávila) Visitas Guiadas / Talleres",
+   "category": "Visitas Guiadas / Talleres",
+   "categories": [
+    "Visitas Guiadas / Talleres"
+   ],
+   "province": "Ávila",
+   "start": "2026-12-12",
+   "end": "2026-12-23",
+   "venue": "Burger King Plaza de Sta. Teresa de Jesús (Ávila)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1b0c0-1ec8-71fe-8333-6cac2a7d1dec%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#visita-gran-castillo-de-pedraza-gran-castillo-de-pedraza": {
    "days": [
     "2026-12-23",
@@ -8561,27 +8582,6 @@
    "end": "2026-12-31",
    "venue": "Gran Castillo De Pedraza",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e36-9884-7362-8c68-8671594ccc56%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#avila-y-los-700-belenes-burger-king-plaza-de-sta-teresa-de-jesus-avila": {
-   "days": [
-    "2026-12-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#avila-y-los-700-belenes-burger-king-plaza-de-sta-teresa-de-jesus-avila",
-   "url": "https://www.abonoteatro.com/evento/01a1b0c0-80fb-716b-83e6-0a1a0330e753",
-   "title": "Ávila y los 700 belenes",
-   "text": "Ávila y los 700 belenes Burger King Plaza de Sta. Teresa de Jesús (Ávila) Visitas Guiadas / Talleres",
-   "category": "Visitas Guiadas / Talleres",
-   "categories": [
-    "Visitas Guiadas / Talleres"
-   ],
-   "province": "Ávila",
-   "start": "2026-12-12",
-   "end": "2026-12-23",
-   "venue": "Burger King Plaza de Sta. Teresa de Jesús (Ávila)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1b0c0-1ec8-71fe-8333-6cac2a7d1dec%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []

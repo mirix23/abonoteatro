@@ -1,7 +1,5 @@
-Actualizado: 2026-12-23T06:50:05.806113+00:00
+Actualizado: 2026-12-23T07:58:02.348866+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 35 fichas con nota
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
