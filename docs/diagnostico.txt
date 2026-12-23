@@ -1,8 +1,11 @@
-Actualizado: 2026-12-23T09:03:36.440897+00:00
+Actualizado: 2026-12-23T09:38:37.667334+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
 Listados de Atrápalo: 35 fichas con nota
-Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
+Lista de espectáculos de Atrápalo: 51 de 51 páginas leídas, 50 espectáculos
+Sitemap de Atrápalo: 0 fichas
+Catálogo: 50 fichas. Eventos por enlazar: 7. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 300s).
+Fichas del catálogo con 'pegados': ninguna
 
 =====
 
@@ -31,9 +34,9 @@ Talento Para Matar -> sin nota :: (en caché, no se volvió a consultar)
 
 =====
 
-COINCIDENCIAS APROXIMADAS (17)
-Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
+COINCIDENCIAS APROXIMADAS (18)
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
+Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
@@ -43,6 +46,7 @@ Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al V
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
+Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
@@ -50,7 +54,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (327)
+EVENTOS SIN NOTA (332)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -92,6 +96,7 @@ Calla!!! [La Otra Movida]
 Calla!!! [Parada 42]
 Callas En Concierto [Gran Teatro Caixabank Príncipe Pío]
 Canajazz [Ambigú Del Teatro Pavón]
+Carlos Martínez En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Carlos Martínez- Monólogo [La Butaca Amarilla]
 Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía]
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
@@ -152,8 +157,6 @@ Hechizos Open Mic [La Bruja Canalla]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
-Huertas Comedy Open Mic [La Parroquia Del Humor]
-Huertas Comedy Show [La Parroquia Del Humor]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impresionante [Sala Houdini]
 Impro Impar Show [Axel Hotel Madrid]
@@ -163,6 +166,7 @@ Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía]
 Jamona [La Otra Movida]
 Joe Monty. Magia Y Humor Muy De Cerca [Sala Houdini]
 Jorge Bedoya - Las Manos [Gran Teatro Caixabank Príncipe Pío]
+Juanete Deltó En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Juanka- Neurona [La Butaca Amarilla]
 Jurado 100% [La Bruja Canalla]
 Kabraloker [La Parroquia Del Humor]
@@ -172,6 +176,7 @@ LITTLE LARA SINGS THE BLUES [Sala Galileo Galilei]
 LORCA EN LA HABANA [Teatro De Las Aguas]
 LUIS ÁLVAREZ - CAMBIA TU VIDA EN UN SEGUNDO [Gran Teatro Caixabank Príncipe Pío]
 LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío]
+La Boda (Antón Chéjov) [Sala De Teatro Bululú2120]
 La Casa De Bernarda Alba [Teatro Serrano]
 La Celestina [Teatro Serrano]
 La Habitación [Sala Komodia]
@@ -203,6 +208,7 @@ Los Odiosos 4 [Parada 42]
 Luis Álvarez - Cómo Llegar Al Cielo [Gran Teatro Caixabank Príncipe Pío]
 Luis Álvarez - El Despertar [Gran Teatro Caixabank Príncipe Pío]
 Luis Álvarez- Qué Razón Tenía Mi Padre [Gran Teatro Caixabank Príncipe Pío]
+Luisa [Sala De Teatro Bululú2120]
 Lunático [Teatro Arlequín Gran Vía]
 MAGALLANES ELCANO [Teatro Serrano]
 MAGIC, Tributo a Disney [Espacio Broadway]
@@ -215,6 +221,7 @@ Magia A Lo Loco [Teatro Escondido Gran Vía]
 Magia De Cerca…Muy De Cerca [Sala Houdini]
 Magia en La Bruja Canalla [La Bruja Canalla]
 Magicomedia [Collage Burlesque]
+Mago Krestón [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Malasaña Comedy Show [La Parroquia Del Humor]
 Mamá Ya No Paga El Alquiler En Parroquia Del Humor [La Parroquia Del Humor]
 Manuel Alcalde - Close Fiction (un show de magia de cerca) [Sala Houdini]
@@ -320,6 +327,7 @@ Taller Risoterapia Adultos [Altos Del Pavón]
 Tampoco Es Para Tanto, En La Otra Movida [La Otra Movida]
 Tampoco es para tanto [La Bruja Canalla]
 Tati Cruz [La Butaca Amarilla]
+Tati La Virgen Del Karma [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Te lo digo con cariño [La Bruja Canalla]
 Te lo digo con cariño [La Otra Movida]
 Te quiero… pero no es lo mismo [La Parroquia Del Humor]
@@ -369,6 +377,7 @@ Yo, Ya De Chemi Moreno [La Parroquia Del Humor]
 Zanahoria [La Otra Movida]
 Zanahoria [La Parroquia Del Humor]
 Zanahoria [Parada 42]
+¡A clase de Rock! La historia de la música más rebelde [Sala Galileo Galilei]
 ¡Canta Bingo! [Espacio Gran Vía]
 ¡Esto Es Un Monólogo! De Cristina Gómez [La Otra Movida]
 ¡Esto es un monólogo! [La Bruja Canalla]
@@ -379,4 +388,11 @@ Zanahoria [Parada 42]
 ¿VIVIR EN EL ESTRECHO? [Off Latina]
 Ávila y los 700 belenes [Burger King Plaza de Sta. Teresa de Jesús (Ávila)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (7)
+Carlos Martínez En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Juanete Deltó En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+La Boda (Antón Chéjov) [Sala De Teatro Bululú2120] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Luisa [Sala De Teatro Bululú2120] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Mago Krestón [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tati La Virgen Del Karma [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+¡A clase de Rock! La historia de la música más rebelde [Sala Galileo Galilei] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
