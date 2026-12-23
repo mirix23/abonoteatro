@@ -1,5 +1,7 @@
-Actualizado: 2026-12-23T12:45:17.234043+00:00
+Actualizado: 2026-12-23T13:52:06.246788+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Comprar entradas en Madrid - Atrapalo.com»
+Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
@@ -43,7 +45,7 @@ Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «U
 
 =====
 
-COINCIDENCIAS APROXIMADAS (19)
+COINCIDENCIAS APROXIMADAS (20)
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
@@ -56,6 +58,7 @@ Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al V
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
+Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
@@ -64,7 +67,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (336)
+EVENTOS SIN NOTA (333)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -93,7 +96,6 @@ Baby y Boomer! [La Otra Movida]
 Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Barrancas]
 Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
-Bingo! La Noche De Nicole [Axel Hotel Madrid]
 Buitrago En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
 CONCIERTO DE NAVIDAD CON SWING "TRIBUTO A LUIS MIGUEL Y BUBLÉ" [Sala La Imaginaria]
@@ -138,6 +140,7 @@ ELLAS [Espacio Broadway]
 El Director [Mk2 Palacio De Hielo]
 El Gato Con Sombrero [Mk2 Palacio De Hielo]
 El Imitador [Gran Teatro Pavón]
+El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía]
 El Reencuentro [Teatro De Las Aguas]
 El Show de Molina Gómez [La Bruja Canalla]
 El Tardeo De La Comedia [La Otra Movida]
@@ -168,8 +171,6 @@ Hechizos Open Mic [La Bruja Canalla]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
-Huertas Comedy Open Mic [La Parroquia Del Humor]
-Huertas Comedy Show [La Parroquia Del Humor]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impresionante [Sala Houdini]
 Impro Impar Show [Axel Hotel Madrid]
@@ -400,7 +401,6 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 ¿VIVIR EN EL ESTRECHO? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
-Ávila y los 700 belenes [Burger King Plaza de Sta. Teresa de Jesús (Ávila)]
 
 POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (351)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -475,6 +475,7 @@ EL ÚLTIMO ENSAYO DE LISÍSTRATA [Teatro Serrano] -> ninguna ficha del catálogo
 ELLAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 ESCUCHAMOS Y JUZGAMOS [Espacio Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Imitador [Gran Teatro Pavón] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Reencuentro [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Rey De Trebol - Magia De Cerca [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Show de Molina Gómez [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -753,4 +754,3 @@ Zanahoria [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas pal
 ¿VIVIR EN EL ESTRECHO? [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 ¿Y SI FUNCIONA? [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Ávila y los 700 belenes [Burger King Plaza de Sta. Teresa de Jesús (Ávila)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
