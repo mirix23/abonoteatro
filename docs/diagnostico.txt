@@ -1,13 +1,13 @@
-Actualizado: 2026-12-23T18:39:43.596680+00:00
+Actualizado: 2026-12-23T19:40:34.071805+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap de Atrápalo: 3281 fichas
 Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
-Catálogo: 3290 fichas. Eventos por enlazar: 160. Fichas leídas: 54. Fallos de lectura HTTP: 0. Tiempo: 152s (límite 150s).
+Catálogo: 3290 fichas. Eventos por enlazar: 109. Fichas leídas: 56. Fallos de lectura HTTP: 0. Tiempo: 151s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 ERRORES DE LECTURA (primeros 8):
-  https://www.atrapalo.com/entradas/reiniciando_e4893744/ (navegador) -> Error: Page.title: Execution context was destroyed, most likely because of a navigation
+  https://www.atrapalo.com/entradas/the-all-night-long-big-band_e4958086/ (navegador) -> Error: Page.title: Execution context was destroyed, most likely because of a navigation
 
 =====
 
@@ -34,7 +34,7 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (22)
+COINCIDENCIAS APROXIMADAS (23)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
@@ -48,6 +48,7 @@ Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabare
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
+Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parece, en La Latina»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
 Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
@@ -58,7 +59,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (299)
+EVENTOS SIN NOTA (290)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -87,7 +88,6 @@ Baby y Boomer! [La Otra Movida]
 Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Barrancas]
 Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
-Buitrago En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
 CONCIERTO DE NAVIDAD CON SWING "TRIBUTO A LUIS MIGUEL Y BUBLÉ" [Sala La Imaginaria]
 CONCIERTO DE SALSA CUBANA con William Vivanco [Sala La Imaginaria]
@@ -109,7 +109,6 @@ Cosas de autista [La Otra Movida]
 Cosas de autista [La Parroquia Del Humor]
 Croquetas De Cocido [La Otra Movida]
 CÓMO MANEJAR LA ANSIEDAD: ADIÓS ANSIEDAD, HOLA CALMA [Centro De Bienestar Vidaes]
-DANI DELACÁMARA - GILIPOLLECES INTELIGENTES [Teatro Arlequín Gran Vía]
 Diabluras Por David Asecas [Sala Houdini]
 Disfruta: Magia mental [La Butaca Amarilla]
 Distopia Y Astigmatismo En La Parroquia Del Humor [La Parroquia Del Humor]
@@ -144,7 +143,6 @@ GENERACION 2000 [Yasta Club]
 GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO [Recinto Ferial De Alcobendas]
 GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas]
 HISTÓRICAS PERDIDAS [Teatro De Las Aguas]
-Hechizos Open Mic [La Bruja Canalla]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
@@ -179,9 +177,6 @@ La Odisea [Teatro Serrano]
 La Pócima de la Risa [La Bruja Canalla]
 La Regenta [Teatro Serrano]
 La Tarotista [Off Latina]
-La Vida Me Importa Un Huevo, En Atocha [Parada 42]
-La Vida Me Importa Un Huevo, En Huertas [La Parroquia Del Humor]
-La Vida Me Importa Un Huevo, En La Otra Movida [La Otra Movida]
 La noche de los camareros [La Bruja Canalla]
 La vida me importa un huevo [La Bruja Canalla]
 Las Cosillas Del Querer [La Butaca Amarilla]
@@ -219,7 +214,6 @@ Mecano: Tributo Un Año Más [Yasta Club]
 Micro Abierto Recién Horneado [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Microascos [La Bruja Canalla]
 Microascos [La Parroquia Del Humor]
-Miguel Sincero En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Milf (Mujer, Inteligente, Libre Y Feliz) [Teatro Escondido Gran Vía]
 Misterioso Asesinato En Manhattan (V.O.S.E.) [Mk2 Palacio De Hielo]
 Mk2 Cine Paz [Mk2 Cine Paz]
@@ -237,7 +231,6 @@ NUNCA ES TARDE [La Bruja Canalla]
 NUTRICIÓN CONSCIENTE: TALLER DE NUTRICIÓN ANTINFLAMATORIA PARA LA SALUD [Feel Strong (Navalcarnero)]
 Naturrarezas [La Bruja Canalla]
 Navidad En El Hipódromo: Jornadas Family Days [Hipódromo De La Zarzuela]
-No es lo que parece [La Bruja Canalla]
 Noche De Cómicas, En Atocha [Parada 42]
 Nuevas Miradas De Cine Asiático [Mk2 Cine Paz (Eventos)]
 Nunca Es Tarde [La Otra Movida]
@@ -355,136 +348,94 @@ Zanahoria [Parada 42]
 ¡Esto Es Un Monólogo! De Cristina Gómez [La Otra Movida]
 ¡Esto es un monólogo! [La Bruja Canalla]
 ¿LOCA , YO? [Espacio Broadway]
-¿QUÉ LE VOY A HACER SI YO….? [Teatro Escondido Gran Vía]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (142)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (98)
 100% Jurado, En Huertas [La Parroquia Del Humor] -> jurado-100-en-huertas: no se pudo leer la ficha
-3 patas pa un banco [La Otra Movida] -> «3 patas pa un banco, en Huertas» [La Parroquia del Humor]: sala distinta (La Otra Movida ≠ La Parroquia del Humor) | 3-patas-pa-un-banco-en-la-otra-movida: no se pudo leer la ficha
-A Todo Ritmo [Espacio Broadway] -> a-todo-ritmo: ficha sin opiniones
+3 patas pa un banco [La Otra Movida] -> «3 patas pa un banco, en Huertas» [La Parroquia del Humor]: sala distinta (La Otra Movida ≠ La Parroquia del Humor) | 3-patas-pa-un-banco-en-la-otra-movida: ficha sin opiniones
 Alucinante [Sala Houdini] -> alucinante: no se pudo leer la ficha
-BINGO MUSICAL DALPAO [Espacio Broadway] -> bingo-musical-dalpao: ficha sin opiniones
-Baby y Boomer [La Bruja Canalla] -> baby-y-boomer: ficha sin opiniones
-Baby y Boomer! [La Otra Movida] -> baby-y-boomer: ficha sin opiniones
-Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro] -> batallas-de-impro-las-guerras-de-calamburia: no se pudo leer la ficha
-Bingo! La Noche De Nicole [Axel Hotel Madrid] -> bingo-la-noche-de-nicole: no se pudo leer la ficha
-Buitrago En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> buitrago-en-platea: no se pudo leer la ficha
+Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro] -> batallas-de-impro-las-guerras-de-calamburia: ficha sin opiniones
 Carlos Martínez En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> carlos-martinez-en-platea: no se pudo leer la ficha
-Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía] -> chuly-i-fermagic-magia-para-todos: no se pudo leer la ficha
-Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)] -> circo-quiros-presenta-esencia: no se pudo leer la ficha
+Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía] -> chuly-i-fermagic-magia-para-todos: ficha sin opiniones
+Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)] -> «Circo Quirós presenta Esencia» [Frente a centro comercial Islazul]: sala distinta (Circo Quirós (Junto Cc Isla Azul) ≠ Frente a centro comercial Islazul)
 Con Monty Y A Lo Loco [Sala Houdini] -> con-monty-y-a-lo-loco: no se pudo leer la ficha
-DANI DELACÁMARA - GILIPOLLECES INTELIGENTES [Teatro Arlequín Gran Vía] -> dani-delacamara-gilipolleces-inteligentes: no se pudo leer la ficha
 Disfruta: Magia mental [La Butaca Amarilla] -> disfruta-magia-mental-de-ariel-hamui: no se pudo leer la ficha
-Divorciados Al Borde De Un Ataque De Nervios [Teatro De Las Aguas] -> divorciados-al-borde-de-un-ataque-de-nervios: ficha sin opiniones
-Dos Gordos muy Grasiosos [La Bruja Canalla] -> dos-gordos-muy-grasiosos-en-la-latina: no se pudo leer la ficha | dos-gordos-muy-grasiosos-en-huertas: no se pudo leer la ficha
-EL CRIMEN DE LA OFICINA [Espacio Broadway] -> el-crimen-de-la-oficina: ficha sin opiniones
-ESCUCHAMOS Y JUZGAMOS [Espacio Gran Vía] -> escuchamos-y-juzgamos: no se pudo leer la ficha
+Dos Gordos muy Grasiosos [La Bruja Canalla] -> dos-gordos-muy-grasiosos-en-la-latina: ficha sin opiniones | dos-gordos-muy-grasiosos-en-huertas: ficha sin opiniones
+ESCUCHAMOS Y JUZGAMOS [Espacio Gran Vía] -> escuchamos-y-juzgamos: ficha sin opiniones
 El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> el-juego-de-la-mente-magia-mental-con-ariel-hamui: no se pudo leer la ficha
-El Reencuentro [Teatro De Las Aguas] -> el-reencuentro: ficha sin opiniones | el-reencuentro: ficha sin opiniones
-El Tardeo De La Comedia [La Otra Movida] -> el-tardeo-de-la-comedia: no se pudo leer la ficha
-En La Penumbra [Sala Komodia] -> en-la-penumbra: ficha sin opiniones
+El Tardeo De La Comedia [La Otra Movida] -> el-tardeo-de-la-comedia: ficha sin opiniones
 Fugaz, Por Javier Luxor [Off Latina] -> fugaz-por-javier-luxor: no se pudo leer la ficha
-GENERACION 2000 [Yasta Club] -> generacion-2000: ficha sin opiniones
-Hechizos Open Mic [La Bruja Canalla] -> hechizos-open-mic: no se pudo leer la ficha
-High School Musical, El Tributo [Axel Hotel Madrid] -> high-school-musical-el-tributo: ficha sin opiniones
-Himnos del Pop [Espacio Gran Vía] -> himnos-del-pop: ficha sin opiniones
 Historias Desde El Magi-Allá 2.0. [Sala Houdini] -> historias-desde-el-magi-alla-2-0-: no se pudo leer la ficha
-Huertas Comedy Open Mic [La Parroquia Del Humor] -> huertas-comedy-open-mic: no se pudo leer la ficha
-Humor De Parejas [Teatro Escondido Gran Vía] -> humor-de-parejas: no se pudo leer la ficha
+Humor De Parejas [Teatro Escondido Gran Vía] -> humor-de-parejas: ficha sin opiniones
 Impresionante [Sala Houdini] -> impresionante: no se pudo leer la ficha
-Impro Impar Show [Axel Hotel Madrid] -> impro-impar-show: ficha sin opiniones
 Iphonsi Desconectado [Teatro Escondido Gran Vía] -> iphonsi-desconectado: no se pudo leer la ficha
-Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía] -> iphonsi-y-sus-multiples-aplicaciones: no se pudo leer la ficha | iphonsi-y-sus-multiples-aplicaciones: no se pudo leer la ficha
-Jamona [La Otra Movida] -> jamona: no se pudo leer la ficha
+Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía] -> iphonsi-y-sus-multiples-aplicaciones: ficha sin opiniones | iphonsi-y-sus-multiples-aplicaciones: ficha sin opiniones
+Jamona [La Otra Movida] -> jamona: ficha sin opiniones
 Jaque A Lo Imposible [Sala Houdini] -> jaque-a-lo-imposible-magia-de-cerca-magia-y-humor-: no se pudo leer la ficha
 Joe Monty. Magia Y Humor Muy De Cerca [Sala Houdini] -> joe-monty-magia-y-humor-muy-de-cerca: no se pudo leer la ficha | magia-de-cerca-muy-de-cerca: no se pudo leer la ficha
 Juanka- Neurona [La Butaca Amarilla] -> juanka-neurona: no se pudo leer la ficha
 LABERINTO DE ILUSION [Off Latina] -> laberinto-de-ilusion: no se pudo leer la ficha
-LITTLE LARA SINGS THE BLUES [Sala Galileo Galilei] -> little-lara-sings-the-blues: ficha sin opiniones
-LORCA EN LA HABANA [Teatro De Las Aguas] -> lorca-en-la-habana: ficha sin opiniones
 LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío] -> luis-alvarez-un-angel-en-la-tierra: no se pudo leer la ficha
-La Habitación [Sala Komodia] -> la-habitacion: ficha sin opiniones
 La Impro De Mi Vida, En Huertas [La Parroquia Del Humor] -> la-impro-de-mi-vida-en-huertas: no se pudo leer la ficha | la-impro-de-mi-vida-en-la-otra-movida: no se pudo leer la ficha
 La Impro De Mi Vida, En La Otra Movida [La Otra Movida] -> la-impro-de-mi-vida-en-la-otra-movida: no se pudo leer la ficha | la-impro-de-mi-vida-en-huertas: no se pudo leer la ficha
 La Magia Existe – Alexander Main [Teatro Escondido Gran Vía] -> la-magia-existe-en-madrid: no se pudo leer la ficha
-La Noche De Los Camareros, En Huertas [La Parroquia Del Humor] -> la-noche-de-los-camareros-en-huertas: no se pudo leer la ficha | la-noche-de-los-camareros: no se pudo leer la ficha
-La Noche De Los Camareros, En La Otra Movida [La Otra Movida] -> la-noche-de-los-camareros-en-la-otra-movida: no se pudo leer la ficha | la-noche-de-los-camareros: no se pudo leer la ficha
-La Otra Movida Comedy [La Otra Movida] -> la-otra-movida-comedy: no se pudo leer la ficha
-La Parada Comedy Club [Parada 42] -> la-parada-comedy-club: no se pudo leer la ficha | especialistos-la-parada-comedy-club-: no se pudo leer la ficha
-La Pócima de la Risa [La Bruja Canalla] -> la-pocima-de-la-risa: no se pudo leer la ficha
-La Tarotista [Off Latina] -> la-tarotista: ficha sin opiniones
-La Vida Me Importa Un Huevo, En Atocha [Parada 42] -> la-vida-me-importa-un-huevo-en-atocha: no se pudo leer la ficha | la-vida-me-importa-un-huevo: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-la-latina: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-huertas: no se pudo leer la ficha
-La Vida Me Importa Un Huevo, En Huertas [La Parroquia Del Humor] -> la-vida-me-importa-un-huevo-en-huertas: no se pudo leer la ficha | la-vida-me-importa-un-huevo: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-atocha: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-la-latina: no se pudo leer la ficha
-La Vida Me Importa Un Huevo, En La Otra Movida [La Otra Movida] -> la-vida-me-importa-un-huevo-en-la-otra-movida: no se pudo leer la ficha | la-vida-me-importa-un-huevo: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-atocha: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-la-latina: no se pudo leer la ficha
-La noche de los camareros [La Bruja Canalla] -> la-noche-de-los-camareros: no se pudo leer la ficha
-La vida me importa un huevo [La Bruja Canalla] -> la-vida-me-importa-un-huevo: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-atocha: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-la-latina: no se pudo leer la ficha | la-vida-me-importa-un-huevo-en-huertas: no se pudo leer la ficha
-Las Cosillas Del Querer [La Butaca Amarilla] -> las-cosillas-del-querer: ficha sin opiniones
-Las Kellys [Off Latina] -> las-kellys: ficha sin opiniones
-Las Ventajas De Conocerse [Sala De Teatro Bululú2120] -> las-ventajas-de-conocerse: ficha sin opiniones
+La Noche De Los Camareros, En Huertas [La Parroquia Del Humor] -> la-noche-de-los-camareros-en-huertas: no se pudo leer la ficha | la-noche-de-los-camareros: ficha sin opiniones
+La Noche De Los Camareros, En La Otra Movida [La Otra Movida] -> la-noche-de-los-camareros-en-la-otra-movida: no se pudo leer la ficha | la-noche-de-los-camareros: ficha sin opiniones
+La Otra Movida Comedy [La Otra Movida] -> la-otra-movida-comedy: ficha sin opiniones
+La Parada Comedy Club [Parada 42] -> la-parada-comedy-club: ficha sin opiniones | especialistos-la-parada-comedy-club-: ficha sin opiniones
+La Pócima de la Risa [La Bruja Canalla] -> la-pocima-de-la-risa: ficha sin opiniones
+La noche de los camareros [La Bruja Canalla] -> la-noche-de-los-camareros: ficha sin opiniones
+La vida me importa un huevo [La Bruja Canalla] -> la-vida-me-importa-un-huevo: ficha sin opiniones | «La Vida me Importa un Huevo, en Atocha» [Parada 42]: sala distinta (La Bruja Canalla ≠ Parada 42) | la-vida-me-importa-un-huevo-en-la-latina: ficha sin opiniones | «La Vida me Importa un Huevo, en Huertas» [La Parroquia del Humor]: sala distinta (La Bruja Canalla ≠ La Parroquia del Humor)
 Lo De Los Monólogos [Teatro Escondido Gran Vía] -> lo-de-los-monologos: no se pudo leer la ficha
 Lo De Menos Es El Nombre En La Otra Movida [La Otra Movida] -> lo-de-menos-es-el-nombre-en-la-otra-movida: no se pudo leer la ficha
 Lo de menos es el nombre [La Bruja Canalla] -> lo-de-menos-es-el-nombre-en-la-latina: no se pudo leer la ficha | lo-de-menos-es-el-nombre-en-huertas: no se pudo leer la ficha | lo-de-menos-es-el-nombre-en-la-otra-movida: no se pudo leer la ficha
-Luisa [Sala De Teatro Bululú2120] -> luisa: ficha sin opiniones
 Madame Blablasky [Off Latina] -> madame-blablasky: no se pudo leer la ficha
 Magia A Lo Loco [Teatro Escondido Gran Vía] -> magia-a-lo-loco-eneko-gutierrez: no se pudo leer la ficha
 Magia De Cerca…Muy De Cerca [Sala Houdini] -> magia-de-cerca-muy-de-cerca: no se pudo leer la ficha | grada-magica-magia-muy-de-cerca: no se pudo leer la ficha | joe-monty-magia-y-humor-muy-de-cerca: no se pudo leer la ficha
-Magia Familiar, Conexión con el Mago Vic [Sala La Imaginaria] -> conexion-magia-con-el-mago-vic: no se pudo leer la ficha | magia-familiar: no se pudo leer la ficha
+Magia Familiar, Conexión con el Mago Vic [Sala La Imaginaria] -> conexion-magia-con-el-mago-vic: ficha sin opiniones | magia-familiar: ficha sin opiniones
 Magia en La Bruja Canalla [La Bruja Canalla] -> magia-en-la-bruja-canalla: no se pudo leer la ficha
 Magia, Humor Y Lo Que Surja [Sala Houdini] -> magia-humor-y-lo-que-surja: no se pudo leer la ficha | un-show-de-magia: no se pudo leer la ficha
-Malasaña Comedy Show [La Parroquia Del Humor] -> malasana-comedy-show: no se pudo leer la ficha
+Malasaña Comedy Show [La Parroquia Del Humor] -> malasana-comedy-show: ficha sin opiniones
 Manuel Alcalde - Close Fiction (un show de magia de cerca) [Sala Houdini] -> manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-: no se pudo leer la ficha
 Me Parto La Magia [La Butaca Amarilla] -> me-parto-la-magia: no se pudo leer la ficha
 Me Veo En Wallapop - Diego Arjona [Sala Houdini] -> diego-arjona-me-veo-en-wallapop: no se pudo leer la ficha
-Mecano: Tributo Un Año Más [Yasta Club] -> un-ano-mas-tributo-a-mecano: ficha sin opiniones
-Miguel Sincero En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> miguel-sincero-en-platea: no se pudo leer la ficha
-Monólogos Al Vermut [La Parroquia Del Humor] -> monologos-al-vermut-en-huertas: no se pudo leer la ficha
-Monólogos en La Bruja Canalla [La Bruja Canalla] -> monologos-en-la-bruja-canalla: no se pudo leer la ficha
+Monólogos Al Vermut [La Parroquia Del Humor] -> monologos-al-vermut-en-huertas: ficha sin opiniones
+Monólogos en La Bruja Canalla [La Bruja Canalla] -> monologos-en-la-bruja-canalla: ficha sin opiniones
 NI TRUCO NI TRATO [Teatro Arlequín Gran Vía] -> ni-truco-ni-trato-abraham-gallego: no se pudo leer la ficha
-NO MIRES ATRÁS... [Espacio Broadway] -> no-mires-atras-: ficha sin opiniones
-NUNCA ES TARDE [La Bruja Canalla] -> nunca-es-tarde-en-la-latina: no se pudo leer la ficha | nunca-es-tarde-en-la-otra-movida: no se pudo leer la ficha | nunca-es-tarde-un-show-de-marta-reneses: no se pudo leer la ficha
-Ni Aunque La Muerte Nos Separe [Espacio Gran Vía] -> ni-aunque-la-muerte-nos-separe: ficha sin opiniones
-No es lo que parece [La Bruja Canalla] -> no-es-lo-que-parece: no se pudo leer la ficha | no-es-lo-que-parece-en-la-latina: no se pudo leer la ficha
-Noche De Coños [Espacio Broadway] -> noche-de-conos: no se pudo leer la ficha
-Noche De Cómicas, En Atocha [Parada 42] -> noche-de-comicas: no se pudo leer la ficha
-Nunca Es Tarde [La Otra Movida] -> nunca-es-tarde-en-la-latina: no se pudo leer la ficha | nunca-es-tarde-en-la-otra-movida: no se pudo leer la ficha | nunca-es-tarde-un-show-de-marta-reneses: no se pudo leer la ficha
-Nunca Es Tarde [La Parroquia Del Humor] -> nunca-es-tarde-en-la-latina: no se pudo leer la ficha | nunca-es-tarde-en-la-otra-movida: no se pudo leer la ficha | nunca-es-tarde-un-show-de-marta-reneses: no se pudo leer la ficha
-OTRA OLA DISTÓPICA [Off Latina] -> otra-ola-distopica: ficha sin opiniones
+NUNCA ES TARDE [La Bruja Canalla] -> nunca-es-tarde-en-la-latina: ficha sin opiniones | nunca-es-tarde-en-la-otra-movida: ficha sin opiniones | nunca-es-tarde-un-show-de-marta-reneses: ficha sin opiniones
+Noche De Coños [Espacio Broadway] -> noche-de-conos: ficha sin opiniones
+Noche De Cómicas, En Atocha [Parada 42] -> noche-de-comicas: ficha sin opiniones
+Nunca Es Tarde [La Otra Movida] -> nunca-es-tarde-en-la-latina: ficha sin opiniones | nunca-es-tarde-en-la-otra-movida: ficha sin opiniones | nunca-es-tarde-un-show-de-marta-reneses: ficha sin opiniones
+Nunca Es Tarde [La Parroquia Del Humor] -> nunca-es-tarde-en-la-latina: ficha sin opiniones | nunca-es-tarde-en-la-otra-movida: ficha sin opiniones | nunca-es-tarde-un-show-de-marta-reneses: ficha sin opiniones
 Otras magias caperucita [La Bruja Canalla] -> otras-magias-caperucita: no se pudo leer la ficha | otras-magias-caperucita-en-la-latina: no se pudo leer la ficha
-P*Tos Lunes [Espacio Gran Vía] -> p-tos-lunes: no se pudo leer la ficha
-PATRICIA DONN - A CUERDA Y TACÓN [Gran Teatro Pavón] -> patricia-donn-a-cuerda-y-tacon: no se pudo leer la ficha
+P*Tos Lunes [Espacio Gran Vía] -> p-tos-lunes: ficha sin opiniones
+PATRICIA DONN - A CUERDA Y TACÓN [Gran Teatro Pavón] -> patricia-donn-a-cuerda-y-tacon: ficha sin opiniones
 Palomitas Open Mic [La Otra Movida] -> palomitas-open-mic: no se pudo leer la ficha
 Piénsatelo Bien [Sala Houdini] -> piensatelo-bien: no se pudo leer la ficha
-Plan B [Sala Komodia] -> plan-b: ficha sin opiniones | plan-b: ficha sin opiniones
-Protocolo [Teatro De Las Aguas] -> protocolo: ficha sin opiniones
-Puzzle: El Show Que Te Hará Cuestionarte La Realidad [Axel Hotel Madrid] -> puzzle-te-hara-cuestionarte-la-realidad: no se pudo leer la ficha
+Puzzle: El Show Que Te Hará Cuestionarte La Realidad [Axel Hotel Madrid] -> puzzle-te-hara-cuestionarte-la-realidad: ficha sin opiniones
 Reiniciando [Teatro De Las Aguas] -> reiniciando: no se pudo leer la ficha
-Relatos infames [Teseo Teatro] -> relatos-infames: no se pudo leer la ficha
+Relatos infames [Teseo Teatro] -> relatos-infames: ficha sin opiniones
 SOLTERO Y ENTERO [Teatro De Las Aguas] -> soltero-y-entero: no se pudo leer la ficha
-SOLTERONAS [Espacio Broadway] -> solteronas: ficha sin opiniones
-Servicio De Habitaciones [Axel Hotel Madrid] -> servicio-de-habitaciones: ficha sin opiniones
-Sin Secuelas Aparentes [La Otra Movida] -> sin-secuelas-aparentes-en-atocha: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-latina: no se pudo leer la ficha | sin-secuelas-aparentes-en-huertas: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-otra-movida: no se pudo leer la ficha
-Sin Secuelas Aparentes [La Parroquia Del Humor] -> sin-secuelas-aparentes-en-atocha: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-latina: no se pudo leer la ficha | sin-secuelas-aparentes-en-huertas: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-otra-movida: no se pudo leer la ficha
-Sin Secuelas Aparentes [Parada 42] -> sin-secuelas-aparentes-en-atocha: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-latina: no se pudo leer la ficha | sin-secuelas-aparentes-en-huertas: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-otra-movida: no se pudo leer la ficha
-Sin secuelas aparentes [La Bruja Canalla] -> sin-secuelas-aparentes-en-atocha: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-latina: no se pudo leer la ficha | sin-secuelas-aparentes-en-huertas: no se pudo leer la ficha | sin-secuelas-aparentes-en-la-otra-movida: no se pudo leer la ficha
-Swing Machine Orchestra [Sala Galileo Galilei] -> swing-machine-orchestra-paseando-el-swing: ficha sin opiniones
+Sin Secuelas Aparentes [La Otra Movida] -> sin-secuelas-aparentes-en-atocha: ficha sin opiniones | sin-secuelas-aparentes-en-la-latina: ficha sin opiniones | sin-secuelas-aparentes-en-huertas: ficha sin opiniones | sin-secuelas-aparentes-en-la-otra-movida: ficha sin opiniones
+Sin Secuelas Aparentes [La Parroquia Del Humor] -> sin-secuelas-aparentes-en-atocha: ficha sin opiniones | sin-secuelas-aparentes-en-la-latina: ficha sin opiniones | sin-secuelas-aparentes-en-huertas: ficha sin opiniones | sin-secuelas-aparentes-en-la-otra-movida: ficha sin opiniones
+Sin Secuelas Aparentes [Parada 42] -> sin-secuelas-aparentes-en-atocha: ficha sin opiniones | sin-secuelas-aparentes-en-la-latina: ficha sin opiniones | sin-secuelas-aparentes-en-huertas: ficha sin opiniones | sin-secuelas-aparentes-en-la-otra-movida: ficha sin opiniones
+Sin secuelas aparentes [La Bruja Canalla] -> sin-secuelas-aparentes-en-atocha: ficha sin opiniones | sin-secuelas-aparentes-en-la-latina: ficha sin opiniones | sin-secuelas-aparentes-en-huertas: ficha sin opiniones | sin-secuelas-aparentes-en-la-otra-movida: ficha sin opiniones
 THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei] -> the-all-night-long-big-band: no se pudo leer la ficha
 TRAUMATIZADES. Micro abierto [Espacio Gran Vía] -> traumatizades-micro-abierto: no se pudo leer la ficha
-TRIBUTO A NINA SIMONE - EUNICE [Sala Galileo Galilei] -> tributo-a-nina-simone-eunice: ficha sin opiniones
-Tampoco Es Para Tanto, En Huertas [La Parroquia Del Humor] -> tampoco-es-para-tanto-en-huertas: no se pudo leer la ficha | tampoco-es-para-tanto-en-la-latina: no se pudo leer la ficha | tampoco-es-para-tanto-en-la-otra-movida: no se pudo leer la ficha
-Tampoco Es Para Tanto, En La Otra Movida [La Otra Movida] -> tampoco-es-para-tanto-en-la-otra-movida: no se pudo leer la ficha | tampoco-es-para-tanto-en-la-latina: no se pudo leer la ficha | tampoco-es-para-tanto-en-huertas: no se pudo leer la ficha
-Tampoco es para tanto [La Bruja Canalla] -> tampoco-es-para-tanto-en-la-latina: no se pudo leer la ficha | tampoco-es-para-tanto-en-huertas: no se pudo leer la ficha | tampoco-es-para-tanto-en-la-otra-movida: no se pudo leer la ficha
-Tarot Comedy [Espacio Gran Vía] -> tarot-comedy: no se pudo leer la ficha
+Tampoco Es Para Tanto, En Huertas [La Parroquia Del Humor] -> tampoco-es-para-tanto-en-huertas: ficha sin opiniones | tampoco-es-para-tanto-en-la-latina: ficha sin opiniones | tampoco-es-para-tanto-en-la-otra-movida: ficha sin opiniones
+Tampoco Es Para Tanto, En La Otra Movida [La Otra Movida] -> tampoco-es-para-tanto-en-la-otra-movida: ficha sin opiniones | tampoco-es-para-tanto-en-la-latina: ficha sin opiniones | tampoco-es-para-tanto-en-huertas: ficha sin opiniones
+Tampoco es para tanto [La Bruja Canalla] -> tampoco-es-para-tanto-en-la-latina: ficha sin opiniones | tampoco-es-para-tanto-en-huertas: ficha sin opiniones | tampoco-es-para-tanto-en-la-otra-movida: ficha sin opiniones
+Tarot Comedy [Espacio Gran Vía] -> tarot-comedy: ficha sin opiniones
 Tati La Virgen Del Karma [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> tati-cruz-la-virgen-del-karma: no se pudo leer la ficha
 Te lo digo con cariño [La Bruja Canalla] -> te-lo-digo-con-carino-en-la-latina: no se pudo leer la ficha | te-lo-digo-con-carino-en-la-otra-movida: no se pudo leer la ficha
 Te lo digo con cariño [La Otra Movida] -> te-lo-digo-con-carino-en-la-latina: no se pudo leer la ficha | te-lo-digo-con-carino-en-la-otra-movida: no se pudo leer la ficha
 Te quiero… pero no es lo mismo [La Parroquia Del Humor] -> te-quiero-pero-no-es-lo-mismo-en-atocha: no se pudo leer la ficha | te-quiero-pero-no-es-lo-mismo-en-huertas: no se pudo leer la ficha
 Te quiero… pero no es lo mismo [Parada 42] -> te-quiero-pero-no-es-lo-mismo-en-atocha: no se pudo leer la ficha | te-quiero-pero-no-es-lo-mismo-en-huertas: no se pudo leer la ficha
-Terapia Casi Gratis [Teatro De Las Aguas] -> terapia-casi-gratis: no se pudo leer la ficha
-Una Noche Con Federico [Teatro De Las Aguas] -> una-noche-con-federico: ficha sin opiniones
+Terapia Casi Gratis [Teatro De Las Aguas] -> terapia-casi-gratis: ficha sin opiniones
 Vermut Rojo Open Mic, en La Latina [La Bruja Canalla] -> vermut-rojo-open-mic-en-la-latina: no se pudo leer la ficha
-Vermut y Risas, en La Latina [La Bruja Canalla] -> vermut-y-risas-en-la-latina: no se pudo leer la ficha
-Vespera, Cabaret Erótico [Axel Hotel Madrid] -> vespera-cabaret-erotico: no se pudo leer la ficha
+Vermut y Risas, en La Latina [La Bruja Canalla] -> vermut-y-risas-en-la-latina: ficha sin opiniones
+Vespera, Cabaret Erótico [Axel Hotel Madrid] -> vespera-cabaret-erotico: ficha sin opiniones
 Visto Y No Visto - Magia Con Álvaro [Off Latina] -> visto-y-no-visto-magia-con-alvaro: no se pudo leer la ficha
 Ya soy abuelo, bro [La Bruja Canalla] -> ya-soy-abuelo-bro: no se pudo leer la ficha | ya-soy-abuelo-bro-en-atocha: no se pudo leer la ficha | ya-soy-abuelo-bro-en-la-latina: no se pudo leer la ficha | ya-soy-abuelo-bro-en-la-otra-movida: no se pudo leer la ficha
 Yo Solo Quería Un Pancito - Tati Cirese [Teatro Escondido Gran Vía] -> yo-solo-queria-un-pancito-tati-cirese: no se pudo leer la ficha | yo-solo-queria-un-pancito: no se pudo leer la ficha | yo-solo-queria-un-pancito-en-la-latina: no se pudo leer la ficha | yo-solo-queria-un-pancito-en-la-otra-movida: no se pudo leer la ficha
@@ -499,6 +450,3 @@ Yo, Ya De Chemi Moreno [La Parroquia Del Humor] -> yo-ya-chemi-moreno-en-la-otra
 ¡Esto Es Un Monólogo! En Huertas [La Parroquia Del Humor] -> esto-es-un-monologo-en-huertas: no se pudo leer la ficha
 ¡Esto es un monólogo! [La Bruja Canalla] -> esto-es-un-monologo-en-la-latina: no se pudo leer la ficha | esto-es-un-monologo-en-huertas: no se pudo leer la ficha | esto-es-un-monologo-en-la-otra-movida: no se pudo leer la ficha
 ¡Imposible! Javier Luxor [Off Latina] -> imposible-javier-luxor: no se pudo leer la ficha
-¿QUÉ LE VOY A HACER SI YO….? [Teatro Escondido Gran Vía] -> que-le-voy-a-hacer-si-yo-: no se pudo leer la ficha
-¿Quién Teme Al Lobo Feroz? [Off Latina] -> quien-teme-al-lobo-feroz: ficha sin opiniones | quien-teme-al-lobo-feroz: ficha sin opiniones
-¿Y SI FUNCIONA? [Espacio Broadway] -> y-si-funciona: ficha sin opiniones
