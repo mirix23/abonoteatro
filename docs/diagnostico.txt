@@ -1,7 +1,5 @@
-Actualizado: 2026-12-23T11:36:16.005026+00:00
+Actualizado: 2026-12-23T12:45:17.234043+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)

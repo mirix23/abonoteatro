@@ -547,38 +547,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#vaya-por-dios-teatro-arlequin-gran-via": {
-   "days": [
-    "2026-12-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vaya-por-dios-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019eef86-c472-73b8-9e41-6a512276f13e",
-   "title": "¡VAYA POR DIOS!",
-   "text": "¡VAYA POR DIOS! Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-06-30",
-   "end": "2026-12-29",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eef84-4c48-7126-98b0-8edeccad67fc%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.4,
-    "count": 36,
-    "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 8.4,
-     "count": 36,
-     "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano": {
    "days": [
     "2027-01-02",
@@ -3645,41 +3613,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
-   "days": [
-    "2026-12-23",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
-   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
-   "title": "Museo de la Felicidad",
-   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-03",
-   "end": "2027-01-10",
-   "venue": "Museo de la Felicidad",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
    "days": [
     "2026-12-23",
@@ -3724,6 +3657,41 @@
    "end": "2026-12-30",
    "venue": "Museo Lázaro Galdiano",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed584-c0ca-7123-a17f-835a9e51cf31%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
+   "days": [
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
+   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
+   "title": "Museo de la Felicidad",
+   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-03",
+   "end": "2027-01-10",
+   "venue": "Museo de la Felicidad",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9141,7 +9109,7 @@
    ],
    "province": "Málaga",
    "start": "2025-12-09",
-   "end": "2026-12-31",
+   "end": "2027-02-25",
    "venue": "Mk2 Cinesur Miramar Fuengirola",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed79c-e9f0-71ca-88e2-a685e4ec4116%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -9167,7 +9135,7 @@
    ],
    "province": "Málaga",
    "start": "2025-12-09",
-   "end": "2026-12-31",
+   "end": "2027-02-25",
    "venue": "Mk2 Cinesur El Ingenio",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed79a-5d5d-7122-a123-4ee258a234dc%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -9208,7 +9176,7 @@
    ],
    "province": "Toledo",
    "start": "2019-04-22",
-   "end": "2026-12-31",
+   "end": "2027-02-25",
    "venue": "Centro Comercial Luz Del Tajo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -17261,5 +17229,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-23T11:36:16.005026+00:00"
+ "atra_list_try": "2026-12-23T12:45:17.234043+00:00"
 }
