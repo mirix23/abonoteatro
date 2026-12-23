@@ -211,7 +211,8 @@ let selCat = '', selProv = '', selDate = '';
 const counts = {};
 const cats = i => (i.categories && i.categories.length ? i.categories : (i.category ? [i.category] : []));
 DATA.items.forEach(i => cats(i).forEach(c => { counts[c] = (counts[c] || 0) + 1; }));
-const catList = Object.keys(counts).sort((a, b) => (ORDER.indexOf(a) < 0 ? 99 : ORDER.indexOf(a)) - (ORDER.indexOf(b) < 0 ? 99 : ORDER.indexOf(b)));
+const rankCat = c => /infantil/i.test(c) ? 1000 : (ORDER.indexOf(c) < 0 ? 99 : ORDER.indexOf(c));   // 'Infantil / Familiar' siempre al final
+const catList = Object.keys(counts).sort((a, b) => rankCat(a) - rankCat(b));
 function drawCats() {
   $('cats').innerHTML = catList.map(c => {
     const k = ORDER.indexOf(c);

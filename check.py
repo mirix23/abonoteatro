@@ -52,6 +52,15 @@ def norm(s):
     return " ".join(t for t in re.sub(r"[^a-z0-9]+", " ", s).split() if t not in NOISE)
 
 
+MIN_OPINIONS = int(os.environ.get("MIN_OPINIONS") or 3)   # una fuente no cuenta hasta tener al menos estas opiniones
+
+
+def enough(e):
+    """¿La fuente tiene suficientes opiniones? Si no se conoce el número (0), no se inventa nada y se deja pasar."""
+    c = e.get("count") or 0
+    return c == 0 or c >= MIN_OPINIONS
+
+
 def notify(title, message, click=None, actions=None, priority=None):
     body = {"topic": env("NTFY_TOPIC"), "title": title, "message": message, "tags": ["performing_arts"]}
     if priority:
@@ -157,7 +166,7 @@ def primary_sources(item, data, href):
     fv, kind = match_fever(item, data.get("fever") or [])
     if fv:
         out["Fever"] = (fv, kind)
-    return out
+    return {k: v for k, v in out.items() if enough(v[0])}
 
 
 def covered(prim):
@@ -1225,16 +1234,22 @@ def _clean_year(t):
     return re.sub(r"\s*\(\d{4}\)\s*$", "", t).strip()
 
 
+FILM_DIAG = {}     # título -> pasos de la búsqueda en FilmAffinity (se vuelcan en debug/peliculas.txt)
+FILM_REPORT = []   # líneas generales del informe de películas
+
+
 def film_sources(page, title):
     """Nota de FilmAffinity (sobre 10) y, si la encuentra, el título original y el año de la película.
     El título de Abonoteatro puede estar en español o en inglés: se acepta la ficha si el título en
     español O el título original tienen exactamente las mismas palabras; si hay duda, no cuenta."""
     nt = norm(title)
     srcs, orig, year = [], "", None
+    d = FILM_DIAG.setdefault(title, [])
     try:
-        page.goto("https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(strip_promos(title)) + "&stype=title",
-                  wait_until="domcontentloaded", timeout=30000)
+        resp = page.goto("https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(strip_promos(title)) + "&stype=title",
+                         wait_until="domcontentloaded", timeout=30000)
         page.wait_for_timeout(800)
+        d.append(f"búsqueda: HTTP {resp.status if resp else '?'}, título de la página «{page.title()[:50]}»")
         if re.search(r"/film\d+\.html", page.url):  # un único resultado: FilmAffinity redirige a la ficha
             links = [page.url]
         else:
@@ -1243,6 +1258,7 @@ def film_sources(page, title):
             exact = [c["h"] for c in cands if c["t"] and same_title(norm(_clean_year(c["t"])), nt)]
             # título en español idéntico, o (título en inglés) los primeros resultados, que se verifican por el título original
             links = exact[:1] or list(dict.fromkeys(c["h"] for c in cands))[:3]
+            d.append(f"{len(cands)} enlaces a fichas en los resultados, {len(links)} candidatas")
         for link in links:
             if page.url != link:
                 page.goto(link, wait_until="domcontentloaded", timeout=30000)
@@ -1258,7 +1274,9 @@ def film_sources(page, title):
             o = re.sub(r"\s+", " ", txt.get("o") or "").strip()
             o = re.sub(r"\s*aka.*$", "", o, flags=re.I)
             m = re.search(r"\d+([.,]\d+)?", txt.get("r") or "")
-            if m and (same_title(norm(_clean_year(txt.get("h1", ""))), nt) or (o and same_title(norm(o), nt))):
+            title_ok = same_title(norm(_clean_year(txt.get("h1", ""))), nt) or bool(o and same_title(norm(o), nt))
+            d.append(f"ficha «{(txt.get('h1') or '').strip()[:40]}» (original «{o[:40]}»): nota {'sí' if m else 'NO'}, título {'coincide' if title_ok else 'NO coincide'}")
+            if m and title_ok:
                 fc = re.sub(r"\D", "", txt.get("c") or "")
                 srcs.append({"source": "FilmAffinity", "score": round(float(m.group(0).replace(",", ".")), 1),
                              "count": int(fc) if fc else 0, "url": link})
@@ -1268,6 +1286,7 @@ def film_sources(page, title):
                 break
     except Exception as e:
         print(f"AVISO: FilmAffinity no disponible para {title!r}: {str(e)[:100]}", file=sys.stderr)
+        d.append(f"ERROR {type(e).__name__}: {str(e)[:90]}")
     return srcs, orig, year
 
 
@@ -1362,6 +1381,7 @@ def update_imdb(data):
             c["srcs"].append({"source": "IMDb", "score": round(sc, 1), "count": votes, "url": f"https://www.imdb.com/title/{t}/"})
         c["imdb_at"] = NOW.isoformat()
     print(f"{len(res)} películas con nota de IMDb")
+    FILM_REPORT.append(f"IMDb: {len(wants)} películas consultadas, {len(res)} con nota")
 
 
 # ---------- salida ----------
@@ -1454,10 +1474,23 @@ def main():
                 update_films(ctx.new_page(), data, film_titles)
             except Exception as e:
                 print(f"AVISO: notas de cine no disponibles: {e}", file=sys.stderr)
+                FILM_REPORT.append(f"ERROR en FilmAffinity: {type(e).__name__}: {str(e)[:150]}")
             try:
                 update_imdb(data)
             except Exception as e:
                 print(f"AVISO: IMDb no disponible: {e}", file=sys.stderr)
+                FILM_REPORT.append(f"ERROR en IMDb: {type(e).__name__}: {str(e)[:150]}")
+            try:
+                lines = [f"Películas en Abonoteatro: {len(film_titles)}. Con nota de alguna fuente: "
+                         f"{sum(1 for t in film_titles if (data.get('films', {}).get(norm(t)) or {}).get('srcs'))}."] + FILM_REPORT
+                for t in film_titles[:40]:
+                    c = data.get("films", {}).get(norm(t)) or {}
+                    got = ", ".join(f"{x['source']} {x['score']}" for x in c.get("srcs", [])) or "sin nota"
+                    lines.append(f"{t} -> {got} :: " + (" | ".join(FILM_DIAG.get(t, [])) or "(en caché, no se volvió a consultar)"))
+                DEBUG.mkdir(exist_ok=True)
+                (DEBUG / "peliculas.txt").write_text("\n".join(lines), encoding="utf-8")
+            except Exception:
+                pass
         browser.close()
 
     slugs_norm = {}
@@ -1506,6 +1539,8 @@ def main():
         srcs = []
 
         def add(name, entry, kind, score=None, count=None, url=None):
+            if not enough(entry):
+                return
             srcs.append({"source": name, "score": entry["score"] if score is None else score,
                          "count": entry["count"] if count is None else count, "url": entry["url"] if url is None else url,
                          **({"approx": True} if kind == "approx" else {})})
@@ -1526,7 +1561,7 @@ def main():
                 add("Revista Godot", gd, kind)
         is_film = any(norm(c).startswith("cine") for c in items[href]["categories"])
         if is_film:
-            srcs += (data.get("films", {}).get(norm(it["title"])) or {}).get("srcs", [])
+            srcs += [x for x in (data.get("films", {}).get(norm(it["title"])) or {}).get("srcs", []) if enough(x)]
         items[href]["ratings"] = srcs
         items[href]["rating"] = combine(srcs, equal=is_film) if srcs else None
     try:  # para revisar a mano qué se ha enlazado de forma aproximada y qué eventos siguen sin nota
@@ -1566,7 +1601,7 @@ def main():
     STATE.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     build_page(data, pages_url)
     try:  # informe de diagnóstico visible sin descargar nada: <tu página>/diagnostico.txt
-        parts = [(DEBUG / n).read_text(encoding="utf-8") for n in ("atrapalo.txt", "matches.txt") if (DEBUG / n).exists()]
+        parts = [(DEBUG / n).read_text(encoding="utf-8") for n in ("atrapalo.txt", "peliculas.txt", "matches.txt") if (DEBUG / n).exists()]
         if parts:
             DOCS.mkdir(exist_ok=True)
             (DOCS / "diagnostico.txt").write_text(f"Actualizado: {NOW.isoformat()}\n\n" + "\n\n=====\n\n".join(parts), encoding="utf-8")
