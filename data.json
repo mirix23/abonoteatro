@@ -570,19 +570,8 @@
    "venue": "Gran Teatro Pavón",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f89be-f246-7320-80f0-1d6a65fa2f50%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 3,
-    "url": "https://teatromadrid.com/espectaculo/pegados-un-musical-diferente"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 3,
-     "url": "https://teatromadrid.com/espectaculo/pegados-un-musical-diferente"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#101-dalmatas-gran-teatro-caixabank-principe-pio": {
    "days": [
@@ -692,19 +681,8 @@
    "venue": "Teatro Serrano",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a27916-fd88-7269-8b6e-dba0aa766aed%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/el-ultimo-ensayo-de-lisistrata"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/el-ultimo-ensayo-de-lisistrata"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#la-regenta-teatro-serrano": {
    "days": [
@@ -1083,19 +1061,8 @@
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed527-ab38-73dd-9e80-a4ecd6ca7ff3%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/jorge-bedoya-las-manos"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/jorge-bedoya-las-manos"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#gen-x-teatro-arlequin-gran-via": {
    "days": [],
@@ -1210,19 +1177,8 @@
    "venue": "Teatro Serrano",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed52d-d529-7094-89fb-d8d44079aa97%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/el-ultimo-verso"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/el-ultimo-verso"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#luis-alvarez-que-razon-tenia-mi-padre-gran-teatro-caixabank-principe-pio": {
    "days": [],
@@ -1292,19 +1248,8 @@
    "venue": "Corral Comedias Almagro (Ciudad Real)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fd182-321c-7109-b146-3229a1beb43d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/no-hay-burlas-con-el-amor"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 6.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/no-hay-burlas-con-el-amor"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#un-regalo-diferente-la-butaca-amarilla": {
    "days": [
@@ -1539,19 +1484,8 @@
    "venue": "La Butaca Amarilla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0f1f2-e05b-716d-8604-87b0e179e5b5%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/todo-incluido"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/todo-incluido"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#sin-prejuicio-teatro-de-las-aguas": {
    "days": [
@@ -1658,19 +1592,8 @@
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11aab-7bcd-7134-bb68-35683b3c5fa9%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 2,
-    "url": "https://teatromadrid.com/espectaculo/calles-que-van-a-dar-al-mar"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 2,
-     "url": "https://teatromadrid.com/espectaculo/calles-que-van-a-dar-al-mar"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla": {
    "days": [
@@ -1783,17 +1706,11 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d5ff-855a-7111-9b1b-d8d3f9dc2de9%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 8.6,
-    "count": 8,
-    "url": "https://teatromadrid.com/espectaculo/hilda-pena"
+    "score": 7.8,
+    "count": 5,
+    "url": "https://revistagodot.com/valoraciones-obras-de-teatro/"
    },
    "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 3,
-     "url": "https://teatromadrid.com/espectaculo/hilda-pena"
-    },
     {
      "source": "Revista Godot",
      "score": 7.8,
@@ -1957,19 +1874,8 @@
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed4f4-8014-7053-b55b-779c00d40f19%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/reiniciando"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 8.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/reiniciando"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
    "days": [
@@ -2263,19 +2169,8 @@
    "venue": "Sala Komodia",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed59a-cc7d-7074-a7d0-a55da1205597%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/en-la-penumbra"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/en-la-penumbra"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#la-tarotista-off-latina": {
    "days": [
@@ -2518,8 +2413,19 @@
    "venue": "Sala De Teatro Bululú2120",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a15a22-09bc-70f2-9bde-8e3c0446a174%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/a-la-orilla-de-la-ile-saint-louis_e4955902/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/a-la-orilla-de-la-ile-saint-louis_e4955902/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#la-habitacion-sala-komodia": {
    "days": [
@@ -2714,19 +2620,8 @@
    "venue": "Ambigú Del Teatro Pavón",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed562-3ae7-71ac-b4be-80db2221d9b0%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/canajazz"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 6.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/canajazz"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#swing-machine-orchestra-sala-galileo-galilei": {
    "days": [
@@ -2746,20 +2641,8 @@
    "venue": "Sala Galileo Galilei",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f6071-d2e0-7236-80fb-009ee9b5123f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 2,
-    "url": "https://teatromadrid.com/espectaculo/swing-machine-orchestra-paseando-el-swing"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 2,
-     "url": "https://teatromadrid.com/espectaculo/swing-machine-orchestra-paseando-el-swing",
-     "approx": true
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#pablo-navarro-the-brass-band-gran-teatro-caixabank-principe-pio": {
    "days": [],
@@ -2777,19 +2660,8 @@
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed537-8621-715d-b9aa-c5d8ea31e0f4%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/pablo-navarro-the-brass-band"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/pablo-navarro-the-brass-band"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#little-lara-sings-the-blues-sala-galileo-galilei": {
    "days": [],
@@ -3360,8 +3232,8 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e6-1165-72b2-bb10-a155b7d9fb42%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 8.8,
-    "count": 18,
+    "score": 9.2,
+    "count": 17,
     "url": "https://feverup.com/m/631965"
    },
    "ratings": [
@@ -3370,13 +3242,6 @@
      "score": 9.2,
      "count": 17,
      "url": "https://feverup.com/m/631965",
-     "approx": true
-    },
-    {
-     "source": "Teatro Madrid",
-     "score": 2.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/extasis-erotic-cabaret-show",
      "approx": true
     }
    ]
@@ -3625,19 +3490,8 @@
    "venue": "Gran Teatro Pavón",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f6b50-e89f-71b8-849f-5d411ad4c855%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/patricia-donn-a-cuerda-y-tacon"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/patricia-donn-a-cuerda-y-tacon"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#entrada-exposiciones-caixaforum-madrid-caixaforum-madrid": {
    "days": [],
@@ -4719,20 +4573,8 @@
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f463-de07-702a-a7a8-aaa60cf68430%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/no-lo-parece"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/no-lo-parece",
-     "approx": true
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-otra-movida": {
    "days": [
@@ -4976,19 +4818,8 @@
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 2,
-    "url": "https://teatromadrid.com/espectaculo/adulto-en-practicas"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 2,
-     "url": "https://teatromadrid.com/espectaculo/adulto-en-practicas"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla": {
    "days": [
@@ -5150,8 +4981,20 @@
    "venue": "La Parroquia Del Humor",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11572-bb8d-7009-ace4-4b17d6cb7431%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "rating": {
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
    "days": [
@@ -7846,20 +7689,8 @@
    "venue": "La Butaca Amarilla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f8943-0f1a-71c1-8767-d96a3d50e353%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/me-parto-la-magia-con-marco-el-alusionista"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/me-parto-la-magia-con-marco-el-alusionista",
-     "approx": true
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
    "days": [
@@ -8076,30 +7907,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#abrakidabra-esto-es-magia": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#abrakidabra-esto-es-magia",
-   "url": "https://www.abonoteatro.com/evento/019f5b44-9c07-731a-a6f1-9ccdf8f1cbd1",
-   "title": "AbraKidAbra",
-   "text": "AbraKidAbra Esto Es Magia Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-19",
-   "end": "2026-12-31",
-   "venue": "Esto Es Magia",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f5b44-97bd-7294-b227-4115deed3974%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
    "days": [
     "2026-12-28",
@@ -8121,8 +7928,8 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed658-b480-7237-b9d3-c76cdaf02484%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 9.5,
-    "count": 72,
+    "score": 9.6,
+    "count": 70,
     "url": "https://feverup.com/m/182701"
    },
    "ratings": [
@@ -8132,12 +7939,6 @@
      "count": 70,
      "url": "https://feverup.com/m/182701",
      "approx": true
-    },
-    {
-     "source": "Teatro Madrid",
-     "score": 6.0,
-     "count": 2,
-     "url": "https://teatromadrid.com/espectaculo/jaque-a-lo-imposible"
     }
    ]
   },
@@ -8216,19 +8017,8 @@
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65e-9b9f-736e-9a4b-e948b1f33404%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/joe-monty-magia-y-humor-muy-de-cerca"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/joe-monty-magia-y-humor-muy-de-cerca"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina": {
    "days": [
@@ -8251,19 +8041,8 @@
    "venue": "Off Latina",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed671-a199-72f0-9efa-c9aaf47978a3%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 3,
-    "url": "https://teatromadrid.com/espectaculo/visto-y-no-visto-magia-con-alvaro"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 3,
-     "url": "https://teatromadrid.com/espectaculo/visto-y-no-visto-magia-con-alvaro"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#ardo-en-magia-la-bruja-canalla": {
    "days": [
@@ -8401,20 +8180,8 @@
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a08afe-bc07-735d-ad18-d5ccb0f78a49%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 1,
-    "url": "https://teatromadrid.com/espectaculo/pablo-cerastes-magia-de-cerca-muy-de-cerca"
-   },
-   "ratings": [
-    {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 1,
-     "url": "https://teatromadrid.com/espectaculo/pablo-cerastes-magia-de-cerca-muy-de-cerca",
-     "approx": true
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
    "days": [
@@ -9820,6 +9587,13 @@
    "n": "zorro"
   },
   {
+   "title": "Noticiero (de Nosoloviernes)",
+   "score": 10,
+   "count": 0,
+   "url": "https://www.atrapalo.com/entradas/noticiero-de-nosoloviernes_e4944009/",
+   "n": "noticiero"
+  },
+  {
    "title": "El Rey León",
    "score": 9.1,
    "count": 8153,
@@ -9834,21 +9608,14 @@
    "n": "alex clavero directo"
   },
   {
-   "title": "La Hora y Media de El Club de la Comedia Madrid",
-   "score": 8.8,
-   "count": 5389,
-   "url": "https://www.atrapalo.com/entradas/la-hora-y-media-de-el-club-de-la-comedia-madrid_e4882066/",
-   "n": "hora media club comedia"
-  },
-  {
-   "title": "The Island of Neverland en Madrid",
-   "score": 8.5,
-   "count": 21,
-   "url": "https://www.atrapalo.com/entradas/the-island-of-neverland-en-madrid_e4952747/",
-   "n": "island of neverland"
+   "title": "Traficante de endorfinas. Humor de contrabando, en Madrid",
+   "score": 9.5,
+   "count": 320,
+   "url": "https://www.atrapalo.com/entradas/traficante-de-endorfinas-humor-de-contrabando-en-madrid_e4940544/",
+   "n": "traficante endorfinas humor contrabando"
   }
  ],
- "atrapalo_at": "2026-12-23T06:50:05.806113+00:00",
+ "atrapalo_at": "2026-12-23T08:33:19.163035+00:00",
  "tm": {
   "101-dalmatas": {
    "score": null,
@@ -15292,168 +15059,168 @@
  },
  "atra_ev": {
   "https://www.abonoteatro.com/programacion#101-dalmatas-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#luis-alvarez-un-angel-en-la-tierra-camaron-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-celestina-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tantra-en-carabanchel-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-regenta-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-rosa-14-gran-teatro-pavon": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-imitador-gran-teatro-pavon": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#hipoteca-concebida-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#mi-ultima-noche-con-sara-montiel-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-odisea-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#luis-alvarez-el-despertar-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-vida-es-sueno-el-bululu-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#callas-en-concierto-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#villanas-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#whitney-houston-hologram-tour-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#violinisticas-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#the-royal-gag-orchestra-yllana-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magallanes-elcano-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#luis-alvarez-cambia-tu-vida-en-un-segundo-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#jorge-bedoya-las-manos-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#gen-x-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#lunatico-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-casa-de-bernarda-alba-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#luis-alvarez-como-llegar-al-cielo-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#maestrissimo-yllana-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-ultimo-verso-teatro-serrano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#luis-alvarez-que-razon-tenia-mi-padre-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magicomedia-collage-burlesque": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#creer-que-un-cielo-en-un-infierno-cabe-corral-comedias-almagro-ciudad-real": {
@@ -15462,28 +15229,28 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-hay-burlas-con-el-amor-corral-comedias-almagro-ciudad-real": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#una-noche-con-federico-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#elvira-lindo-el-nino-y-la-bestia-gran-teatro-pavon": {
@@ -15492,213 +15259,219 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#un-regalo-diferente-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#numero-desconocido-espacio-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-perra-roja-nave-73": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sin-prejuicio-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-gayshas-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#calles-que-van-a-dar-al-mar-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#vivir-en-el-estrecho-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-muerto-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#hilda-pena-nave-73": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#merceria-paloma-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-dispares-que-te-cuento-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-cosillas-del-querer-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#reiniciando-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#servicio-de-habitaciones-axel-hotel-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#miente-mas-que-pinocho-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#lorca-en-la-habana-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#divorciados-al-borde-de-un-ataque-de-nervios-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#en-la-penumbra-sala-komodia": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-tarotista-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-kellys-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-ventajas-de-conocerse-sala-de-teatro-bululu2120": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-reencuentro-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#impro-impar-show-axel-hotel-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tres-en-raya-sala-de-teatro-bululu2120": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#a-la-orilla-de-la-ile-saint-louis-sala-de-teatro-bululu2120": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
-   "entry": null
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
+   "entry": {
+    "title": "A la orilla de la île Saint-Louis",
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/a-la-orilla-de-la-ile-saint-louis_e4955902/",
+    "approx": false
+   }
   },
   "https://www.abonoteatro.com/programacion#la-habitacion-sala-komodia": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#plan-b-sala-komodia": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#caballo-azul-sala-de-teatro-bululu2120": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magic-tributo-a-disney-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#palabra-alada-sala-de-teatro-bululu2120": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#rock-en-familia-christmas-party-sala-la-riviera": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#canajazz-ambigu-del-teatro-pavon": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#holy-wood-band-gran-teatro-caixabank-principe-pio": {
@@ -15707,228 +15480,228 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#swing-machine-orchestra-sala-galileo-galilei": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#pablo-navarro-the-brass-band-gran-teatro-caixabank-principe-pio": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#little-lara-sings-the-blues-sala-galileo-galilei": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tributo-a-nina-simone-eunice-sala-galileo-galilei": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#generacion-2000-yasta-club": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#mecano-tributo-un-ano-mas-yasta-club": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tardeoke-el-concurso-musical-mas-divertido-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#canta-bingo-espacio-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#conciertode-navidad-rock-con-n-the-new-valdemoro-el-reston": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#feeling-good-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#himnos-del-pop-espacio-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#fuego-frecuencia-sala-zenith": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#concierto-de-salsa-cubana-con-william-vivanco-sala-la-imaginaria": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#high-school-musical-el-tributo-axel-hotel-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#jurado-100-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#the-all-night-long-big-band-sala-galileo-galilei": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#gran-circo-holiday-circo-del-panico-recinto-ferial-de-alcobendas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#bingo-la-noche-de-nicole-axel-hotel-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#extasis-erotic-gay-cabaret-show-axel-hotel-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#gran-circo-holiday-suenos-bajo-la-carpa-recinto-ferial-de-alcobendas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#puzzle-el-show-que-te-hara-cuestionarte-la-realidad-axel-hotel-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#cabaretero-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-la-navidad-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#conexion-con-el-mago-vic-sala-la-imaginaria": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#chuly-fermagic-magia-para-todos-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#patricia-donn-a-cuerda-y-tacon-gran-teatro-pavon": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#entrada-exposiciones-caixaforum-madrid-caixaforum-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#museo-lazaro-galdiano-museo-lazaro-galdiano": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-enero-sweet-space-museum": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#dani-delacamara-gilipolleces-inteligentes-teatro-arlequin-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#que-le-voy-a-hacer-si-yo-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#alta-comedia-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#en-bruto-sala-galileo-galilei": {
@@ -15937,818 +15710,824 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#comedia-a-las-6-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-la-otra-movida-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-parada-comedy-club-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#super-duper-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#microascos-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#monologos-al-vermut-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tarot-comedy-espacio-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#agusto-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#marique-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#superpringados-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#batallas-de-impro-las-guerras-de-calamburia-la-sala-de-la-impro": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#buitrago-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-psicologo-del-humor-especial-navidad-espacio-gran-via-f": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-es-lo-que-parece-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#calla-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#dos-gordos-muy-grasiosos-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#terapia-casi-gratis-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#trifulca-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#un-argentino-en-madrid-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#humor-de-parejas-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#milf-mujer-inteligente-libre-y-feliz-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#rafa-carmona-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-la-otra-movida-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#iphonsi-y-sus-multiples-aplicaciones-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#croquetas-de-cocido-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
-   "entry": null
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
+   "entry": {
+    "title": "3 patas pa un banco, en Huertas",
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/",
+    "approx": true
+   }
   },
   "https://www.abonoteatro.com/programacion#bingo-risa-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#jamona-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-pocima-de-la-risa-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-atocha-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#noche-de-comicas-en-atocha-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#adulto-en-practica-abuelo-en-serio-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#escuchamos-y-juzgamos-espacio-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#zanahoria-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#malasana-comedy-show-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#traumatizades-micro-abierto-espacio-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#te-lo-digo-con-carino-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#trifulca-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#huertas-comedy-show-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#adulto-en-practica-abuelo-en-serio-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#zanahoria-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#kabraloker-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#nacho-g-inmaduro-a-los-50-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#esto-es-un-monologo-de-cristina-gomez-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-parada-42-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#croquetas-de-cocido-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ya-soy-abuelo-bro-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#cosas-de-autista-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#superpringados-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#cosas-de-autista-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#esto-es-un-monologo-en-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solita-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#me-veo-en-wallapop-diego-arjona-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solita-dianela-padron-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#a-bocajarro-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#baby-y-boomer-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#solo-amalio-en-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#soltero-y-entero-teatro-de-las-aguas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-ya-de-chemi-moreno-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-show-de-molina-gomez-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-la-otra-movida-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#soy-un-kiwi-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-ya-de-chemi-moreno-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#lo-de-menos-es-el-nombre-en-la-otra-movida-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#raul-navareno-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#un-argentino-en-madrid-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-impro-de-mi-vida-en-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#agusto-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#naturrarezas-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#surfeando-marrones-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#zanahoria-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sucio-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#surfeando-marrones-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#alta-comedia-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-impro-de-mi-vida-en-la-otra-movida-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#lo-de-menos-es-el-nombre-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-no-me-arrastro-lucho-por-lo-nuestro-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#lo-de-los-monologos-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-tati-cirese-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#a-bocajarro-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#escuchad-y-aprended-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#estupefacto-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#super-duper-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#carlos-martinez-monologo-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tati-cruz-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#mama-ya-no-paga-el-alquiler-en-parroquia-del-humor-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sucio-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#alta-comedia-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-no-me-arrastro-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#esto-es-un-monologo-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#100-jurado-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-trainer-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#marique-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#juanka-neurona-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#100-jurado-en-huertas-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#los-odiosos-4-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#paradiso-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#valiente-hijo-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#los-odiosos-4-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#especialistos-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sucio-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#microascos-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#te-lo-digo-con-carino-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#mari-que-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#distopia-y-astigmatismo-en-la-parroquia-del-humor-la-parroquia-del-humor": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#cosas-de-autista-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#especialistos-en-atocha-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#estupefacto-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-no-me-arrastro-lucho-por-lo-nuestro-parada-42": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#calla-la-otra-movida": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#distopia-y-astigmatismo-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magilocuras-3-0-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#power-magia-y-mentalismo-la-escalera-de-jacob": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#impresionante-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#me-parto-la-magia-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#iphonsi-desconectado-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magia-en-la-bruja-canalla-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#otras-magias-caperucita-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#laberinto-de-ilusion-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-encantadoras-ilusiones-la-canibal-fabrica-de-cerveza": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#destinos-la-escalera-de-jacob": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#abrakidabra-esto-es-magia": {
@@ -16757,275 +16536,308 @@
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#joe-monty-magia-y-humor-muy-de-cerca-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ardo-en-magia-la-bruja-canalla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#madame-blablasky-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#fugaz-por-javier-luxor-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#imposible-javier-luxor-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-magia-existe-alexander-main-teatro-escondido-gran-via": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#movistar-estudiantes-temporada-2026-27-movistar-arena-baloncesto": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#navidad-en-el-hipodromo-jornadas-family-days-hipodromo-de-la-zarzuela": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#taller-risoterapia-adultos-altos-del-pavon": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#visita-gran-castillo-de-pedraza-gran-castillo-de-pedraza": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#avila-y-los-700-belenes-burger-king-plaza-de-sta-teresa-de-jesus-avila": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-guiado-por-alcala-de-henares-plaza-de-la-puerta-de-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-por-san-lorenzo-del-escorial-ayuntamiento-de-san-lorenzo-de-el-escorial": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#toledo-navideno-plaza-de-zocodover-toledo": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#barrancas-de-burujon-el-canon-del-colorado-de-toledo-bar-el-refugio-de-las-barrancas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-toletum-plaza-de-zocodover-toledo": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ruta-de-los-miradores-casa-de-campo-mirador-del-lago-de-la-casa-de-campo": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#taller-de-clown-adultos-altos-del-pavon": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ruta-senderista-zarzalejo-a-silla-de-felipe-ii-iglesia-nuestra-senora-de-la-asuncion-zarzalejo": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-jardines-del-capricho-entrada-jardines-del-capricho": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-gincana-juderia-de-toledo-plaza-de-el-salvador": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-complutum-ciudad-romana-ciudad-romana-de-complutum": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#nutricion-consciente-taller-de-nutricion-antinflamatoria-para-la-salud-feel-strong-navalcarnero": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-ecos-del-toledo-desconocido-plaza-de-zocodover-toledo": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#taller-meditacion-para-el-bienestar-emocional-centro-de-bienestar-vidaes": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#taller-crea-tu-vision-board-centro-de-bienestar-vidaes": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tour-por-las-esculturas-de-mariano-benlliure-monumento-a-goya": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#taller-de-respiracion-consciente-respira-suelta-y-renueva-centro-de-bienestar-vidaes": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#astrologia-y-los-4-elementos-centro-de-bienestar-vidaes": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#astrologia-aplicada-centro-de-bienestar-vidaes": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ruta-por-chinchon-convento-de-las-clarisas": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#visita-guiada-aranjuez-aranjuez": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#como-manejar-la-ansiedad-adios-ansiedad-hola-calma-centro-de-bienestar-vidaes": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#visita-guiada-a-siguenza-la-ciudad-del-doncel-siguenza": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#visita-guiada-a-atienza-atienza": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#tortitas-vips-vips-madrid": {
-   "v": 2,
-   "at": "2026-12-22T15:51:24.859577+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#quien-teme-al-lobo-feroz-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T16:19:37.510483+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:19:37.510483+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#otra-ola-distopica-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T16:19:37.510483+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ya-veras-off-latina": {
-   "v": 2,
-   "at": "2026-12-22T16:19:37.510483+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-crimen-de-la-oficina-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#se-busca-compi-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#toc-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#solteronas-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ellas-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#una-nota-en-madrid-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#a-todo-ritmo-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
-   "v": 2,
-   "at": "2026-12-22T16:41:04.085228+00:00",
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
    "entry": null
   }
  },
- "atra_pages": {}
+ "atra_pages": {
+  "https://www.atrapalo.com/entradas/101-dalmatas-the-show_e4917437/": {
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/a-la-orilla-de-la-ile-saint-louis_e4955902/": {
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
+   "ok": true,
+   "h1": "A la orilla de la île Saint-Louis",
+   "venue": "Sala de Teatro Bululú2120",
+   "start": "",
+   "end": "",
+   "score": 1.0,
+   "count": 0
+  },
+  "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/": {
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
+   "ok": true,
+   "h1": "3 patas pa un banco, en Huertas",
+   "venue": "La Parroquia del Humor",
+   "start": "",
+   "end": "",
+   "score": 3.0,
+   "count": 3
+  },
+  "https://www.atrapalo.com/entradas/adulto-en-practicas_e4957414/": {
+   "v": 3,
+   "at": "2026-12-23T08:33:19.163035+00:00",
+   "ok": false
+  }
+ }
 }
