@@ -65,7 +65,9 @@ main{max-width:1100px;margin:0 auto;padding:16px 16px 48px}
 .cat .n{min-width:26px;height:26px;padding:0 7px;border-radius:999px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#1f2a1a}
 .cat[aria-pressed=true]{border-color:var(--lime-d);box-shadow:0 0 0 2px var(--lime-d) inset}
 .sel{min-width:0;flex:none;max-width:200px}.dt{padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);font:inherit}
-.addsrc{margin-top:6px;padding:4px 10px;border:1px dashed var(--line);border-radius:999px;background:none;color:var(--mute);font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+.addsrc{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin-left:6px;padding:0;vertical-align:middle;border:1px dashed var(--mute);border-radius:50%;background:none;color:var(--mute);cursor:pointer}
+.addsrc svg{width:10px;height:10px;display:block}
+.addsrc:hover{border-style:solid;color:var(--ink)}
 .delsrc{border:0;background:none;color:var(--mute);cursor:pointer;font-size:12px;padding:0 3px}
 dialog{border:1px solid var(--line);border-radius:16px;padding:18px;width:min(380px,92vw);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(0,0,0,.4)}
@@ -255,8 +257,7 @@ function render() {
         <h3 class="t">${esc(i.title)}</h3>
         ${i.venue ? `<div class="v">${PIN}<span>${esc(i.venue)}</span></div>` : ''}
         ${i.end ? `<div class="op">En cartel hasta el ${fmt(i.end)}</div>` : ''}
-        <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(safeUrl(x.url))}">${esc(x.source)}${x.approx ? ' <abbr title="Coincidencia aproximada del título: comprueba que es la misma obra">≈</abbr>' : ''} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a>${x.count > 0 ? ` <span>(${x.count.toLocaleString('es-ES')})</span>` : ''}${x.manual ? ` <span title="Añadida a mano">✎</span><button class="delsrc" type="button" title="Quitar esta fuente" data-h="${esc(i.href)}" data-s="${esc(x.source)}">✕</button>` : ''}`).join('<br>') : 'Aún sin opiniones'}</div>
-        <button class="addsrc" type="button" data-h="${esc(i.href)}">+ Añadir fuente</button>
+        <div class="op">${srcs.length ? srcs.map(x => `<a href="${esc(safeUrl(x.url))}">${esc(x.source)}${x.approx ? ' <abbr title="Coincidencia aproximada del título: comprueba que es la misma obra">≈</abbr>' : ''} <b>${x.score.toLocaleString('es-ES', {minimumFractionDigits: 1})}</b></a>${x.count > 0 ? ` <span>(${x.count.toLocaleString('es-ES')})</span>` : ''}${x.manual ? ` <span title="Añadida a mano">✎</span><button class="delsrc" type="button" title="Quitar esta fuente" data-h="${esc(i.href)}" data-s="${esc(x.source)}">✕</button>` : ''}`).join('<br>') : 'Aún sin opiniones'}<button class="addsrc" type="button" title="Añadir fuente de valoración" aria-label="Añadir fuente de valoración" data-h="${esc(i.href)}"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 1v8M1 5h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></button></div>
         <div class="links"><a class="btn" href="${esc(i.url || i.href)}">Ver en Abonoteatro</a></div>
       </div></article>`;
   }).join('') : '<p class="empty">Nada que mostrar.</p>';
