@@ -1,12 +1,13 @@
-Actualizado: 2026-12-23T14:44:10.644369+00:00
+Actualizado: 2026-12-23T15:40:12.845806+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 34 fichas con nota
+Listado https://www.atrapalo.com/entradas/madrid/: ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+Listados de Atrápalo: 0 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 351. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 352. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 EVENTO: PEGADOS - UN MUSICAL DIFERENTE [Gran Teatro Pavón] 2026-10-28…2027-02-07
   candidatas: ninguna
@@ -45,9 +46,9 @@ Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «U
 
 =====
 
-COINCIDENCIAS APROXIMADAS (20)
-Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
+COINCIDENCIAS APROXIMADAS (19)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
+Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
 Fever: «Ni Aunque La Muerte Nos Separe» [Espacio Gran Vía]  ≈  «Ni aunque la muerte nos separe en Espacio Gran Vía»
@@ -58,7 +59,6 @@ Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al V
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
-Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
@@ -67,7 +67,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (335)
+EVENTOS SIN NOTA (338)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -170,6 +170,8 @@ Hechizos Open Mic [La Bruja Canalla]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
+Huertas Comedy Open Mic [La Parroquia Del Humor]
+Huertas Comedy Show [La Parroquia Del Humor]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impresionante [Sala Houdini]
 Impro Impar Show [Axel Hotel Madrid]
@@ -185,6 +187,7 @@ Jurado 100% [La Bruja Canalla]
 Kabraloker [La Parroquia Del Humor]
 LA VIDA ES SUEÑO: EL BULULÚ [Teatro Serrano]
 LABERINTO DE ILUSION [Off Latina]
+LAS VEGAS CHRISTMAS SHOW [Teatro Las Vegas]
 LITTLE LARA SINGS THE BLUES [Sala Galileo Galilei]
 LORCA EN LA HABANA [Teatro De Las Aguas]
 LUIS ÁLVAREZ - CAMBIA TU VIDA EN UN SEGUNDO [Gran Teatro Caixabank Príncipe Pío]
@@ -404,7 +407,7 @@ Zanahoria [Parada 42]
 ¿VIVIR EN EL ESTRECHO? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (351)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (352)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado, En Huertas [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -524,6 +527,7 @@ Jurado 100% [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene
 Kabraloker [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 LA VIDA ES SUEÑO: EL BULULÚ [Teatro Serrano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 LABERINTO DE ILUSION [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+LAS VEGAS CHRISTMAS SHOW [Teatro Las Vegas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 LITTLE LARA SINGS THE BLUES [Sala Galileo Galilei] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 LORCA EN LA HABANA [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 LUIS ÁLVAREZ - CAMBIA TU VIDA EN UN SEGUNDO [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
