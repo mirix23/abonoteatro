@@ -1,10 +1,12 @@
-Actualizado: 2026-12-23T10:42:19.306464+00:00
+Actualizado: 2026-12-23T11:36:16.005026+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 350. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 351. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 EVENTO: PEGADOS - UN MUSICAL DIFERENTE [Gran Teatro Pavón] 2026-10-28…2027-02-07
   candidatas: ninguna
@@ -43,11 +45,12 @@ Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «U
 
 =====
 
-COINCIDENCIAS APROXIMADAS (17)
+COINCIDENCIAS APROXIMADAS (19)
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
+Fever: «Ni Aunque La Muerte Nos Separe» [Espacio Gran Vía]  ≈  «Ni aunque la muerte nos separe en Espacio Gran Vía»
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
@@ -57,12 +60,13 @@ Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Coc
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
+Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
 Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (337)
+EVENTOS SIN NOTA (336)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -207,7 +211,6 @@ La noche de los camareros [La Bruja Canalla]
 La perra roja [Nave 73]
 La vida me importa un huevo [La Bruja Canalla]
 Las Cosillas Del Querer [La Butaca Amarilla]
-Las Encantadoras Ilusiones [La Caníbal Fábrica De Cerveza]
 Las Gayshas [Off Latina]
 Las Kellys [Off Latina]
 Lo De Los Monólogos [Teatro Escondido Gran Vía]
@@ -401,7 +404,7 @@ Zanahoria [Parada 42]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ávila y los 700 belenes [Burger King Plaza de Sta. Teresa de Jesús (Ávila)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (350)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (351)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado, En Huertas [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -611,6 +614,7 @@ Nacho Punto G - Inmaduro A Los 50 [Platea Teatro Rivas-Vaciamadrid (Nueva direcc
 Nacho.G - Inmaduro A Los 50 [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Naturrarezas [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Navidad En El Hipódromo: Jornadas Family Days [Hipódromo De La Zarzuela] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Ni Aunque La Muerte Nos Separe [Espacio Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 No es lo que parece [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Noche De Coños [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Noche De Cómicas, En Atocha [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
