@@ -1,11 +1,10 @@
-Actualizado: 2026-12-24T13:52:20.572022+00:00
+Actualizado: 2026-12-24T14:42:31.111183+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
-Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
-AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
-Fichas del catálogo con 'pegados': ninguna
+Sitemap de Atrápalo: 3281 fichas
+Catálogo: 3290 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
 
@@ -39,8 +38,8 @@ Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Prínci
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Atrápalo: «Inmaduro a los 50» [La Butaca Amarilla]  ≈  «Nacho.G - Inmaduro a los 50»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
-Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
+Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
@@ -59,7 +58,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (277)
+EVENTOS SIN NOTA (278)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -144,6 +143,7 @@ High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
 Humor De Parejas [Teatro Escondido Gran Vía]
+Impresionante [Sala Houdini]
 Impro Impar Show [Axel Hotel Madrid]
 Iphonsi Desconectado [Teatro Escondido Gran Vía]
 Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía]
@@ -339,4 +339,4 @@ Zanahoria [Parada 42]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
 POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
-El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> el-juego-de-la-mente-magia-mental-con-ariel-hamui: no se pudo leer la ficha

@@ -3381,6 +3381,49 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-138f-7365-9b2c-38ce4436d40c",
+   "title": "Vespera, Cabaret Erótico",
+   "text": "Vespera, Cabaret Erótico Axel Hotel Madrid Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2025-05-15",
+   "end": "2027-01-24",
+   "venue": "Axel Hotel Madrid",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5fa-b8bc-73dc-b61a-bb8331be5415%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 71,
+    "url": "https://feverup.com/m/631963"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 71,
+     "url": "https://feverup.com/m/631963",
+     "approx": true
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#bingo-la-noche-de-nicole-axel-hotel-madrid": {
    "days": [
     "2026-12-25",
@@ -3542,49 +3585,6 @@
      "score": 9.2,
      "count": 17,
      "url": "https://feverup.com/m/631965",
-     "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-138f-7365-9b2c-38ce4436d40c",
-   "title": "Vespera, Cabaret Erótico",
-   "text": "Vespera, Cabaret Erótico Axel Hotel Madrid Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2025-05-15",
-   "end": "2027-01-24",
-   "venue": "Axel Hotel Madrid",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5fa-b8bc-73dc-b61a-bb8331be5415%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 71,
-    "url": "https://feverup.com/m/631963"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 71,
-     "url": "https://feverup.com/m/631963",
      "approx": true
     }
    ]
@@ -8185,6 +8185,25 @@
      "url": "https://feverup.com/m/478504"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#impresionante-sala-houdini": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#impresionante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e23e-7161-b1db-233413caf191",
+   "title": "Impresionante",
+   "text": "Impresionante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-28",
+   "end": "2026-12-25",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06677-ba58-7258-b0c0-c17a3ed066f1%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-24T14:42:31.111183+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
    "days": [
@@ -19612,5 +19631,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-24T13:52:20.572022+00:00"
+ "atra_list_try": "2026-12-24T14:42:31.111183+00:00"
 }
