@@ -1,10 +1,10 @@
-Actualizado: 2026-12-24T16:39:49.294765+00:00
+Actualizado: 2026-12-24T17:34:32.404565+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 2. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
@@ -43,11 +43,11 @@ Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabare
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
-Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
 Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Atrápalo: «Te quiero… pero no es lo mismo» [La Parroquia Del Humor]  ≈  «Te quiero... pero no es lo mismo, en Huertas»
+Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Atrápalo: «Tati La Virgen Del Karma» [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]  ≈  «Tati Cruz - La Virgen del Karma»
 Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parece, en La Latina»
 Atrápalo: «Te lo digo con cariño» [La Bruja Canalla]  ≈  «Te lo digo con cariño, en La Latina»
@@ -99,6 +99,7 @@ Calla!!! [La Otra Movida]
 Calla!!! [Parada 42]
 Callas En Concierto [Gran Teatro Caixabank Príncipe Pío]
 Carlos Martínez- Monólogo [La Butaca Amarilla]
+Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía]
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
 Cinesa España [Cinesa]
 Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)]
@@ -143,7 +144,6 @@ HISTÓRICAS PERDIDAS [Teatro De Las Aguas]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
 Humor De Parejas [Teatro Escondido Gran Vía]
-Impresionante [Sala Houdini]
 Impro Impar Show [Axel Hotel Madrid]
 Iphonsi Desconectado [Teatro Escondido Gran Vía]
 Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía]
@@ -338,5 +338,6 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (2)
+Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras

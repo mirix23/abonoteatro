@@ -3677,6 +3677,26 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-la-navidad-teatro-escondido-gran-via": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-la-navidad-teatro-escondido-gran-via",
+   "url": "https://www.abonoteatro.com/evento/01a1eef6-6ce0-72c5-b8b3-975428de334f",
+   "title": "Chap Magic - La magia de la navidad",
+   "text": "Chap Magic - La magia de la navidad Teatro Escondido Gran Vía Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia",
+    "Infantil / Familiar"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-21",
+   "end": "2026-12-26",
+   "venue": "Teatro Escondido Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1eef6-682f-7345-8177-81c1a0cc6c4c%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-24T17:34:32.404565+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#magia-familiar-conexion-con-el-mago-vic-sala-la-imaginaria": {
    "days": [
     "2026-12-27"
@@ -4444,6 +4464,41 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-13",
+    "2027-01-21"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-e773-728c-9677-392407a85dcc",
+   "title": "La Vida Me Importa Un Huevo, En Huertas",
+   "text": "La Vida Me Importa Un Huevo, En Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-12",
+   "end": "2027-01-21",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1834-c96b-73af-977d-88f5d9aca3d4%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-huertas_e4927737/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-huertas_e4927737/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida": {
    "days": [
     "2026-12-26",
@@ -5094,47 +5149,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#croquetas-de-cocido-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-10",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-18",
-    "2027-01-22",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#croquetas-de-cocido-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-d137-7030-aece-439fe5e1bf52",
-   "title": "Croquetas De Cocido",
-   "text": "Croquetas De Cocido La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-08",
-   "end": "2027-01-24",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed674-900a-73dc-9fdd-4998f9dd15d6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 6,
-    "url": "https://feverup.com/m/357512"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 10,
-     "count": 6,
-     "url": "https://feverup.com/m/357512",
-     "approx": true
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#monologos-al-vermut-la-parroquia-del-humor": {
    "days": [
@@ -6091,38 +6105,44 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-huertas-la-parroquia-del-humor": {
+  "https://www.abonoteatro.com/programacion#croquetas-de-cocido-la-parroquia-del-humor": {
    "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-13",
-    "2027-01-21"
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-10",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-18",
+    "2027-01-22",
+    "2027-01-24"
    ],
-   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-e773-728c-9677-392407a85dcc",
-   "title": "La Vida Me Importa Un Huevo, En Huertas",
-   "text": "La Vida Me Importa Un Huevo, En Huertas La Parroquia Del Humor Monólogo",
+   "href": "https://www.abonoteatro.com/programacion#croquetas-de-cocido-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-d137-7030-aece-439fe5e1bf52",
+   "title": "Croquetas De Cocido",
+   "text": "Croquetas De Cocido La Parroquia Del Humor Monólogo",
    "category": "Monólogo",
    "categories": [
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2025-06-12",
-   "end": "2027-01-21",
+   "start": "2025-06-08",
+   "end": "2027-01-24",
    "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1834-c96b-73af-977d-88f5d9aca3d4%252Fraw&w=384&q=75",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed674-900a-73dc-9fdd-4998f9dd15d6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-huertas_e4927737/"
+    "score": 10.0,
+    "count": 6,
+    "url": "https://feverup.com/m/357512"
    },
    "ratings": [
     {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-huertas_e4927737/"
+     "source": "Fever",
+     "score": 10,
+     "count": 6,
+     "url": "https://feverup.com/m/357512",
+     "approx": true
     }
    ]
   },
@@ -8164,25 +8184,6 @@
      "url": "https://feverup.com/m/478504"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#impresionante-sala-houdini": {
-   "days": [],
-   "href": "https://www.abonoteatro.com/programacion#impresionante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e23e-7161-b1db-233413caf191",
-   "title": "Impresionante",
-   "text": "Impresionante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-28",
-   "end": "2026-12-25",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06677-ba58-7258-b0c0-c17a3ed066f1%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-24T14:42:31.111183+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
    "days": [
@@ -19624,5 +19625,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-24T16:39:49.294765+00:00"
+ "atra_list_try": "2026-12-24T17:34:32.404565+00:00"
 }
