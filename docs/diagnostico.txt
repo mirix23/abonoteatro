@@ -1,10 +1,11 @@
-Actualizado: 2026-12-24T20:31:12.853308+00:00
+Actualizado: 2026-12-24T21:28:29.466404+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
-Sitemap de Atrápalo: 3281 fichas
-Catálogo: 3290 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
-Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
+AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
+Catálogo: 50 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas del catálogo con 'pegados': ninguna
 
 =====
 
@@ -338,4 +339,4 @@ Zanahoria [Parada 42]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
 POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
-Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía] -> chap-magic-la-magia-de-la-navidad: no se pudo leer la ficha
+Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
