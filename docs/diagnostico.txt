@@ -1,4 +1,4 @@
-Actualizado: 2026-12-24T15:40:26.540831+00:00
+Actualizado: 2026-12-24T16:39:49.294765+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
@@ -10,7 +10,6 @@ Fichas del catálogo con 'pegados': ninguna
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-IMDb: 4 películas consultadas, 2 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -60,7 +59,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (278)
+EVENTOS SIN NOTA (277)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -142,7 +141,6 @@ GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO [Recinto Ferial De Alcobendas]
 GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas]
 HISTÓRICAS PERDIDAS [Teatro De Las Aguas]
 High School Musical, El Tributo [Axel Hotel Madrid]
-Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impresionante [Sala Houdini]

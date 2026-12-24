@@ -3105,27 +3105,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#himnos-del-pop-espacio-gran-via": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#himnos-del-pop-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/01a0b54f-becb-7254-941a-5c3c0dc58ace",
-   "title": "Himnos del Pop",
-   "text": "Himnos del Pop Espacio Gran Vía Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-18",
-   "end": "2026-12-27",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1c63c-11e0-728b-b0e8-ac589321bdc3%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria": {
    "days": [
     "2026-12-27"
@@ -4083,6 +4062,27 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla": {
+   "days": [
+    "2027-01-17"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c8fc-fe8c-71b5-b274-22f6c0e9cb8b",
+   "title": "La vida me importa un huevo",
+   "text": "La vida me importa un huevo La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-02",
+   "end": "2027-01-30",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8fc-8efb-7296-b3b1-29642b271af7%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
    "days": [
     "2026-12-26",
@@ -4131,36 +4131,6 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
-   "title": "Vermut y Risas, en La Latina",
-   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4223,6 +4193,182 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-20",
+    "2027-01-22"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-6e1d-73d7-9278-97b7196a3200",
+   "title": "Tampoco Es Para Tanto, En Huertas",
+   "text": "Tampoco Es Para Tanto, En Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-14",
+   "end": "2027-01-22",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eda01-f3e1-7260-8896-e570fcce1165%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.8,
+    "count": 5,
+    "url": "https://feverup.com/m/349074"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8.8,
+     "count": 5,
+     "url": "https://feverup.com/m/349074"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-16",
+    "2027-01-25"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-6c87-73d2-846e-913a324840bb",
+   "title": "Super Duper: Un Monólogo De Mario Velasco",
+   "text": "Super Duper: Un Monólogo De Mario Velasco La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-07-11",
+   "end": "2027-01-25",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed66c-546d-7334-b590-f739f89e726b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#ya-soy-abuelo-bro-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-19"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#ya-soy-abuelo-bro-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c8f3-aade-71fd-b925-9aa7e76d366c",
+   "title": "Ya soy abuelo, bro",
+   "text": "Ya soy abuelo, bro La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-27",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8f3-a2ed-71cc-b212-25854a7f72e3%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
+   "title": "Huertas Comedy Open Mic",
+   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-02",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.2,
+    "count": 5,
+    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+    },
+    {
+     "source": "Fever",
+     "score": 7.2,
+     "count": 5,
+     "url": "https://feverup.com/m/347165"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
+   "title": "Vermut y Risas, en La Latina",
+   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#microascos-la-parroquia-del-humor": {
    "days": [
@@ -4926,70 +5072,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
-   "title": "Huertas Comedy Open Mic",
-   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-02",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.2,
-    "count": 5,
-    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-    },
-    {
-     "source": "Fever",
-     "score": 7.2,
-     "count": 5,
-     "url": "https://feverup.com/m/347165"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#iphonsi-y-sus-multiples-aplicaciones-teatro-escondido-gran-via": {
    "days": [
     "2026-12-27",
@@ -5656,31 +5738,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-08",
-    "2027-01-16",
-    "2027-01-25"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-6c87-73d2-846e-913a324840bb",
-   "title": "Super Duper: Un Monólogo De Mario Velasco",
-   "text": "Super Duper: Un Monólogo De Mario Velasco La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-07-11",
-   "end": "2027-01-25",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed66c-546d-7334-b590-f739f89e726b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#te-lo-digo-con-carino-la-otra-movida": {
    "days": [
     "2026-12-30"
@@ -5978,41 +6035,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-20",
-    "2027-01-22"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-6e1d-73d7-9278-97b7196a3200",
-   "title": "Tampoco Es Para Tanto, En Huertas",
-   "text": "Tampoco Es Para Tanto, En Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-14",
-   "end": "2027-01-22",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eda01-f3e1-7260-8896-e570fcce1165%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.8,
-    "count": 5,
-    "url": "https://feverup.com/m/349074"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8.8,
-     "count": 5,
-     "url": "https://feverup.com/m/349074"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#croquetas-de-cocido-la-otra-movida": {
    "days": [
     "2027-01-02",
@@ -6103,28 +6125,6 @@
      "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-huertas_e4927737/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#ya-soy-abuelo-bro-la-bruja-canalla": {
-   "days": [
-    "2027-01-02",
-    "2027-01-19"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ya-soy-abuelo-bro-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c8f3-aade-71fd-b925-9aa7e76d366c",
-   "title": "Ya soy abuelo, bro",
-   "text": "Ya soy abuelo, bro La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-27",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8f3-a2ed-71cc-b212-25854a7f72e3%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
    "days": [
@@ -7477,27 +7477,6 @@
    "end": "2027-01-17",
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2405f-a7e6-70e5-a35a-0a75abf5b46b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla": {
-   "days": [
-    "2027-01-17"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c8fc-fe8c-71b5-b274-22f6c0e9cb8b",
-   "title": "La vida me importa un huevo",
-   "text": "La vida me importa un huevo La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-02",
-   "end": "2027-01-30",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8fc-8efb-7296-b3b1-29642b271af7%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9740,31 +9719,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
-   "title": "Ahora Los Suegros Son Ellos",
-   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-gato-con-sombrero-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-24",
@@ -9835,6 +9789,31 @@
    "end": "2026-12-31",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-4e2a-7350-892f-65a10df2b8c4%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
+   "title": "Ahora Los Suegros Son Ellos",
+   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -19645,5 +19624,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-24T15:40:26.540831+00:00"
+ "atra_list_try": "2026-12-24T16:39:49.294765+00:00"
 }
