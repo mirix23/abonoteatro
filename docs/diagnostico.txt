@@ -1,4 +1,4 @@
-Actualizado: 2026-12-24T08:54:11.450089+00:00
+Actualizado: 2026-12-24T09:44:26.731333+00:00
 
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
@@ -54,7 +54,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (282)
+EVENTOS SIN NOTA (280)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -158,7 +158,6 @@ LITTLE LARA SINGS THE BLUES [Sala Galileo Galilei]
 LORCA EN LA HABANA [Teatro De Las Aguas]
 LUIS ÁLVAREZ - CAMBIA TU VIDA EN UN SEGUNDO [Gran Teatro Caixabank Príncipe Pío]
 LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío]
-La Boda (Antón Chéjov) [Sala De Teatro Bululú2120]
 La Casa De Bernarda Alba [Teatro Serrano]
 La Habitación [Sala Komodia]
 La Impro De Mi Vida, En Huertas [La Parroquia Del Humor]
@@ -312,7 +311,6 @@ Visita Gran Castillo De Pedraza [Gran Castillo De Pedraza]
 Visita Guiada A Atienza [Atienza]
 Visita Guiada A Sigüenza. La Ciudad Del Doncel [Sigüenza]
 Visita Guiada Aranjuez [Aranjuez]
-Visto Y No Visto - Magia Con Álvaro [Off Latina]
 Whitney Houston Hologram Tour [Gran Teatro Caixabank Príncipe Pío]
 Y tú, qué buscas? [Sala Komodia]
 YELMO CINES ESPAÑA [Cine Yelmo]

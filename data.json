@@ -2885,25 +2885,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#la-boda-anton-chejov-sala-de-teatro-bululu2120": {
-   "days": [],
-   "href": "https://www.abonoteatro.com/programacion#la-boda-anton-chejov-sala-de-teatro-bululu2120",
-   "url": "https://www.abonoteatro.com/evento/01a2a235-53f8-7226-99cd-b2bc6aa3f755",
-   "title": "La Boda (Antón Chéjov)",
-   "text": "La Boda (Antón Chéjov) Sala De Teatro Bululú2120 Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2027-01-31",
-   "end": "2027-01-31",
-   "venue": "Sala De Teatro Bululú2120",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2a234-ec73-7139-a3a3-2ef17563ebca%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-23T09:38:37.667334+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#canajazz-ambigu-del-teatro-pavon": {
    "days": [
     "2026-12-27",
@@ -8778,31 +8759,6 @@
    "end": "2027-03-26",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65e-9b9f-736e-9a4b-e948b1f33404%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-551d-7056-834f-f8fb6ea9ddeb",
-   "title": "Visto Y No Visto - Magia Con Álvaro",
-   "text": "Visto Y No Visto - Magia Con Álvaro Off Latina Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2024-05-04",
-   "end": "2027-03-27",
-   "venue": "Off Latina",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed671-a199-72f0-9efa-c9aaf47978a3%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
