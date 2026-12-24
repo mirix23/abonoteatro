@@ -1297,32 +1297,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
-   "days": [
-    "2026-12-26",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/01a05865-6c89-71f2-bb0b-c86b1bc37057",
-   "title": "HISTÓRICAS PERDIDAS",
-   "text": "HISTÓRICAS PERDIDAS Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-05",
-   "end": "2027-01-30",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a05864-a1eb-71e9-88b1-5458245bafa6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#la-perra-roja-nave-73": {
    "days": [
     "2026-12-26"
@@ -1861,6 +1835,32 @@
      "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
+   "days": [
+    "2026-12-26",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/01a05865-6c89-71f2-bb0b-c86b1bc37057",
+   "title": "HISTÓRICAS PERDIDAS",
+   "text": "HISTÓRICAS PERDIDAS Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-05",
+   "end": "2027-01-30",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a05864-a1eb-71e9-88b1-5458245bafa6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
    "days": [
@@ -2997,38 +2997,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#canta-bingo-espacio-gran-via": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#canta-bingo-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-fe81-729f-97e0-64f2138d674f",
-   "title": "¡Canta Bingo!",
-   "text": "¡Canta Bingo! Espacio Gran Vía Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-05-02",
-   "end": "2026-12-26",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f613b-4436-71e6-b647-c96ffd6d5d49%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 4.0,
-    "count": 4,
-    "url": "https://www.atrapalo.com/entradas/canta-bingo_e4944187/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 4.0,
-     "count": 4,
-     "url": "https://www.atrapalo.com/entradas/canta-bingo_e4944187/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
    "days": [
     "2026-12-26",
@@ -3473,42 +3441,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway": {
-   "days": [
-    "2026-12-26",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-2e9e-7159-b662-e14d3d514377",
-   "title": "Noche De Coños",
-   "text": "Noche De Coños Espacio Broadway Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-06",
-   "end": "2027-03-27",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e0-78d4-72e2-b141-35c3029f1269%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": {
-    "score": 9.2,
-    "count": 26,
-    "url": "https://feverup.com/m/631996"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 26,
-     "url": "https://feverup.com/m/631996"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
    "days": [
     "2026-12-26",
@@ -3597,6 +3529,42 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway": {
+   "days": [
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-2e9e-7159-b662-e14d3d514377",
+   "title": "Noche De Coños",
+   "text": "Noche De Coños Espacio Broadway Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-06",
+   "end": "2027-03-27",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e0-78d4-72e2-b141-35c3029f1269%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
+   "rating": {
+    "score": 9.2,
+    "count": 26,
+    "url": "https://feverup.com/m/631996"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 26,
+     "url": "https://feverup.com/m/631996"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#gran-circo-holiday-suenos-bajo-la-carpa-recinto-ferial-de-alcobendas": {
    "days": [
@@ -3690,7 +3658,7 @@
    ],
    "province": "Madrid",
    "start": "2026-11-21",
-   "end": "2026-12-26",
+   "end": "2027-01-04",
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1eef6-682f-7345-8177-81c1a0cc6c4c%252Fraw&w=384&q=75",
    "first_seen": "2026-12-24T17:34:32.404565+00:00",
@@ -5150,47 +5118,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#monologos-al-vermut-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-27",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#monologos-al-vermut-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-a07f-721c-800f-a16a9b9add34",
-   "title": "Monólogos Al Vermut",
-   "text": "Monólogos Al Vermut La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-12-07",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed671-c9e3-7264-8989-14aaca3b6b2f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 9,
-    "url": "https://feverup.com/m/362313"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8,
-     "count": 9,
-     "url": "https://feverup.com/m/362313",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
    "days": [
     "2026-12-27",
@@ -5869,6 +5796,47 @@
      "score": 7.2,
      "count": 5,
      "url": "https://feverup.com/m/347165",
+     "approx": true
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#monologos-al-vermut-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-27",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#monologos-al-vermut-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-a07f-721c-800f-a16a9b9add34",
+   "title": "Monólogos Al Vermut",
+   "text": "Monólogos Al Vermut La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-12-07",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed671-c9e3-7264-8989-14aaca3b6b2f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
      "approx": true
     }
    ]
@@ -8201,7 +8169,7 @@
    ],
    "province": "Madrid",
    "start": "2022-01-07",
-   "end": "2026-12-27",
+   "end": "2026-12-30",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -18077,6 +18045,11 @@
    "v": 4,
    "at": "2026-12-24T06:51:22.886702+00:00",
    "entry": null
+  },
+  "https://www.abonoteatro.com/programacion#el-juego-de-la-mente-magia-mental-con-ariel-hamui-teatro-escondido-gran-via": {
+   "v": 4,
+   "at": "2026-12-24T18:35:33.675152+00:00",
+   "entry": null
   }
  },
  "atra_pages": {
@@ -19620,10 +19593,15 @@
   },
   "https://www.atrapalo.com/entradas/el-juego-de-la-mente-magia-mental-con-ariel-hamui_e4943466/": {
    "v": 4,
-   "at": "2026-12-24T11:39:33.811078+00:00",
+   "at": "2026-12-24T18:35:33.675152+00:00",
+   "ok": false
+  },
+  "https://www.atrapalo.com/entradas/chap-magic-la-magia-de-la-navidad_e4955854/": {
+   "v": 4,
+   "at": "2026-12-24T18:35:33.675152+00:00",
    "ok": false,
    "err": true
   }
  },
- "atra_list_try": "2026-12-24T17:34:32.404565+00:00"
+ "atra_list_try": "2026-12-24T18:35:33.675152+00:00"
 }

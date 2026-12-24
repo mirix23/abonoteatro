@@ -1,11 +1,13 @@
-Actualizado: 2026-12-24T17:34:32.404565+00:00
+Actualizado: 2026-12-24T18:35:33.675152+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
-Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
-AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 2. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
-Fichas del catálogo con 'pegados': ninguna
+Sitemap de Atrápalo: 3281 fichas
+Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
+Catálogo: 3290 fichas. Eventos por enlazar: 2. Fichas leídas: 1. Fallos de lectura HTTP: 0. Tiempo: 5s (límite 150s).
+Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+ERRORES DE LECTURA (primeros 8):
+  https://www.atrapalo.com/entradas/chap-magic-la-magia-de-la-navidad_e4955854/ (navegador) -> Error: Page.title: Execution context was destroyed, most likely because of a navigation
 
 =====
 
@@ -43,9 +45,9 @@ Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabare
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
-Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
 Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
+Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Atrápalo: «Te quiero… pero no es lo mismo» [La Parroquia Del Humor]  ≈  «Te quiero... pero no es lo mismo, en Huertas»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Atrápalo: «Tati La Virgen Del Karma» [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]  ≈  «Tati Cruz - La Virgen del Karma»
@@ -339,5 +341,5 @@ Zanahoria [Parada 42]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
 POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (2)
-Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía] -> chap-magic-la-magia-de-la-navidad: no se pudo leer la ficha
+El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> el-juego-de-la-mente-magia-mental-con-ariel-hamui: ficha sin opiniones
