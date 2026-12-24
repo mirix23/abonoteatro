@@ -1395,7 +1395,7 @@
    ],
    "province": "Madrid",
    "start": "2026-10-10",
-   "end": "2027-01-02",
+   "end": "2026-12-26",
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11ab4-da59-7386-9439-fe765283fa33%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -2119,7 +2119,7 @@
    ],
    "province": "Madrid",
    "start": "2026-12-20",
-   "end": "2027-01-24",
+   "end": "2027-01-10",
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a288cb-1e61-712f-bcb5-29bb22503d9c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -3010,27 +3010,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#generacion-2000-yasta-club": {
-   "days": [
-    "2026-12-25"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#generacion-2000-yasta-club",
-   "url": "https://www.abonoteatro.com/evento/01a20883-0fad-723b-af1c-bc059688672c",
-   "title": "GENERACION 2000",
-   "text": "GENERACION 2000 Yasta Club Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "Yasta Club",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a20882-df61-7088-8fdb-8a0a98558d16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#mecano-tributo-un-ano-mas-yasta-club": {
    "days": [
     "2026-12-25"
@@ -3882,56 +3861,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
-   "days": [
-    "2026-12-24",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria",
-   "url": "https://www.abonoteatro.com/evento/01a23757-d4df-7000-8ecd-2f123281197c",
-   "title": "Salvador Dali Infinito",
-   "text": "Salvador Dali Infinito Palacio De Gaviria Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-31",
-   "venue": "Palacio De Gaviria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
    "days": [
     "2026-12-24",
@@ -4054,6 +3983,56 @@
    "end": "2027-01-10",
    "venue": "Museo de la Felicidad",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
+   "days": [
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria",
+   "url": "https://www.abonoteatro.com/evento/01a23757-d4df-7000-8ecd-2f123281197c",
+   "title": "Salvador Dali Infinito",
+   "text": "Salvador Dali Infinito Palacio De Gaviria Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-31",
+   "venue": "Palacio De Gaviria",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -5831,27 +5810,6 @@
    "end": "2027-01-27",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c900-f99e-7326-bc66-5f28d5481ab6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#traumatizades-micro-abierto-espacio-gran-via": {
-   "days": [
-    "2026-12-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#traumatizades-micro-abierto-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/01a15da4-983d-70bb-8aad-e994f8fd463a",
-   "title": "TRAUMATIZADES. Micro abierto",
-   "text": "TRAUMATIZADES. Micro abierto Espacio Gran Vía Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-17",
-   "end": "2026-12-29",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a15da4-326e-7162-a4ed-511f04788d41%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8763,6 +8721,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-551d-7056-834f-f8fb6ea9ddeb",
+   "title": "Visto Y No Visto - Magia Con Álvaro",
+   "text": "Visto Y No Visto - Magia Con Álvaro Off Latina Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2024-05-04",
+   "end": "2027-03-27",
+   "venue": "Off Latina",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed671-a199-72f0-9efa-c9aaf47978a3%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-24T10:46:00.690624+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#ardo-en-magia-la-bruja-canalla": {
    "days": [
     "2027-01-03",
@@ -9851,30 +9834,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
-   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-24",
@@ -9946,6 +9905,30 @@
    "end": "2026-12-31",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-4e2a-7350-892f-65a10df2b8c4%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
+   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []

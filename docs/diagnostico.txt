@@ -1,4 +1,4 @@
-Actualizado: 2026-12-24T09:44:26.731333+00:00
+Actualizado: 2026-12-24T10:46:00.690624+00:00
 
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
@@ -54,7 +54,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (280)
+EVENTOS SIN NOTA (279)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -132,7 +132,6 @@ Estupefacto [La Otra Movida]
 FIN DE IMPRO [Collage Burlesque]
 Fuego & Frecuencia [Sala Zenith]
 GEN X [Teatro Arlequín Gran Vía]
-GENERACION 2000 [Yasta Club]
 GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO [Recinto Ferial De Alcobendas]
 GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas]
 HISTÓRICAS PERDIDAS [Teatro De Las Aguas]
@@ -274,7 +273,6 @@ THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei]
 TOC [Espacio Broadway]
 TODO INCLUIDO [La Butaca Amarilla]
 TOLEDO NAVIDEÑO [Plaza De Zocodover (Toledo)]
-TRAUMATIZADES. Micro abierto [Espacio Gran Vía]
 TRIBUTO A NINA SIMONE - EUNICE [Sala Galileo Galilei]
 Tablao Flamenco - Vallekas Flamenka [Taberna Flamenca El Cortijo]
 Talento Para Matar [Mk2 Palacio De Hielo]
@@ -311,6 +309,7 @@ Visita Gran Castillo De Pedraza [Gran Castillo De Pedraza]
 Visita Guiada A Atienza [Atienza]
 Visita Guiada A Sigüenza. La Ciudad Del Doncel [Sigüenza]
 Visita Guiada Aranjuez [Aranjuez]
+Visto Y No Visto - Magia Con Álvaro [Off Latina]
 Whitney Houston Hologram Tour [Gran Teatro Caixabank Príncipe Pío]
 Y tú, qué buscas? [Sala Komodia]
 YELMO CINES ESPAÑA [Cine Yelmo]
