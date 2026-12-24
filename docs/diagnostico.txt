@@ -1,12 +1,10 @@
-Actualizado: 2026-12-24T12:45:03.630933+00:00
+Actualizado: 2026-12-24T13:52:20.572022+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 2. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
@@ -33,7 +31,7 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (27)
+COINCIDENCIAS APROXIMADAS (26)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
@@ -41,7 +39,6 @@ Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Prínci
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Atrápalo: «Inmaduro a los 50» [La Butaca Amarilla]  ≈  «Nacho.G - Inmaduro a los 50»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
-Fever: «Ni Aunque La Muerte Nos Separe» [Espacio Gran Vía]  ≈  «Ni aunque la muerte nos separe en Espacio Gran Vía»
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
@@ -62,7 +59,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (279)
+EVENTOS SIN NOTA (277)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -92,7 +89,6 @@ Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Bar
 Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
-CONCIERTO DE AÑO NUEVO [Gran Teatro Caixabank Príncipe Pío]
 CONCIERTO DE NAVIDAD CON SWING "TRIBUTO A LUIS MIGUEL Y BUBLÉ" [Sala La Imaginaria]
 CONCIERTO DE SALSA CUBANA con William Vivanco [Sala La Imaginaria]
 CONCIERTODE NAVIDAD "ROCK CON ñ" [The New Valdemoro El Restón]
@@ -225,7 +221,6 @@ Museo de la Felicidad [Museo de la Felicidad]
 Mágicas Navidades + Ice Festival [Parque Mágicas Navidades]
 NI TRUCO NI TRATO [Teatro Arlequín Gran Vía]
 NO MIRES ATRÁS... [Espacio Broadway]
-NUNCA ES TARDE [La Bruja Canalla]
 NUTRICIÓN CONSCIENTE: TALLER DE NUTRICIÓN ANTINFLAMATORIA PARA LA SALUD [Feel Strong (Navalcarnero)]
 Naturrarezas [La Bruja Canalla]
 Navidad En El Hipódromo: Jornadas Family Days [Hipódromo De La Zarzuela]
@@ -343,6 +338,5 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (2)
-CONCIERTO DE AÑO NUEVO [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
 El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras

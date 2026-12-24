@@ -2692,39 +2692,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#ni-aunque-la-muerte-nos-separe-espacio-gran-via": {
-   "days": [
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ni-aunque-la-muerte-nos-separe-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-1bc7-72c5-8480-0da8710186e1",
-   "title": "Ni Aunque La Muerte Nos Separe",
-   "text": "Ni Aunque La Muerte Nos Separe Espacio Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-05-09",
-   "end": "2027-01-23",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ffad4-026f-7308-900d-b1011c51adc8%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-23T11:36:16.005026+00:00",
-   "rating": {
-    "score": 9.4,
-    "count": 18,
-    "url": "https://feverup.com/m/637126"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.4,
-     "count": 18,
-     "url": "https://feverup.com/m/637126",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#luisa-sala-de-teatro-bululu2120": {
    "days": [
     "2027-01-23"
@@ -3268,29 +3235,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#concierto-de-ano-nuevo-gran-teatro-caixabank-principe-pio": {
-   "days": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#concierto-de-ano-nuevo-gran-teatro-caixabank-principe-pio",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-df5d-72b9-aefb-7a7a68d1abd5",
-   "title": "CONCIERTO DE AÑO NUEVO",
-   "text": "CONCIERTO DE AÑO NUEVO Gran Teatro Caixabank Príncipe Pío Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2021-12-31",
-   "end": "2027-01-03",
-   "venue": "Gran Teatro Caixabank Príncipe Pío",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edb00-9c22-70c1-a35c-cd6f638dd228%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-24T12:45:03.630933+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#high-school-musical-el-tributo-axel-hotel-madrid": {
    "days": [
     "2027-01-02"
@@ -3408,36 +3352,6 @@
    "venue": "Sala Galileo Galilei",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a29dd2-0954-73db-b744-163040dadb63%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T13:01:16.316610+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul": {
-   "days": [
-    "2026-12-24",
-    "2026-12-31",
-    "2027-01-05",
-    "2027-01-10",
-    "2027-01-15",
-    "2027-01-17",
-    "2027-01-22",
-    "2027-01-24",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul",
-   "url": "https://www.abonoteatro.com/evento/01a1a0a1-c232-724d-94a0-23a9cc5af85d",
-   "title": "Circo Quiros - Esencia",
-   "text": "Circo Quiros - Esencia Circo Quirós (Junto Cc Isla Azul) Infantil / Familiar",
-   "category": "Infantil / Familiar",
-   "categories": [
-    "Circo / Cabaret",
-    "Infantil / Familiar"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-02-07",
-   "venue": "Circo Quirós (Junto Cc Isla Azul)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0a0-a377-71b5-b331-c6c8672bf534%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -3674,6 +3588,36 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul": {
+   "days": [
+    "2026-12-24",
+    "2026-12-31",
+    "2027-01-05",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-24",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul",
+   "url": "https://www.abonoteatro.com/evento/01a1a0a1-c232-724d-94a0-23a9cc5af85d",
+   "title": "Circo Quiros - Esencia",
+   "text": "Circo Quiros - Esencia Circo Quirós (Junto Cc Isla Azul) Infantil / Familiar",
+   "category": "Infantil / Familiar",
+   "categories": [
+    "Circo / Cabaret",
+    "Infantil / Familiar"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-02-07",
+   "venue": "Circo Quirós (Junto Cc Isla Azul)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0a0-a377-71b5-b331-c6c8672bf534%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#gran-circo-holiday-suenos-bajo-la-carpa-recinto-ferial-de-alcobendas": {
    "days": [
@@ -4191,27 +4135,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-bruja-canalla": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a1355c-726e-7005-9b4d-aa1265599a80",
-   "title": "NUNCA ES TARDE",
-   "text": "NUNCA ES TARDE La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-30",
-   "end": "2026-12-26",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1355c-0c46-7265-be31-8d8bf99dbaf4%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
    "days": [
     "2026-12-26",
@@ -4694,6 +4617,27 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor": {
+   "days": [
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-b72e-73dc-9c26-662f7448ff47",
+   "title": "Sin Secuelas Aparentes",
+   "text": "Sin Secuelas Aparentes La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-04-30",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1830-0e93-7384-a97a-0725ce579fa6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-26",
@@ -4936,61 +4880,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
-   "title": "Hechizos Open Mic",
-   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#rafa-carmona-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
@@ -5498,6 +5387,61 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
+   "title": "Hechizos Open Mic",
+   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-25",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#escuchamos-y-juzgamos-espacio-gran-via": {
    "days": [
@@ -7643,27 +7587,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor": {
-   "days": [
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-b72e-73dc-9c26-662f7448ff47",
-   "title": "Sin Secuelas Aparentes",
-   "text": "Sin Secuelas Aparentes La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-04-30",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1830-0e93-7384-a97a-0725ce579fa6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-trainer-la-parroquia-del-humor": {
    "days": [
     "2027-01-23"
@@ -9558,6 +9481,81 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
+   "title": "En Toledo: Cinesur Luz Del Tajo",
+   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Toledo",
+   "start": "2019-04-22",
+   "end": "2027-02-25",
+   "venue": "Centro Comercial Luz Del Tajo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-cb02-73d3-8bd7-826b7805642a",
+   "title": "Mk2 Cine Paz",
+   "text": "Mk2 Cine Paz Mk2 Cine Paz Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2024-10-28",
+   "end": "2027-02-25",
+   "venue": "Mk2 Cine Paz",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f5-594f-716f-8266-c0b875d86322%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#en-fuengirola-mk2-cinesur-miramar-mk2-cinesur-miramar-fuengirola": {
    "days": [
     "2026-12-24",
@@ -9634,81 +9632,6 @@
    "end": "2027-02-25",
    "venue": "Mk2 Cinesur El Ingenio",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed79a-5d5d-7122-a123-4ee258a234dc%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
-   "title": "En Toledo: Cinesur Luz Del Tajo",
-   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Toledo",
-   "start": "2019-04-22",
-   "end": "2027-02-25",
-   "venue": "Centro Comercial Luz Del Tajo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-cb02-73d3-8bd7-826b7805642a",
-   "title": "Mk2 Cine Paz",
-   "text": "Mk2 Cine Paz Mk2 Cine Paz Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2024-10-28",
-   "end": "2027-02-25",
-   "venue": "Mk2 Cine Paz",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f5-594f-716f-8266-c0b875d86322%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -19689,5 +19612,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-24T12:45:03.630933+00:00"
+ "atra_list_try": "2026-12-24T13:52:20.572022+00:00"
 }
