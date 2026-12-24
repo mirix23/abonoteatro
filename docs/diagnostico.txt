@@ -1,14 +1,16 @@
-Actualizado: 2026-12-24T14:42:31.111183+00:00
+Actualizado: 2026-12-24T15:40:26.540831+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
-Sitemap de Atrápalo: 3281 fichas
-Catálogo: 3290 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
-Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
+AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
+Catálogo: 50 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas del catálogo con 'pegados': ninguna
 
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
+IMDb: 4 películas consultadas, 2 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -339,4 +341,4 @@ Zanahoria [Parada 42]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
 POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
-El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> el-juego-de-la-mente-magia-mental-con-ariel-hamui: no se pudo leer la ficha
+El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras

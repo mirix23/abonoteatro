@@ -9500,81 +9500,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
-   "title": "En Toledo: Cinesur Luz Del Tajo",
-   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Toledo",
-   "start": "2019-04-22",
-   "end": "2027-02-25",
-   "venue": "Centro Comercial Luz Del Tajo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-cb02-73d3-8bd7-826b7805642a",
-   "title": "Mk2 Cine Paz",
-   "text": "Mk2 Cine Paz Mk2 Cine Paz Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2024-10-28",
-   "end": "2027-02-25",
-   "venue": "Mk2 Cine Paz",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f5-594f-716f-8266-c0b875d86322%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#en-fuengirola-mk2-cinesur-miramar-mk2-cinesur-miramar-fuengirola": {
    "days": [
     "2026-12-24",
@@ -9651,6 +9576,81 @@
    "end": "2027-02-25",
    "venue": "Mk2 Cinesur El Ingenio",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed79a-5d5d-7122-a123-4ee258a234dc%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
+   "title": "En Toledo: Cinesur Luz Del Tajo",
+   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Toledo",
+   "start": "2019-04-22",
+   "end": "2027-02-25",
+   "venue": "Centro Comercial Luz Del Tajo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-cb02-73d3-8bd7-826b7805642a",
+   "title": "Mk2 Cine Paz",
+   "text": "Mk2 Cine Paz Mk2 Cine Paz Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2024-10-28",
+   "end": "2027-02-25",
+   "venue": "Mk2 Cine Paz",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f5-594f-716f-8266-c0b875d86322%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9740,80 +9740,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#el-gato-con-sombrero-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-gato-con-sombrero-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a1d760-2d87-723a-9732-68edabf6df42",
-   "title": "El Gato Con Sombrero",
-   "text": "El Gato Con Sombrero Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-16",
-   "end": "2026-12-31",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d760-2d7b-7008-9c18-7119c676ee77%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
-   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-4e4a-71eb-af63-1261110d7f1e",
-   "title": "Talento Para Matar",
-   "text": "Talento Para Matar Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-4e2a-7350-892f-65a10df2b8c4%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-24",
@@ -9839,6 +9765,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#el-gato-con-sombrero-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-gato-con-sombrero-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a1d760-2d87-723a-9732-68edabf6df42",
+   "title": "El Gato Con Sombrero",
+   "text": "El Gato Con Sombrero Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-16",
+   "end": "2026-12-31",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d760-2d7b-7008-9c18-7119c676ee77%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#ratones-al-ataque-operacion-navidad-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-28",
@@ -9859,6 +9810,31 @@
    "end": "2026-12-31",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1fb6c-b456-72bb-881d-13a378cc5eaf%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#talento-para-matar-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-4e4a-71eb-af63-1261110d7f1e",
+   "title": "Talento Para Matar",
+   "text": "Talento Para Matar Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-4e2a-7350-892f-65a10df2b8c4%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9919,6 +9895,30 @@
      "url": "https://www.imdb.com/title/tt35511966/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
+   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#misterioso-asesinato-en-manhattan-v-o-s-e-mk2-palacio-de-hielo": {
    "days": [
@@ -15588,7 +15588,7 @@
    "orig": "",
    "year": null,
    "title": "2001: Una Odisea Del Espacio (V.O.S.E.)",
-   "imdb_at": "2026-12-22T14:49:50.617971+00:00"
+   "imdb_at": "2026-12-24T15:40:26.540831+00:00"
   },
   "ahora suegros son ellos": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15735,7 +15735,7 @@
    "orig": "",
    "year": null,
    "title": "Misterioso Asesinato En Manhattan (V.O.S.E.)",
-   "imdb_at": "2026-12-22T14:49:50.617971+00:00"
+   "imdb_at": "2026-12-24T15:40:26.540831+00:00"
   },
   "mk2 cine paz": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15763,11 +15763,18 @@
   },
   "preestreno exclusivo fjord vose": {
    "at": "2026-12-22T14:49:50.617971+00:00",
-   "srcs": [],
+   "srcs": [
+    {
+     "source": "IMDb",
+     "score": 7.4,
+     "count": 16330,
+     "url": "https://www.imdb.com/title/tt35410859/"
+    }
+   ],
    "orig": "",
    "year": null,
    "title": "Preestreno exclusivo: FJORD (VOSE)",
-   "imdb_at": "2026-12-22T14:49:50.617971+00:00"
+   "imdb_at": "2026-12-24T15:40:26.540831+00:00"
   },
   "primavera": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15807,11 +15814,18 @@
   },
   "sesion exclusiva fjord": {
    "at": "2026-12-22T14:49:50.617971+00:00",
-   "srcs": [],
+   "srcs": [
+    {
+     "source": "IMDb",
+     "score": 7.4,
+     "count": 16330,
+     "url": "https://www.imdb.com/title/tt35410859/"
+    }
+   ],
    "orig": "",
    "year": null,
    "title": "Sesión exclusiva: FJORD",
-   "imdb_at": "2026-12-22T14:49:50.617971+00:00"
+   "imdb_at": "2026-12-24T15:40:26.540831+00:00"
   },
   "talento para matar": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -19631,5 +19645,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-24T14:42:31.111183+00:00"
+ "atra_list_try": "2026-12-24T15:40:26.540831+00:00"
 }
