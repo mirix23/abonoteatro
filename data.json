@@ -4775,7 +4775,7 @@
    ],
    "province": "Madrid",
    "start": "2026-12-08",
-   "end": "2026-12-26",
+   "end": "2027-01-23",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f463-de07-702a-a7a8-aaa60cf68430%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -8451,6 +8451,25 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#el-juego-de-la-mente-magia-mental-con-ariel-hamui-teatro-escondido-gran-via": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#el-juego-de-la-mente-magia-mental-con-ariel-hamui-teatro-escondido-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-3226-70d6-a630-80dcec782b0d",
+   "title": "El Juego De La Mente - Magia Mental Con Ariel Hamui",
+   "text": "El Juego De La Mente - Magia Mental Con Ariel Hamui Teatro Escondido Gran Vía Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-04-01",
+   "end": "2026-12-26",
+   "venue": "Teatro Escondido Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed66e-ae2d-739a-b3d3-9fe5e78c3566%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-24T11:39:33.811078+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#laberinto-de-ilusion-off-latina": {
    "days": [
     "2026-12-26",
@@ -9834,31 +9853,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-24",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
-   "title": "Ahora Los Suegros Son Ellos",
-   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-31",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-gato-con-sombrero-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-24",
@@ -9880,6 +9874,30 @@
    "end": "2026-12-31",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d760-2d7b-7008-9c18-7119c676ee77%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
+   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9909,26 +9927,27 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
+  "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-24",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
-   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
-   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
+   "href": "https://www.abonoteatro.com/programacion#ahora-los-suegros-son-ellos-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-29d3-720e-8ff3-34502c047230",
+   "title": "Ahora Los Suegros Son Ellos",
+   "text": "Ahora Los Suegros Son Ellos Mk2 Palacio De Hielo Cine",
    "category": "Cine",
    "categories": [
     "Cine"
    ],
    "province": "Madrid",
    "start": "2026-12-21",
-   "end": "2026-12-30",
+   "end": "2026-12-31",
    "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-29c8-712a-ad6b-2f34abec50a6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -19802,7 +19821,13 @@
    "v": 4,
    "at": "2026-12-23T21:29:34.369080+00:00",
    "ok": false
+  },
+  "https://www.atrapalo.com/entradas/el-juego-de-la-mente-magia-mental-con-ariel-hamui_e4943466/": {
+   "v": 4,
+   "at": "2026-12-24T11:39:33.811078+00:00",
+   "ok": false,
+   "err": true
   }
  },
- "atra_list_try": "2026-12-24T06:51:22.886702+00:00"
+ "atra_list_try": "2026-12-24T11:39:33.811078+00:00"
 }

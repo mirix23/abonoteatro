@@ -1,6 +1,13 @@
-Actualizado: 2026-12-24T10:46:00.690624+00:00
+Actualizado: 2026-12-24T11:39:33.811078+00:00
 
-Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
+Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
+Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
+Sitemap de Atrápalo: 3281 fichas
+Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
+Catálogo: 3290 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 2s (límite 150s).
+Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+ERRORES DE LECTURA (primeros 8):
+  https://www.atrapalo.com/entradas/el-juego-de-la-mente-magia-mental-con-ariel-hamui_e4943466/ (navegador) -> Error: Page.title: Execution context was destroyed, most likely because of a navigation
 
 =====
 
@@ -54,7 +61,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (279)
+EVENTOS SIN NOTA (280)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -114,6 +121,7 @@ ELLAS [Espacio Broadway]
 El Director [Mk2 Palacio De Hielo]
 El Gato Con Sombrero [Mk2 Palacio De Hielo]
 El Imitador [Gran Teatro Pavón]
+El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía]
 El Reencuentro [Teatro De Las Aguas]
 El Show de Molina Gómez [La Bruja Canalla]
 El Tardeo De La Comedia [La Otra Movida]
@@ -335,4 +343,5 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía] -> el-juego-de-la-mente-magia-mental-con-ariel-hamui: no se pudo leer la ficha
