@@ -1,9 +1,12 @@
-Actualizado: 2026-12-23T22:13:09.549927+00:00
+Actualizado: 2026-12-24T06:51:22.886702+00:00
 
-Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 34 fichas con nota
+robots.txt de Atrápalo: no se pudo leer (RuntimeError: robots.txt bloqueado por la comprobación del navegador)
+Lista de espectáculos de Atrápalo: no permitida por su robots.txt (o no se pudo comprobar): no se usa
 Sitemap de Atrápalo: 3281 fichas
-Catálogo: 3290 fichas. Eventos por enlazar: 5. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
+Catálogo: 3281 fichas. Eventos por enlazar: 6. Fichas leídas: 5. Fallos de lectura HTTP: 0. Tiempo: 13s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
@@ -32,8 +35,8 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 COINCIDENCIAS APROXIMADAS (26)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
-Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
+Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Atrápalo: «Inmaduro a los 50» [La Butaca Amarilla]  ≈  «Nacho.G - Inmaduro a los 50»
@@ -47,13 +50,13 @@ Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈
 Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parece, en La Latina»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
-Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Atrápalo: «Te quiero… pero no es lo mismo» [La Parroquia Del Humor]  ≈  «Te quiero... pero no es lo mismo, en Huertas»
 Atrápalo: «Tati La Virgen Del Karma» [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]  ≈  «Tati Cruz - La Virgen del Karma»
 Atrápalo: «Te lo digo con cariño» [La Bruja Canalla]  ≈  «Te lo digo con cariño, en La Latina»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
 Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
+Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdini»
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
@@ -143,6 +146,7 @@ HISTÓRICAS PERDIDAS [Teatro De Las Aguas]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Himnos del Pop [Espacio Gran Vía]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
+Huertas Comedy Show [La Parroquia Del Humor]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impro Impar Show [Axel Hotel Madrid]
 Iphonsi Desconectado [Teatro Escondido Gran Vía]
@@ -221,7 +225,6 @@ Museo Lázaro Galdiano [Museo Lázaro Galdiano]
 Museo de la Felicidad [Museo de la Felicidad]
 Mágicas Navidades + Ice Festival [Parque Mágicas Navidades]
 NI TRUCO NI TRATO [Teatro Arlequín Gran Vía]
-NO HAY BURLAS CON EL AMOR [Corral Comedias Almagro (Ciudad Real)]
 NO MIRES ATRÁS... [Espacio Broadway]
 NUNCA ES TARDE [La Bruja Canalla]
 NUTRICIÓN CONSCIENTE: TALLER DE NUTRICIÓN ANTINFLAMATORIA PARA LA SALUD [Feel Strong (Navalcarnero)]
@@ -343,8 +346,8 @@ Zanahoria [Parada 42]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
 POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (5)
-LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío] -> luis-alvarez-un-angel-en-la-tierra: no se pudo leer la ficha
-Madame Blablasky [Off Latina] -> madame-blablasky: no se pudo leer la ficha
-Reiniciando [Teatro De Las Aguas] -> reiniciando: no se pudo leer la ficha
-THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei] -> the-all-night-long-big-band: no se pudo leer la ficha
-TRAUMATIZADES. Micro abierto [Espacio Gran Vía] -> traumatizades-micro-abierto: no se pudo leer la ficha
+LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío] -> luis-alvarez-un-angel-en-la-tierra: ficha sin opiniones
+Madame Blablasky [Off Latina] -> madame-blablasky: ficha sin opiniones
+Puro Imposible [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Reiniciando [Teatro De Las Aguas] -> reiniciando: ficha sin opiniones
+THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei] -> the-all-night-long-big-band: ficha sin opiniones
