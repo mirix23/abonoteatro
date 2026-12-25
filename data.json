@@ -2670,39 +2670,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas": {
-   "days": [
-    "2027-01-20",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/01a2361d-2e56-739c-92bd-a2842a2066e1",
-   "title": "DOÑA ROSITA LA NUESTRA",
-   "text": "DOÑA ROSITA LA NUESTRA Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-02",
-   "end": "2027-01-27",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2361c-7aa0-73e9-855a-ffe393b6a29c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 5.0,
-    "count": 5,
-    "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 5.0,
-     "count": 5,
-     "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#luisa-sala-de-teatro-bululu2120": {
    "days": [
     "2027-01-23"
@@ -2776,6 +2743,39 @@
    "first_seen": "2026-12-23T17:38:57.329700+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas": {
+   "days": [
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/01a2361d-2e56-739c-92bd-a2842a2066e1",
+   "title": "DOÑA ROSITA LA NUESTRA",
+   "text": "DOÑA ROSITA LA NUESTRA Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-02",
+   "end": "2027-01-27",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2361c-7aa0-73e9-855a-ffe393b6a29c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 5.0,
+    "count": 5,
+    "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 5.0,
+     "count": 5,
+     "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#ellas-espacio-broadway": {
    "days": [
@@ -19751,5 +19751,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-25T07:59:20.385112+00:00"
+ "atra_list_try": "2026-12-25T08:52:17.221799+00:00"
 }
