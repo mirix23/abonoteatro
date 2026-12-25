@@ -1,4 +1,4 @@
-Actualizado: 2026-12-25T11:34:12.487207+00:00
+Actualizado: 2026-12-25T12:40:02.435443+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
@@ -10,7 +10,6 @@ Fichas del catálogo con 'pegados': ninguna
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-IMDb: 2 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -33,8 +32,8 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 =====
 
 COINCIDENCIAS APROXIMADAS (26)
-Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
+Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
 Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
