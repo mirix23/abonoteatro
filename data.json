@@ -475,39 +475,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
-   "days": [
-    "2027-01-08",
-    "2027-01-22"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-fddd-700d-8371-7dea89a48dbe",
-   "title": "Piensa En Wilbur",
-   "text": "Piensa En Wilbur Teatro Serrano Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-10-18",
-   "end": "2027-02-19",
-   "venue": "Teatro Serrano",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed526-24ff-73cc-bdd1-5e823cc0b1e5%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 4.0,
-    "count": 4,
-    "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 4.0,
-     "count": 4,
-     "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
    "days": [
     "2027-01-03",
@@ -613,7 +580,7 @@
    ],
    "province": "Madrid",
    "start": "2021-12-31",
-   "end": "2027-01-03",
+   "end": "2027-01-01",
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edb00-9c22-70c1-a35c-cd6f638dd228%252Fraw&w=384&q=75",
    "first_seen": "2026-12-25T09:41:49.550275+00:00",
@@ -680,6 +647,39 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
+   "days": [
+    "2027-01-08",
+    "2027-01-22"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-fddd-700d-8371-7dea89a48dbe",
+   "title": "Piensa En Wilbur",
+   "text": "Piensa En Wilbur Teatro Serrano Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-10-18",
+   "end": "2027-02-19",
+   "venue": "Teatro Serrano",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed526-24ff-73cc-bdd1-5e823cc0b1e5%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 4.0,
+     "count": 4,
+     "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
    "days": [
@@ -3608,7 +3608,7 @@
    ],
    "province": "Madrid",
    "start": "2026-12-10",
-   "end": "2027-01-07",
+   "end": "2027-01-06",
    "venue": "Recinto Ferial De Alcobendas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a135fc-d9a4-70a5-b948-820ee5670801%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -3786,33 +3786,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "days": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
-   "title": "Sweet Space Museum – Diciembre",
-   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-02",
-   "end": "2026-12-31",
-   "venue": "Sweet Space Museum",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
    "days": [
     "2026-12-25",
@@ -3872,6 +3845,33 @@
    "end": "2027-01-10",
    "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
+   "days": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
+   "title": "Sweet Space Museum – Diciembre",
+   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-02",
+   "end": "2026-12-31",
+   "venue": "Sweet Space Museum",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8491,7 +8491,7 @@
    ],
    "province": "Madrid",
    "start": "2023-07-01",
-   "end": "2026-12-28",
+   "end": "2026-12-29",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e10-710e-716b-a862-8ab08543f4b0%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -19687,5 +19687,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-25T12:40:02.435443+00:00"
+ "atra_list_try": "2026-12-25T13:47:32.623633+00:00"
 }
