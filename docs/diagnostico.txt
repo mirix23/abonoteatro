@@ -1,7 +1,7 @@
-Actualizado: 2026-12-25T14:40:04.837024+00:00
+Actualizado: 2026-12-25T15:36:08.138317+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
+Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
 Catálogo: 50 fichas. Eventos por enlazar: 3. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).

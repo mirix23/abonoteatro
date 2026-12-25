@@ -648,39 +648,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
-   "days": [
-    "2027-01-08",
-    "2027-01-22"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-fddd-700d-8371-7dea89a48dbe",
-   "title": "Piensa En Wilbur",
-   "text": "Piensa En Wilbur Teatro Serrano Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-10-18",
-   "end": "2027-02-19",
-   "venue": "Teatro Serrano",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed526-24ff-73cc-bdd1-5e823cc0b1e5%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 4.0,
-    "count": 4,
-    "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 4.0,
-     "count": 4,
-     "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
    "days": [
     "2027-01-08",
@@ -921,6 +888,39 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
+   "days": [
+    "2027-01-08",
+    "2027-01-22"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-fddd-700d-8371-7dea89a48dbe",
+   "title": "Piensa En Wilbur",
+   "text": "Piensa En Wilbur Teatro Serrano Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-10-18",
+   "end": "2027-02-19",
+   "venue": "Teatro Serrano",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed526-24ff-73cc-bdd1-5e823cc0b1e5%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 4.0,
+     "count": 4,
+     "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#la-vida-es-sueno-el-bululu-teatro-serrano": {
    "days": [
@@ -3693,7 +3693,7 @@
    ],
    "province": "Madrid",
    "start": "2026-11-21",
-   "end": "2027-01-04",
+   "end": "2027-01-03",
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1eef6-682f-7345-8177-81c1a0cc6c4c%252Fraw&w=384&q=75",
    "first_seen": "2026-12-24T17:34:32.404565+00:00",
@@ -19687,5 +19687,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-25T14:40:04.837024+00:00"
+ "atra_list_try": "2026-12-25T15:36:08.138317+00:00"
 }
