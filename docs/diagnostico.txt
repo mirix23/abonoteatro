@@ -1,9 +1,7 @@
-Actualizado: 2026-12-25T09:41:49.550275+00:00
+Actualizado: 2026-12-25T10:39:11.253485+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 36 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
+Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
 Catálogo: 50 fichas. Eventos por enlazar: 3. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
@@ -12,22 +10,23 @@ Fichas del catálogo con 'pegados': ninguna
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-El Director -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-El Gato Con Sombrero -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-En Fuengirola: Mk2 Cinesur Miramar -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-En Toledo: Cinesur Luz Del Tajo -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-En Vélez-Málaga: Mk2 Cinesur El Ingenio -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-La Bola Negra -> IMDb 8.0 :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Los Juegos Del Hambre: Amanecer En La Cosecha -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Misterioso Asesinato En Manhattan (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Mk2 Cine Paz -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Nuevas Miradas De Cine Asiático -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Preestreno exclusivo: FJORD (VOSE) -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
+IMDb: 20 películas consultadas, 2 con nota
+2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+El Director -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+El Gato Con Sombrero -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+En Fuengirola: Mk2 Cinesur Miramar -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+En Toledo: Cinesur Luz Del Tajo -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+En Vélez-Málaga: Mk2 Cinesur El Ingenio -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+La Bola Negra -> IMDb 8.0 :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Los Juegos Del Hambre: Amanecer En La Cosecha -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Misterioso Asesinato En Manhattan (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Mk2 Cine Paz -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Nuevas Miradas De Cine Asiático -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Preestreno exclusivo: FJORD (VOSE) -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ratones Al Ataque: Operación Navidad -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
-Sesión exclusiva: FJORD -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
+Sesión exclusiva: FJORD -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
 YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 

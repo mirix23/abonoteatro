@@ -527,29 +527,38 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#concierto-de-ano-nuevo-gran-teatro-caixabank-principe-pio": {
+  "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
    "days": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
+    "2027-01-08",
+    "2027-01-22"
    ],
-   "href": "https://www.abonoteatro.com/programacion#concierto-de-ano-nuevo-gran-teatro-caixabank-principe-pio",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-df5d-72b9-aefb-7a7a68d1abd5",
-   "title": "CONCIERTO DE AÑO NUEVO",
-   "text": "CONCIERTO DE AÑO NUEVO Gran Teatro Caixabank Príncipe Pío Música",
-   "category": "Música",
+   "href": "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-fddd-700d-8371-7dea89a48dbe",
+   "title": "Piensa En Wilbur",
+   "text": "Piensa En Wilbur Teatro Serrano Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
    "categories": [
-    "Teatro / Teatro Musical",
-    "Música"
+    "Teatro / Teatro Musical"
    ],
    "province": "Madrid",
-   "start": "2021-12-31",
-   "end": "2027-01-03",
-   "venue": "Gran Teatro Caixabank Príncipe Pío",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edb00-9c22-70c1-a35c-cd6f638dd228%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-25T09:41:49.550275+00:00",
-   "rating": null,
-   "ratings": []
+   "start": "2025-10-18",
+   "end": "2027-02-19",
+   "venue": "Teatro Serrano",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed526-24ff-73cc-bdd1-5e823cc0b1e5%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 4.0,
+     "count": 4,
+     "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
    "days": [
@@ -627,38 +636,50 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
+  "https://www.abonoteatro.com/programacion#concierto-de-ano-nuevo-gran-teatro-caixabank-principe-pio": {
    "days": [
-    "2027-01-08",
-    "2027-01-22"
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
-   "href": "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-fddd-700d-8371-7dea89a48dbe",
-   "title": "Piensa En Wilbur",
-   "text": "Piensa En Wilbur Teatro Serrano Teatro / Teatro Musical",
+   "href": "https://www.abonoteatro.com/programacion#concierto-de-ano-nuevo-gran-teatro-caixabank-principe-pio",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-df5d-72b9-aefb-7a7a68d1abd5",
+   "title": "CONCIERTO DE AÑO NUEVO",
+   "text": "CONCIERTO DE AÑO NUEVO Gran Teatro Caixabank Príncipe Pío Música",
+   "category": "Música",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Música"
+   ],
+   "province": "Madrid",
+   "start": "2021-12-31",
+   "end": "2027-01-03",
+   "venue": "Gran Teatro Caixabank Príncipe Pío",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edb00-9c22-70c1-a35c-cd6f638dd228%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-25T09:41:49.550275+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
+   "days": [
+    "2027-01-25"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-c44e-717e-96f3-3d8e3dcc475d",
+   "title": "Semen",
+   "text": "Semen Teatro Arlequín Gran Vía Teatro / Teatro Musical",
    "category": "Teatro / Teatro Musical",
    "categories": [
     "Teatro / Teatro Musical"
    ],
    "province": "Madrid",
-   "start": "2025-10-18",
-   "end": "2027-02-19",
-   "venue": "Teatro Serrano",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed526-24ff-73cc-bdd1-5e823cc0b1e5%252Fraw&w=384&q=75",
+   "start": "2026-02-16",
+   "end": "2027-02-22",
+   "venue": "Teatro Arlequín Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed548-ce9a-73ed-93d1-c818b7c74a5b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 4.0,
-    "count": 4,
-    "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 4.0,
-     "count": 4,
-     "url": "https://www.atrapalo.com/entradas/piensa-en-wilbur_e4923423/"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
    "days": [
@@ -939,27 +960,6 @@
    "end": "2027-01-24",
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed517-97c4-7132-bd27-33ee75101e2f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
-   "days": [
-    "2027-01-25"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-c44e-717e-96f3-3d8e3dcc475d",
-   "title": "Semen",
-   "text": "Semen Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-02-16",
-   "end": "2027-02-22",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed548-ce9a-73ed-93d1-c818b7c74a5b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8461,7 +8461,7 @@
    ],
    "province": "Madrid",
    "start": "2023-07-01",
-   "end": "2026-12-29",
+   "end": "2026-12-28",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e10-710e-716b-a862-8ab08543f4b0%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -9682,14 +9682,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 7.4,
-    "count": 16211,
+    "count": 16558,
     "url": "https://www.imdb.com/title/tt35410859/"
    },
    "ratings": [
     {
      "source": "IMDb",
      "score": 7.4,
-     "count": 16211,
+     "count": 16558,
      "url": "https://www.imdb.com/title/tt35410859/"
     }
    ]
@@ -9735,14 +9735,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 7.4,
-    "count": 16211,
+    "count": 16558,
     "url": "https://www.imdb.com/title/tt35410859/"
    },
    "ratings": [
     {
      "source": "IMDb",
      "score": 7.4,
-     "count": 16211,
+     "count": 16558,
      "url": "https://www.imdb.com/title/tt35410859/"
     }
    ]
@@ -9888,14 +9888,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 8.0,
-    "count": 25421,
+    "count": 25896,
     "url": "https://www.imdb.com/title/tt35511966/"
    },
    "ratings": [
     {
      "source": "IMDb",
      "score": 8.0,
-     "count": 25421,
+     "count": 25896,
      "url": "https://www.imdb.com/title/tt35511966/"
     }
    ]
@@ -15623,16 +15623,16 @@
    "imdb_at": "2026-12-24T15:40:26.540831+00:00"
   },
   "ahora suegros son ellos": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Ahora Los Suegros Son Ellos",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "cine yelmo espana": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15644,79 +15644,79 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "cinesa espana": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Cinesa España",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "director": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "El Director",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "gato con sombrero": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "El Gato Con Sombrero",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "fuengirola mk2 cinesur miramar": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "En Fuengirola: Mk2 Cinesur Miramar",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "toledo cinesur luz tajo": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "En Toledo: Cinesur Luz Del Tajo",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "velez malaga mk2 cinesur ingenio": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "En Vélez-Málaga: Mk2 Cinesur El Ingenio",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "fatherland": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15728,15 +15728,15 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "bola negra": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [
     {
      "source": "IMDb",
      "score": 8.0,
-     "count": 25421,
+     "count": 25896,
      "url": "https://www.imdb.com/title/tt35511966/"
     }
    ],
@@ -15744,22 +15744,22 @@
    "year": null,
    "title": "La Bola Negra",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "juegos hambre amanecer cosecha": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "misterioso asesinato manhattan v o s e": {
    "at": "2026-12-22T14:49:50.617971+00:00",
@@ -15770,28 +15770,28 @@
    "imdb_at": "2026-12-24T15:40:26.540831+00:00"
   },
   "mk2 cine paz": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Mk2 Cine Paz",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "nuevas miradas cine asiatico": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Nuevas Miradas De Cine Asiático",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "preestreno exclusivo fjord vose": {
    "at": "2026-12-22T14:49:50.617971+00:00",
@@ -15818,7 +15818,7 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "ratones al ataque operacion navidad": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15830,7 +15830,7 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "scrooge fantasmas navidad": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15842,7 +15842,7 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "sesion exclusiva fjord": {
    "at": "2026-12-22T14:49:50.617971+00:00",
@@ -15869,39 +15869,39 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "2001 odisea espacio": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "2001: Una Odisea Del Espacio (V.O.S.E.)",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "misterioso asesinato manhattan": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Misterioso Asesinato En Manhattan (V.O.S.E.)",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "fjord": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-25T10:39:11.253485+00:00",
    "srcs": [
     {
      "source": "IMDb",
      "score": 7.4,
-     "count": 16211,
+     "count": 16558,
      "url": "https://www.imdb.com/title/tt35410859/"
     }
    ],
@@ -15909,10 +15909,10 @@
    "year": null,
    "title": "Preestreno exclusivo: FJORD (VOSE)",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T10:08:22.346593+00:00"
+   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "yelmo cines espana": {
    "at": "2026-12-23T16:40:13.096932+00:00",
@@ -19687,5 +19687,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-25T09:41:49.550275+00:00"
+ "atra_list_try": "2026-12-25T10:39:11.253485+00:00"
 }
