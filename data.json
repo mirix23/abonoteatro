@@ -1076,8 +1076,8 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f6f71-4f30-73c5-aad5-8fa8cb162792%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 7.0,
-    "count": 7,
+    "score": 5.9,
+    "count": 8,
     "url": "https://www.atrapalo.com/entradas/the-royal-gag-orchesta-yllana_e4950289/"
    },
    "ratings": [
@@ -1089,11 +1089,10 @@
      "approx": true
     },
     {
-     "source": "Teatro Madrid",
-     "score": 10.0,
-     "count": 4,
-     "url": "https://teatromadrid.com/espectaculo/the-royal-gag-orchestra",
-     "approx": true
+     "source": "Fever",
+     "score": 7.6,
+     "count": 5,
+     "url": "https://feverup.com/m/701158"
     }
    ]
   },
@@ -3533,8 +3532,8 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5f8-42ba-732d-9293-f6553c2cdabe%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 8.1,
-    "count": 24,
+    "score": 6.0,
+    "count": 6,
     "url": "https://www.atrapalo.com/entradas/bingo-la-noche-de-nicole_e4930270/"
    },
    "ratings": [
@@ -3543,12 +3542,6 @@
      "score": 6.0,
      "count": 6,
      "url": "https://www.atrapalo.com/entradas/bingo-la-noche-de-nicole_e4930270/"
-    },
-    {
-     "source": "Fever",
-     "score": 8.8,
-     "count": 18,
-     "url": "https://feverup.com/m/631964"
     }
    ]
   },
@@ -3605,28 +3598,6 @@
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a181ee-0d21-72e0-a326-7187e3eaf2d8%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#magia-familiar-conexion-con-el-mago-vic-sala-la-imaginaria": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magia-familiar-conexion-con-el-mago-vic-sala-la-imaginaria",
-   "url": "https://www.abonoteatro.com/evento/01a1d4b4-092c-7357-b7ef-54c7f5154006",
-   "title": "Magia Familiar, Conexión con el Mago Vic",
-   "text": "Magia Familiar, Conexión con el Mago Vic Sala La Imaginaria Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia",
-    "Infantil / Familiar"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "venue": "Sala La Imaginaria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d4b3-8dff-735b-9352-e618cb755ca0%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-23T14:44:10.644369+00:00",
    "rating": null,
    "ratings": []
   },
@@ -8026,14 +7997,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 9.9,
-    "count": 1279,
+    "count": 1282,
     "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
    },
    "ratings": [
     {
      "source": "Atrápalo",
      "score": 9.9,
-     "count": 1161,
+     "count": 1164,
      "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
     },
     {
@@ -9875,7 +9846,7 @@
   {
    "title": "Que Dios nos pille confesados - 4ª Temporada en Madrid",
    "score": 9,
-   "count": 956,
+   "count": 958,
    "url": "https://www.atrapalo.com/entradas/que-dios-nos-pille-confesados-4-temporada-en-madrid_e4896736/",
    "n": "que dios nos pille confesados 4a"
   },
@@ -9938,7 +9909,7 @@
   {
    "title": "Los Monólogos de El Golfo Comedy Club Príncipe de Vergara en Madrid",
    "score": 9,
-   "count": 1633,
+   "count": 1634,
    "url": "https://www.atrapalo.com/entradas/los-monologos-de-el-golfo-comedy-club-principe-de-vergara-en-madrid_e4922657/",
    "n": "monologos golfo comedy club principe vergara"
   },
@@ -9952,7 +9923,7 @@
   {
    "title": "Los Miserables",
    "score": 9.7,
-   "count": 117,
+   "count": 118,
    "url": "https://www.atrapalo.com/entradas/los-miserables_e4924141/",
    "n": "miserables"
   },
@@ -9966,7 +9937,7 @@
   {
    "title": "Si no lo veo, no lo creo",
    "score": 9.9,
-   "count": 1161,
+   "count": 1164,
    "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/",
    "n": "si no lo veo no lo creo"
   },
@@ -10006,6 +9977,13 @@
    "n": "cupido debe morir monologo amor gran via diego dano"
   },
   {
+   "title": "Generación Tuenti - Himar Armas",
+   "score": 9.5,
+   "count": 1761,
+   "url": "https://www.atrapalo.com/entradas/generacion-tuenti-himar-armas_e4949236/",
+   "n": "generacion tuenti himar armas"
+  },
+  {
    "title": "Wicked, el musical en Madrid",
    "score": 9.3,
    "count": 105,
@@ -10043,7 +10021,7 @@
   {
    "title": "Cluedo 1860: El Golem",
    "score": 9.8,
-   "count": 1403,
+   "count": 1405,
    "url": "https://www.atrapalo.com/entradas/cluedo-1860-el-golem_e4928226/",
    "n": "cluedo 1860 golem"
   },
@@ -10097,39 +10075,32 @@
    "n": "parque warner"
   },
   {
-   "title": "Tinder Sorpresa - Andreu Casanova, en Madrid",
-   "score": 9.2,
-   "count": 4300,
-   "url": "https://www.atrapalo.com/entradas/tinder-sorpresa-andreu-casanova-en-madrid_e4952070/",
-   "n": "tinder sorpresa andreu casanova"
-  },
-  {
-   "title": "Álex Clavero - En directo",
-   "score": 9.4,
-   "count": 7,
-   "url": "https://www.atrapalo.com/entradas/alex-clavero-en-directo_e4949552/",
-   "n": "alex clavero directo"
+   "title": "Los Monólogos de El Golfo Goya 43 en Madrid",
+   "score": 8.8,
+   "count": 4340,
+   "url": "https://www.atrapalo.com/entradas/los-monologos-de-el-golfo-goya-43-en-madrid_e4855895/",
+   "n": "monologos golfo goya 43"
   }
  ],
- "atrapalo_at": "2026-12-25T09:41:49.550275+00:00",
+ "atrapalo_at": "2026-12-25T22:01:34.844106+00:00",
  "tm": {
   "101-dalmatas": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/101-dalmatas",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "adulto-en-practicas": {
    "score": 10.0,
-   "count": 2,
+   "count": 3,
    "url": "https://teatromadrid.com/espectaculo/adulto-en-practicas",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "alta-comedia": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/alta-comedia",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "aventuras-de-piratas": {
    "score": null,
@@ -10141,7 +10112,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/bingo-la-noche-de-nicole",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "platea": {
    "score": null,
@@ -10153,19 +10124,19 @@
    "score": 10.0,
    "count": 2,
    "url": "https://teatromadrid.com/espectaculo/calles-que-van-a-dar-al-mar",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "una-navidad-con-swing": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/una-navidad-con-swing",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "rock-con-n": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/rock-con-n",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "cabaret": {
    "score": null,
@@ -10177,7 +10148,7 @@
    "score": 6.0,
    "count": 1,
    "url": "https://teatromadrid.com/espectaculo/canajazz",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "capi-y-sus-capicosas": {
    "score": null,
@@ -10195,7 +10166,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/chap-magic-la-magia-de-la-navidad",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "esencia": {
    "score": 10.0,
@@ -10219,19 +10190,19 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/con-monty-y-a-lo-loco",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "comicos-censurados": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/comicos-censurados",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "dani-delacamara-gilipolleces-inteligentes": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/dani-delacamara-gilipolleces-inteligentes",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "destinos": {
    "score": null,
@@ -10243,7 +10214,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/dona-rosita-la-nuestra",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "david-asecas": {
    "score": null,
@@ -10273,13 +10244,13 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/divorciados-al-borde-de-un-ataque-de-nervios",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "dos-gordos-muy-grasiosos": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/dos-gordos-muy-grasiosos",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "encantado": {
    "score": null,
@@ -10291,7 +10262,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/el-muerto",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "el-psicologo-del-humor": {
    "score": 2.0,
@@ -10309,7 +10280,7 @@
    "score": 10.0,
    "count": 1,
    "url": "https://teatromadrid.com/espectaculo/el-ultimo-ensayo-de-lisistrata",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "el-nino-y-la-bestia": {
    "score": null,
@@ -10327,31 +10298,31 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/el-imitador",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "el-reencuentro": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/el-reencuentro",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "el-ultimo-verso": {
    "score": 10.0,
    "count": 1,
    "url": "https://teatromadrid.com/espectaculo/el-ultimo-verso",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "en-la-penumbra": {
    "score": 10.0,
    "count": 1,
    "url": "https://teatromadrid.com/espectaculo/en-la-penumbra",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "especialistos": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/especialistos",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "extasis": {
    "score": null,
@@ -10363,7 +10334,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/feeling-good",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "gen-x": {
    "score": null,
@@ -10375,7 +10346,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/gran-circo-holiday",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "gag-movie": {
    "score": null,
@@ -10387,31 +10358,31 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/hipoteca-concebida",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "historicas-perdidas": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/historicas-perdidas",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "hechizos-open-mic": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/hechizos-open-mic",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "high-school-musical-el-tributo": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/high-school-musical-el-tributo",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "hilda-pena": {
    "score": 10.0,
    "count": 3,
    "url": "https://teatromadrid.com/espectaculo/hilda-pena",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "historias-desde-el-magi-alla-2-0": {
    "score": null,
@@ -10429,19 +10400,19 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/impro-impar-show",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "iphonsi-desconectado": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/iphonsi-desconectado",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "iphonsi-y-sus-multiples-aplicaciones": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/iphonsi-y-sus-multiples-aplicaciones",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "jacky-una-historia-de-piratas": {
    "score": null,
@@ -10453,67 +10424,67 @@
    "score": 6.0,
    "count": 2,
    "url": "https://teatromadrid.com/espectaculo/jaque-a-lo-imposible",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "joe-monty-magia-y-humor-muy-de-cerca": {
    "score": 10.0,
    "count": 1,
    "url": "https://teatromadrid.com/espectaculo/joe-monty-magia-y-humor-muy-de-cerca",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "jorge-bedoya-las-manos": {
    "score": 10.0,
    "count": 1,
    "url": "https://teatromadrid.com/espectaculo/jorge-bedoya-las-manos",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "la-vida-es-sueno-el-bululu": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/la-vida-es-sueno-el-bululu",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "laberinto-de-ilusion": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/laberinto-de-ilusion",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "little-lara-sings-the-blues": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/little-lara-sings-the-blues",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "lorca-en-la-habana": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/lorca-en-la-habana",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "luis-alvarez-cambia-tu-vida-en-un-segundo": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/luis-alvarez-cambia-tu-vida-en-un-segundo",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "luis-alvarez-un-angel-en-la-tierra-camaron": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/luis-alvarez-un-angel-en-la-tierra-camaron",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "la-casa-de-bernarda-alba": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/la-casa-de-bernarda-alba",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "la-habitacion": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/la-habitacion",
-   "at": "2026-12-22T12:06:30.388625+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "mi-vida": {
    "score": null,
@@ -10735,13 +10706,13 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/a-la-orilla-de-la-ile-saint-louis",
-   "at": "2026-12-22T12:40:05.397458+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "caballo-azul": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/caballo-azul",
-   "at": "2026-12-22T12:40:05.397458+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "mecano-tributo-un-ano-mas": {
    "score": null,
@@ -11059,7 +11030,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/magia-para-todos-chuly-fermagic",
-   "at": "2026-12-22T14:49:50.617971+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "david-guapo-quenonosfrunjanlafiesta2": {
    "score": null,
@@ -11107,13 +11078,13 @@
    "score": 2.0,
    "count": 1,
    "url": "https://teatromadrid.com/espectaculo/extasis-erotic-cabaret-show",
-   "at": "2026-12-22T15:51:24.859577+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "javier-luxor-fugaz": {
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/javier-luxor-fugaz",
-   "at": "2026-12-22T15:51:24.859577+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "holy-wood-band-la-magia-del-jazz-en-el-cine": {
    "score": null,
@@ -11125,7 +11096,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/historias-desde-el-magialla-2-0",
-   "at": "2026-12-22T15:51:24.859577+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "las-ventajas-de-conocerse": {
    "score": null,
@@ -11203,7 +11174,7 @@
    "score": null,
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/a-todo-ritmo",
-   "at": "2026-12-22T16:41:04.085228+00:00"
+   "at": "2026-12-25T22:01:34.844106+00:00"
   },
   "solteronas": {
    "score": null,
@@ -13260,7 +13231,7 @@
   {
    "title": "The Jury Experience – Travesía Mortal",
    "score": 7.4,
-   "count": 1307,
+   "count": 1309,
    "url": "https://feverup.com/m/382226",
    "n": "jury experience travesia mortal",
    "nv": "palacio prensa"
@@ -13306,28 +13277,28 @@
    "nv": "torres bermejas"
   },
   {
+   "title": "Tablao Opera Flamenca",
+   "score": 9.8,
+   "count": 114,
+   "url": "https://feverup.com/m/262021",
+   "n": "tablao opera flamenca",
+   "nv": "tablao opera flamenca"
+  },
+  {
    "title": "The Island of Neverland",
    "score": 9.4,
-   "count": 571,
+   "count": 574,
    "url": "https://feverup.com/m/741069",
    "n": "island of neverland",
    "nv": "espacio delicias"
   },
   {
    "title": "Degustación de cervezas + monólogo",
-   "score": 8,
-   "count": 11,
+   "score": 8.2,
+   "count": 12,
    "url": "https://feverup.com/m/643962",
    "n": "degustacion cervezas monologo",
    "nv": "otra movida"
-  },
-  {
-   "title": "Tablao Opera Flamenca",
-   "score": 9.8,
-   "count": 113,
-   "url": "https://feverup.com/m/262021",
-   "n": "tablao opera flamenca",
-   "nv": "tablao opera flamenca"
   },
   {
    "title": "Show de Flamenco con cena o consumición en La Carmela",
@@ -13346,14 +13317,6 @@
    "nv": "soho club"
   },
   {
-   "title": "Teatro Flamenco Madrid: Vive la experiencia del Flamenco",
-   "score": 9.6,
-   "count": 697,
-   "url": "https://feverup.com/m/76946",
-   "n": "teatro flamenco vive experiencia flamenco",
-   "nv": "teatro flamenco"
-  },
-  {
    "title": "We Will Rock You en Gran Teatro Caixabank Príncipe Pío",
    "score": 9.2,
    "count": 257,
@@ -13362,28 +13325,12 @@
    "nv": "gran teatro caixabank principe pio"
   },
   {
-   "title": "Tablao flamenco + bebida en Sala Temple - Sala Temple - Show Tablao Flamenco Madrid",
+   "title": "Teatro Flamenco Madrid: Vive la experiencia del Flamenco",
    "score": 9.6,
-   "count": 55,
-   "url": "https://feverup.com/m/176924",
-   "n": "tablao flamenco bebida sala temple sala temple tablao flamenco",
-   "nv": ""
-  },
-  {
-   "title": "Espectáculo flamenco en La Cueva de Lola",
-   "score": 9.6,
-   "count": 773,
-   "url": "https://feverup.com/m/98029",
-   "n": "espectaculo flamenco cueva lola",
-   "nv": "cueva lola"
-  },
-  {
-   "title": "Cena buffet con barra libre de bebidas y espectáculo Drag",
-   "score": 9.6,
-   "count": 293,
-   "url": "https://feverup.com/m/100982",
-   "n": "cena buffet con barra libre bebidas espectaculo drag",
-   "nv": "gula gula"
+   "count": 697,
+   "url": "https://feverup.com/m/76946",
+   "n": "teatro flamenco vive experiencia flamenco",
+   "nv": "teatro flamenco"
   },
   {
    "title": "Cabaret El Musical",
@@ -13394,9 +13341,41 @@
    "nv": "espacio delicias"
   },
   {
+   "title": "Espectáculo flamenco en La Cueva de Lola",
+   "score": 9.6,
+   "count": 773,
+   "url": "https://feverup.com/m/98029",
+   "n": "espectaculo flamenco cueva lola",
+   "nv": "cueva lola"
+  },
+  {
+   "title": "Tablao flamenco + bebida en Sala Temple - Sala Temple - Show Tablao Flamenco Madrid",
+   "score": 9.6,
+   "count": 55,
+   "url": "https://feverup.com/m/176924",
+   "n": "tablao flamenco bebida sala temple sala temple tablao flamenco",
+   "nv": ""
+  },
+  {
+   "title": "Cena buffet con barra libre de bebidas y espectáculo Drag",
+   "score": 9.6,
+   "count": 293,
+   "url": "https://feverup.com/m/100982",
+   "n": "cena buffet con barra libre bebidas espectaculo drag",
+   "nv": "gula gula"
+  },
+  {
+   "title": "Noches de Comedia en Plaza de España",
+   "score": 9.4,
+   "count": 466,
+   "url": "https://feverup.com/m/258929",
+   "n": "noches comedia plaza espana",
+   "nv": "soho club"
+  },
+  {
    "title": "Noche de monólogos en Pareja",
    "score": 9.0,
-   "count": 36,
+   "count": 37,
    "url": "https://feverup.com/m/645944",
    "n": "noche monologos pareja",
    "nv": "parroquia humor"
@@ -13418,28 +13397,28 @@
    "nv": "teatro escondido gran via"
   },
   {
-   "title": "Noches de Comedia en Plaza de España",
-   "score": 9.4,
-   "count": 466,
-   "url": "https://feverup.com/m/258929",
-   "n": "noches comedia plaza espana",
+   "title": "Adulto en Prácticas",
+   "score": 9.6,
+   "count": 35,
+   "url": "https://feverup.com/m/526491",
+   "n": "adulto practicas",
    "nv": "soho club"
+  },
+  {
+   "title": "Espectáculo de Flamenco en directo",
+   "score": 9.4,
+   "count": 18,
+   "url": "https://feverup.com/m/175671",
+   "n": "espectaculo flamenco directo",
+   "nv": "tablao flamenco tablas"
   },
   {
    "title": "Tardes de Tablao Flamenco",
    "score": 9.6,
-   "count": 131,
+   "count": 132,
    "url": "https://feverup.com/m/170016",
    "n": "tardes tablao flamenco",
    "nv": "centro cultural flamenco"
-  },
-  {
-   "title": "MagiLocuras 3.0",
-   "score": 9.8,
-   "count": 30,
-   "url": "https://feverup.com/m/478504",
-   "n": "magilocuras 3 0",
-   "nv": "sala houdini"
   },
   {
    "title": "Vespera, cabaret erótico en Axel Hotel",
@@ -13450,20 +13429,20 @@
    "nv": "axel hotel"
   },
   {
-   "title": "Espectáculo de Flamenco en directo",
-   "score": 9.2,
-   "count": 17,
-   "url": "https://feverup.com/m/175671",
-   "n": "espectaculo flamenco directo",
-   "nv": "tablao flamenco tablas"
-  },
-  {
    "title": "Espectáculo de flamenco local en Taberna el Cortijo",
    "score": 9.6,
    "count": 36,
    "url": "https://feverup.com/m/188916",
    "n": "espectaculo flamenco local taberna cortijo",
    "nv": "taberna flamenca cortijo"
+  },
+  {
+   "title": "MagiLocuras 3.0",
+   "score": 9.8,
+   "count": 30,
+   "url": "https://feverup.com/m/478504",
+   "n": "magilocuras 3 0",
+   "nv": "sala houdini"
   },
   {
    "title": "Show en el Tablao Flamenco 1911 + 1 Bebida de Bienvenida",
@@ -13498,6 +13477,14 @@
    "nv": "espacio gran via"
   },
   {
+   "title": "Puro imposible en la Sala Houdini",
+   "score": 9.8,
+   "count": 59,
+   "url": "https://feverup.com/m/182704",
+   "n": "puro imposible sala houdini",
+   "nv": "sala houdini"
+  },
+  {
    "title": "Los mejores Monólogos de Madrid",
    "score": 9.8,
    "count": 23,
@@ -13514,12 +13501,12 @@
    "nv": "sala houdini"
   },
   {
-   "title": "Adulto en Prácticas",
-   "score": 9.6,
-   "count": 35,
-   "url": "https://feverup.com/m/526491",
-   "n": "adulto practicas",
-   "nv": "soho club"
+   "title": "Bingo, El gran Bingo Drag en Ya´sta Club",
+   "score": 9.0,
+   "count": 91,
+   "url": "https://feverup.com/m/632426",
+   "n": "bingo gran bingo drag ya sta club",
+   "nv": "yasta club"
   },
   {
    "title": "El Monólogo de los 80s y 90s. RIE Y CANTA",
@@ -13530,20 +13517,20 @@
    "nv": "palacio prensa"
   },
   {
-   "title": "Puro imposible en la Sala Houdini",
-   "score": 9.8,
-   "count": 59,
-   "url": "https://feverup.com/m/182704",
-   "n": "puro imposible sala houdini",
-   "nv": "sala houdini"
-  },
-  {
    "title": "Mentalismo con Pablo Raijenstein en el Museo de Cera de Madrid",
    "score": 9.6,
    "count": 242,
    "url": "https://feverup.com/m/259761",
    "n": "mentalismo con pablo raijenstein museo cera",
    "nv": "museo cera"
+  },
+  {
+   "title": "La Noche de los Monólogos",
+   "score": 9.2,
+   "count": 76,
+   "url": "https://feverup.com/m/602467",
+   "n": "noche monologos",
+   "nv": "palacio prensa"
   },
   {
    "title": "La venganza de Don Mendo",
@@ -13570,14 +13557,6 @@
    "nv": "espacio gran via"
   },
   {
-   "title": "Bingo, El gran Bingo Drag en Ya´sta Club",
-   "score": 9.0,
-   "count": 91,
-   "url": "https://feverup.com/m/632426",
-   "n": "bingo gran bingo drag ya sta club",
-   "nv": "yasta club"
-  },
-  {
    "title": "Eva Soriano - DISFRUTONA",
    "score": 9.4,
    "count": 52,
@@ -13592,6 +13571,22 @@
    "url": "https://feverup.com/m/352597",
    "n": "casa bernarda alba microclasico",
    "nv": "teatro victoria"
+  },
+  {
+   "title": "Generación Tuenti - Himar Armas",
+   "score": 9.8,
+   "count": 62,
+   "url": "https://feverup.com/m/672359",
+   "n": "generacion tuenti himar armas",
+   "nv": "cine capitol gran via"
+  },
+  {
+   "title": "Monólogos en La Parroquia del Humor",
+   "score": 8.2,
+   "count": 97,
+   "url": "https://feverup.com/m/286280",
+   "n": "monologos parroquia humor",
+   "nv": "parroquia humor"
   },
   {
    "title": "¡RIE HASTA LLORAR!: Los Mejores Monólogos de Madrid",
@@ -13618,14 +13613,6 @@
    "nv": "soho club"
   },
   {
-   "title": "La Noche de los Monólogos",
-   "score": 9.2,
-   "count": 76,
-   "url": "https://feverup.com/m/602467",
-   "n": "noche monologos",
-   "nv": "palacio prensa"
-  },
-  {
    "title": "Magia, humor y lo que surja",
    "score": 9.6,
    "count": 60,
@@ -13642,28 +13629,12 @@
    "nv": "axel hotel"
   },
   {
-   "title": "Generación Tuenti - Himar Armas",
-   "score": 9.8,
-   "count": 62,
-   "url": "https://feverup.com/m/672359",
-   "n": "generacion tuenti himar armas",
-   "nv": "cine capitol gran via"
-  },
-  {
    "title": "P*tos Lunes",
    "score": 9.6,
    "count": 12,
    "url": "https://feverup.com/m/637082",
    "n": "p tos lunes",
    "nv": "espacio gran via"
-  },
-  {
-   "title": "El enfermo imaginario",
-   "score": 9.6,
-   "count": 54,
-   "url": "https://feverup.com/m/454990",
-   "n": "enfermo imaginario",
-   "nv": "teatro victoria"
   },
   {
    "title": "Promete: el monólogo de Agustín Balbi en Madrid",
@@ -13674,20 +13645,28 @@
    "nv": "soho club"
   },
   {
+   "title": "El enfermo imaginario",
+   "score": 9.6,
+   "count": 54,
+   "url": "https://feverup.com/m/454990",
+   "n": "enfermo imaginario",
+   "nv": "teatro victoria"
+  },
+  {
+   "title": "El Sexólogo del Humor",
+   "score": 9.8,
+   "count": 35,
+   "url": "https://feverup.com/m/655479",
+   "n": "sexologo humor",
+   "nv": "espacio gran via"
+  },
+  {
    "title": "¡Se acabó la Siesta! con Juan Moreno en Madrid",
    "score": 9.2,
    "count": 49,
    "url": "https://feverup.com/m/286513",
    "n": "se acabo siesta con juan moreno",
    "nv": "soho club"
-  },
-  {
-   "title": "¿Y si funciona? en Espacio Broadway Madrid",
-   "score": 9.2,
-   "count": 14,
-   "url": "https://feverup.com/m/666981",
-   "n": "si funciona espacio broadway",
-   "nv": "espacio broadway"
   },
   {
    "title": "La Otra Movida Comedy",
@@ -13698,6 +13677,14 @@
    "nv": "otra movida"
   },
   {
+   "title": "¿Y si funciona? en Espacio Broadway Madrid",
+   "score": 9.2,
+   "count": 14,
+   "url": "https://feverup.com/m/666981",
+   "n": "si funciona espacio broadway",
+   "nv": "espacio broadway"
+  },
+  {
    "title": "El Crimen de la Oficina",
    "score": 9.0,
    "count": 26,
@@ -13706,28 +13693,12 @@
    "nv": "espacio broadway"
   },
   {
-   "title": "Monólogos en La Parroquia del Humor",
-   "score": 8.2,
-   "count": 97,
-   "url": "https://feverup.com/m/286280",
-   "n": "monologos parroquia humor",
-   "nv": "parroquia humor"
-  },
-  {
    "title": "Drag Saturdays en Lola 09: brunch, bingo y drag queens",
    "score": 9.0,
    "count": 1157,
    "url": "https://feverup.com/m/91959",
    "n": "drag saturdays lola 09 brunch bingo drag queens",
    "nv": "lola 09"
-  },
-  {
-   "title": "El Sexólogo del Humor",
-   "score": 9.8,
-   "count": 35,
-   "url": "https://feverup.com/m/655479",
-   "n": "sexologo humor",
-   "nv": "espacio gran via"
   },
   {
    "title": "Los Tres Cerditos: Teatro infantil educativo",
@@ -13762,6 +13733,14 @@
    "nv": "axel hotel"
   },
   {
+   "title": "Cervecienta en Madrid",
+   "score": 9.2,
+   "count": 48,
+   "url": "https://feverup.com/m/261424",
+   "n": "cervecienta",
+   "nv": "soho club"
+  },
+  {
    "title": "Hamlet",
    "score": 9.8,
    "count": 133,
@@ -13778,20 +13757,20 @@
    "nv": "sala houdini"
   },
   {
+   "title": "El Rey de Trébol - Magia de cerca en la Sala Houdini",
+   "score": 10,
+   "count": 213,
+   "url": "https://feverup.com/m/184221",
+   "n": "rey trebol magia cerca sala houdini",
+   "nv": "sala houdini"
+  },
+  {
    "title": "Bingo Drag en Forajido Bar & Disco",
    "score": 9.0,
    "count": 23,
    "url": "https://feverup.com/m/478395",
    "n": "bingo drag forajido bar disco",
    "nv": "forajido bar disco"
-  },
-  {
-   "title": "Cervecienta en Madrid",
-   "score": 9.2,
-   "count": 47,
-   "url": "https://feverup.com/m/261424",
-   "n": "cervecienta",
-   "nv": "soho club"
   },
   {
    "title": "ESCUCHAMOS Y JUZGAMOS",
@@ -13818,44 +13797,20 @@
    "nv": "soho club"
   },
   {
-   "title": "Tampoco es para tanto, en Huertas",
-   "score": 8.8,
-   "count": 5,
-   "url": "https://feverup.com/m/349074",
-   "n": "tampoco es para tanto huertas",
-   "nv": "parroquia humor"
-  },
-  {
-   "title": "El Rey de Trébol - Magia de cerca en la Sala Houdini",
+   "title": "El Conde Montecristo",
    "score": 10,
-   "count": 213,
-   "url": "https://feverup.com/m/184221",
-   "n": "rey trebol magia cerca sala houdini",
-   "nv": "sala houdini"
+   "count": 35,
+   "url": "https://feverup.com/m/587315",
+   "n": "conde montecristo",
+   "nv": "teatro victoria"
   },
   {
-   "title": "BinGO! La noche de Nicole",
-   "score": 8.8,
-   "count": 18,
-   "url": "https://feverup.com/m/631964",
-   "n": "bingo noche nicole",
-   "nv": "axel hotel"
-  },
-  {
-   "title": "Soltera y entera en Madrid",
-   "score": 8.8,
-   "count": 10,
-   "url": "https://feverup.com/m/500299",
-   "n": "soltera entera",
-   "nv": "soho club"
-  },
-  {
-   "title": "Tarot Comedy",
-   "score": 8.6,
-   "count": 19,
-   "url": "https://feverup.com/m/636083",
-   "n": "tarot comedy",
-   "nv": "espacio gran via"
+   "title": "Drácula de Bram Stoker en el Teatro Victoria",
+   "score": 7.8,
+   "count": 26,
+   "url": "https://feverup.com/m/634486",
+   "n": "dracula bram stoker teatro victoria",
+   "nv": "teatro victoria"
   },
   {
    "title": "Cyrano de Bergerac",
@@ -13866,12 +13821,12 @@
    "nv": "teatro victoria"
   },
   {
-   "title": "El Conde Montecristo",
+   "title": "CORAZÓN EN REBAJAS",
    "score": 10,
-   "count": 35,
-   "url": "https://feverup.com/m/587315",
-   "n": "conde montecristo",
-   "nv": "teatro victoria"
+   "count": 7,
+   "url": "https://feverup.com/m/662247",
+   "n": "corazon rebajas",
+   "nv": "escalera jacob"
   },
   {
    "title": "Estrellas y soñar",
@@ -13882,28 +13837,12 @@
    "nv": "escalera jacob"
   },
   {
-   "title": "CORAZÓN EN REBAJAS",
-   "score": 10,
-   "count": 7,
-   "url": "https://feverup.com/m/662247",
-   "n": "corazon rebajas",
-   "nv": "escalera jacob"
-  },
-  {
    "title": "Luces de Bohemia en Madrid",
    "score": 9.6,
    "count": 5,
    "url": "https://feverup.com/m/684500",
    "n": "luces bohemia",
    "nv": "soho club"
-  },
-  {
-   "title": "Drácula de Bram Stoker en el Teatro Victoria",
-   "score": 7.8,
-   "count": 26,
-   "url": "https://feverup.com/m/634486",
-   "n": "dracula bram stoker teatro victoria",
-   "nv": "teatro victoria"
   },
   {
    "title": "Amor, signos y otras malas decisiones",
@@ -13930,20 +13869,12 @@
    "nv": "espacio broadway"
   },
   {
-   "title": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
-   "score": 8.8,
-   "count": 4366,
-   "url": "https://feverup.com/m/708013",
-   "n": "formula 1 lenovo gran premio espana",
-   "nv": "madring"
-  },
-  {
-   "title": "GENERALI Hexagon Cup - Madrid 2027",
-   "score": 9.2,
-   "count": 645,
-   "url": "https://feverup.com/m/777589",
-   "n": "generali hexagon cup",
-   "nv": "caja magica"
+   "title": "Spanish Horror Story",
+   "score": 9.4,
+   "count": 9,
+   "url": "https://feverup.com/m/632452",
+   "n": "spanish horror story",
+   "nv": "espacio gran via"
   },
   {
    "title": "Polar Sound Occident Festival 2027",
@@ -13956,18 +13887,34 @@
   {
    "title": "Pista de Hielo Westfield Parquesur by Javier Fernández",
    "score": 8,
-   "count": 118,
+   "count": 119,
    "url": "https://feverup.com/m/845579",
    "n": "pista hielo westfield parquesur by javier fernandez",
    "nv": "centro comercial westfield parquesur"
   },
   {
+   "title": "Museo Legends: The Home of Football",
+   "score": 9.0,
+   "count": 1402,
+   "url": "https://feverup.com/m/600820",
+   "n": "museo legends home of football",
+   "nv": "legends home of football"
+  },
+  {
    "title": "Palacio Real de Madrid",
    "score": 9.0,
-   "count": 26084,
+   "count": 26090,
    "url": "https://feverup.com/m/141988",
    "n": "palacio real",
    "nv": "palacio real"
+  },
+  {
+   "title": "SkyMas: Christmas Drone Shows en el Hipódromo de la Zarzuela",
+   "score": 9.0,
+   "count": 1050,
+   "url": "https://feverup.com/m/813044",
+   "n": "skymas christmas drone shows hipodromo zarzuela",
+   "nv": "hipodromo zarzuela"
   },
   {
    "title": "No eres tú, soy yo... pero tú también un poco",
@@ -13976,6 +13923,38 @@
    "url": "https://feverup.com/m/369569",
    "n": "no eres tu soy yo pero tu tambien poco",
    "nv": "soho club"
+  },
+  {
+   "title": "Tampoco es para tanto, en Huertas",
+   "score": 8.8,
+   "count": 5,
+   "url": "https://feverup.com/m/349074",
+   "n": "tampoco es para tanto huertas",
+   "nv": "parroquia humor"
+  },
+  {
+   "title": "Monólogos al Vermut, en Huertas",
+   "score": 8,
+   "count": 9,
+   "url": "https://feverup.com/m/362313",
+   "n": "monologos al vermut huertas",
+   "nv": "parroquia humor"
+  },
+  {
+   "title": "Soltera y entera en Madrid",
+   "score": 8.8,
+   "count": 10,
+   "url": "https://feverup.com/m/500299",
+   "n": "soltera entera",
+   "nv": "soho club"
+  },
+  {
+   "title": "Tarot Comedy",
+   "score": 8.6,
+   "count": 19,
+   "url": "https://feverup.com/m/636083",
+   "n": "tarot comedy",
+   "nv": "espacio gran via"
   },
   {
    "title": "Ligar en tiempos modernos en Soho Club Teatro",
@@ -13992,14 +13971,6 @@
    "url": "https://feverup.com/m/631996",
    "n": "noche conos",
    "nv": "espacio broadway"
-  },
-  {
-   "title": "Monólogos al Vermut, en Huertas",
-   "score": 8,
-   "count": 9,
-   "url": "https://feverup.com/m/362313",
-   "n": "monologos al vermut huertas",
-   "nv": "parroquia humor"
   },
   {
    "title": "OPEN BEER - Cómicos probando sus mierdas",
@@ -14066,12 +14037,52 @@
    "nv": "parroquia humor"
   },
   {
+   "title": "THE ROYAL GAG ORCHESTRA - YLLANA",
+   "score": 7.6,
+   "count": 5,
+   "url": "https://feverup.com/m/701158",
+   "n": "royal gag orchestra yllana",
+   "nv": "gran teatro caixabank principe pio"
+  },
+  {
+   "title": "New York New York: vive los éxitos de Broadway",
+   "score": 10,
+   "count": 8,
+   "url": "https://feverup.com/m/632004",
+   "n": "new york new york vive exitos broadway",
+   "nv": "espacio gran via"
+  },
+  {
    "title": "¡A Todo Ritmo!",
    "score": 9.8,
    "count": 14,
    "url": "https://feverup.com/m/631995",
    "n": "a todo ritmo",
    "nv": "yasta club"
+  },
+  {
+   "title": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
+   "score": 8.8,
+   "count": 4366,
+   "url": "https://feverup.com/m/708013",
+   "n": "formula 1 lenovo gran premio espana",
+   "nv": "madring"
+  },
+  {
+   "title": "GENERALI Hexagon Cup - Madrid 2027",
+   "score": 9.2,
+   "count": 645,
+   "url": "https://feverup.com/m/777589",
+   "n": "generali hexagon cup",
+   "nv": "caja magica"
+  },
+  {
+   "title": "Fantasía (bebés)",
+   "score": 10,
+   "count": 7,
+   "url": "https://feverup.com/m/663955",
+   "n": "fantasia",
+   "nv": "escalera jacob"
   },
   {
    "title": "Sal de mi mente",
@@ -14082,20 +14093,20 @@
    "nv": "escalera jacob"
   },
   {
+   "title": "Sobrenatural - Espectáculo de magia y mucho humor",
+   "score": 9.8,
+   "count": 61,
+   "url": "https://feverup.com/m/352596",
+   "n": "sobrenatural espectaculo magia mucho humor",
+   "nv": "teatro victoria"
+  },
+  {
    "title": "Inefable",
    "score": 9.8,
    "count": 13,
    "url": "https://feverup.com/m/353182",
    "n": "inefable",
    "nv": "teatro farandula"
-  },
-  {
-   "title": "Fantasía (bebés)",
-   "score": 10,
-   "count": 7,
-   "url": "https://feverup.com/m/663955",
-   "n": "fantasia",
-   "nv": "escalera jacob"
   },
   {
    "title": "Piedra, papel o tijera",
@@ -14130,12 +14141,12 @@
    "nv": "escalera jacob"
   },
   {
-   "title": "Sobrenatural - Espectáculo de magia y mucho humor",
-   "score": 9.8,
-   "count": 61,
-   "url": "https://feverup.com/m/352596",
-   "n": "sobrenatural espectaculo magia mucho humor",
-   "nv": "teatro victoria"
+   "title": "Mentiroso! Magia Mental",
+   "score": 9.4,
+   "count": 14,
+   "url": "https://feverup.com/m/662249",
+   "n": "mentiroso magia mental",
+   "nv": "escalera jacob"
   },
   {
    "title": "El Médium - Pablo Raijenstein",
@@ -14144,6 +14155,14 @@
    "url": "https://feverup.com/m/318953",
    "n": "medium pablo raijenstein",
    "nv": "teatro victoria"
+  },
+  {
+   "title": "Descarado, comedia mágica",
+   "score": 8.8,
+   "count": 5,
+   "url": "https://feverup.com/m/662189",
+   "n": "descarado comedia magica",
+   "nv": "escalera jacob"
   },
   {
    "title": "Imposible con Javier Luxor en Teatro Off Latina",
@@ -14184,22 +14203,6 @@
    "url": "https://feverup.com/m/571774",
    "n": "fugaz por javier luxor teatro off latina",
    "nv": "teatro off latina"
-  },
-  {
-   "title": "Mentiroso! Magia Mental",
-   "score": 9.4,
-   "count": 14,
-   "url": "https://feverup.com/m/662249",
-   "n": "mentiroso magia mental",
-   "nv": "escalera jacob"
-  },
-  {
-   "title": "Descarado, comedia mágica",
-   "score": 8.8,
-   "count": 5,
-   "url": "https://feverup.com/m/662189",
-   "n": "descarado comedia magica",
-   "nv": "escalera jacob"
   },
   {
    "title": "Numen (Hipnotismo)",
@@ -17562,17 +17565,17 @@
   },
   "https://www.abonoteatro.com/programacion#fugaz-por-javier-luxor-off-latina": {
    "v": 4,
-   "at": "2026-12-23T21:29:34.369080+00:00",
+   "at": "2026-12-25T22:01:34.844106+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#imposible-javier-luxor-off-latina": {
    "v": 4,
-   "at": "2026-12-23T21:29:34.369080+00:00",
+   "at": "2026-12-25T22:01:34.844106+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T21:29:34.369080+00:00",
+   "at": "2026-12-25T22:01:34.844106+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
@@ -17582,7 +17585,7 @@
   },
   "https://www.abonoteatro.com/programacion#la-magia-existe-alexander-main-teatro-escondido-gran-via": {
    "v": 4,
-   "at": "2026-12-23T21:29:34.369080+00:00",
+   "at": "2026-12-25T22:01:34.844106+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#movistar-estudiantes-temporada-2026-27-movistar-arena-baloncesto": {
@@ -19531,5 +19534,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-25T21:10:23.147521+00:00"
+ "atra_list_try": "2026-12-25T22:01:34.844106+00:00"
 }

@@ -1,9 +1,11 @@
-Actualizado: 2026-12-25T21:10:23.147521+00:00
+Actualizado: 2026-12-25T22:01:34.844106+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 36 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap de Atrápalo: 3313 fichas
-Catálogo: 3323 fichas. Eventos por enlazar: 41. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 3323 fichas. Eventos por enlazar: 5. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
@@ -30,12 +32,11 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (25)
+COINCIDENCIAS APROXIMADAS (24)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
-Teatro Madrid: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «the royal gag orchestra»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
 Atrápalo: «Inmaduro a los 50» [La Butaca Amarilla]  ≈  «Nacho.G - Inmaduro a los 50»
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
@@ -57,7 +58,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (276)
+EVENTOS SIN NOTA (275)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -191,7 +192,6 @@ Madame Blablasky [Off Latina]
 Maestrissimo - Yllana [Gran Teatro Caixabank Príncipe Pío]
 Magia A Lo Loco [Teatro Escondido Gran Vía]
 Magia De Cerca…Muy De Cerca [Sala Houdini]
-Magia Familiar, Conexión con el Mago Vic [Sala La Imaginaria]
 Magia en La Bruja Canalla [La Bruja Canalla]
 Magicomedia [Collage Burlesque]
 Mago Krestón [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
@@ -335,45 +335,9 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (41)
-100% Jurado, En Huertas [La Parroquia Del Humor] -> jurado-100-en-huertas: ficha sin opiniones
-Alucinante [Sala Houdini] -> alucinante: ficha sin opiniones
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (5)
 CONCIERTO DE AÑO NUEVO [Gran Teatro Caixabank Príncipe Pío] -> concierto-de-ano-nuevo: no se pudo leer la ficha | gran-concierto-de-ano-nuevo: ficha sin opiniones | concierto-de-ano-nuevo-de-viena: ficha sin opiniones
-Con Monty Y A Lo Loco [Sala Houdini] -> con-monty-y-a-lo-loco: ficha sin opiniones
-Disfruta: Magia mental [La Butaca Amarilla] -> disfruta-magia-mental-de-ariel-hamui: ficha sin opiniones
-Historias Desde El Magi-Allá 2.0. [Sala Houdini] -> historias-desde-el-magi-alla-2-0-: ficha sin opiniones
-Jaque A Lo Imposible [Sala Houdini] -> jaque-a-lo-imposible-magia-de-cerca-magia-y-humor-: ficha sin opiniones
-Joe Monty. Magia Y Humor Muy De Cerca [Sala Houdini] -> joe-monty-magia-y-humor-muy-de-cerca: ficha sin opiniones | magia-de-cerca-muy-de-cerca: ficha sin opiniones
-Juanka- Neurona [La Butaca Amarilla] -> juanka-neurona: ficha sin opiniones
-LABERINTO DE ILUSION [Off Latina] -> laberinto-de-ilusion: ficha sin opiniones
-La Impro De Mi Vida, En Huertas [La Parroquia Del Humor] -> la-impro-de-mi-vida-en-huertas: ficha sin opiniones | la-impro-de-mi-vida-en-la-otra-movida: ficha sin opiniones
-La Impro De Mi Vida, En La Otra Movida [La Otra Movida] -> la-impro-de-mi-vida-en-la-otra-movida: ficha sin opiniones | la-impro-de-mi-vida-en-huertas: ficha sin opiniones
-La Noche De Los Camareros, En Huertas [La Parroquia Del Humor] -> la-noche-de-los-camareros-en-huertas: ficha sin opiniones | la-noche-de-los-camareros: ficha sin opiniones
-La Noche De Los Camareros, En La Otra Movida [La Otra Movida] -> la-noche-de-los-camareros-en-la-otra-movida: ficha sin opiniones | la-noche-de-los-camareros: ficha sin opiniones
-Lo De Los Monólogos [Teatro Escondido Gran Vía] -> lo-de-los-monologos: ficha sin opiniones
-Lo De Menos Es El Nombre En La Otra Movida [La Otra Movida] -> lo-de-menos-es-el-nombre-en-la-otra-movida: ficha sin opiniones
-Lo de menos es el nombre [La Bruja Canalla] -> lo-de-menos-es-el-nombre-en-la-latina: ficha sin opiniones | lo-de-menos-es-el-nombre-en-huertas: ficha sin opiniones | lo-de-menos-es-el-nombre-en-la-otra-movida: ficha sin opiniones
-Magia A Lo Loco [Teatro Escondido Gran Vía] -> magia-a-lo-loco-eneko-gutierrez: ficha sin opiniones
-Magia en La Bruja Canalla [La Bruja Canalla] -> magia-en-la-bruja-canalla: ficha sin opiniones
-Magia, Humor Y Lo Que Surja [Sala Houdini] -> magia-humor-y-lo-que-surja: ficha sin opiniones | un-show-de-magia: ficha sin opiniones
-Manuel Alcalde - Close Fiction (un show de magia de cerca) [Sala Houdini] -> manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-: ficha sin opiniones
-Me Parto La Magia [La Butaca Amarilla] -> me-parto-la-magia: ficha sin opiniones
-Me Veo En Wallapop - Diego Arjona [Sala Houdini] -> diego-arjona-me-veo-en-wallapop: ficha sin opiniones
-Otras magias caperucita [La Bruja Canalla] -> «Otras magias Caperucita» [Vodevil Circus]: sala distinta (La Bruja Canalla ≠ Vodevil Circus) | otras-magias-caperucita-en-la-latina: ficha sin opiniones
-Palomitas Open Mic [La Otra Movida] -> palomitas-open-mic: ficha sin opiniones
-Piénsatelo Bien [Sala Houdini] -> piensatelo-bien: ficha sin opiniones
-SOLTERO Y ENTERO [Teatro De Las Aguas] -> soltero-y-entero: ficha sin opiniones
-Te lo digo con cariño [La Otra Movida] -> «Te lo digo con cariño, en La Latina» [La Bruja Canalla]: sala distinta (La Otra Movida ≠ La Bruja Canalla) | te-lo-digo-con-carino-en-la-otra-movida: ficha sin opiniones
-Te quiero… pero no es lo mismo [Parada 42] -> te-quiero-pero-no-es-lo-mismo-en-atocha: ficha sin opiniones | «Te quiero... pero no es lo mismo, en Huertas» [La Parroquia del Humor]: sala distinta (Parada 42 ≠ La Parroquia del Humor)
-Vermut Rojo Open Mic, en La Latina [La Bruja Canalla] -> vermut-rojo-open-mic-en-la-latina: ficha sin opiniones
-Visto Y No Visto - Magia Con Álvaro [Off Latina] -> visto-y-no-visto-magia-con-alvaro: ficha sin opiniones
-Ya soy abuelo, bro [La Bruja Canalla] -> ya-soy-abuelo-bro: ficha sin opiniones | ya-soy-abuelo-bro-en-atocha: ficha sin opiniones | ya-soy-abuelo-bro-en-la-latina: ficha sin opiniones | ya-soy-abuelo-bro-en-la-otra-movida: ficha sin opiniones
-Yo Solo Quería Un Pancito [La Otra Movida] -> yo-solo-queria-un-pancito: ficha sin opiniones | yo-solo-queria-un-pancito-en-la-latina: ficha sin opiniones | «Yo solo quería un pancito - Tati Cirese» [Teatro Escondido Gran Vía]: sala distinta (La Otra Movida ≠ Teatro Escondido Gran Vía) | yo-solo-queria-un-pancito-en-la-otra-movida: ficha sin opiniones
-Yo Solo Quería Un Pancito [Parada 42] -> yo-solo-queria-un-pancito: ficha sin opiniones | yo-solo-queria-un-pancito-en-la-latina: ficha sin opiniones | «Yo solo quería un pancito - Tati Cirese» [Teatro Escondido Gran Vía]: sala distinta (Parada 42 ≠ Teatro Escondido Gran Vía) | yo-solo-queria-un-pancito-en-la-otra-movida: ficha sin opiniones
-Yo no me arrastro [La Bruja Canalla] -> «Yo no me arrastro, lucho por lo nuestro» [La Otra Movida]: sala distinta (La Bruja Canalla ≠ La Otra Movida) | yo-no-me-arrastro-lucho-por-lo-nuestro-la-latina: ficha sin opiniones | yo-no-me-arrastro-lucho-por-lo-nuestro-en-atocha: ficha sin opiniones
-Yo no me arrastro, lucho por lo nuestro [Parada 42] -> «Yo no me arrastro, lucho por lo nuestro» [La Otra Movida]: sala distinta (Parada 42 ≠ La Otra Movida) | yo-no-me-arrastro-lucho-por-lo-nuestro-la-latina: ficha sin opiniones | yo-no-me-arrastro-lucho-por-lo-nuestro-en-atocha: ficha sin opiniones
-Yo solo quería un pancito [La Bruja Canalla] -> yo-solo-queria-un-pancito: ficha sin opiniones | yo-solo-queria-un-pancito-en-la-latina: ficha sin opiniones | «Yo solo quería un pancito - Tati Cirese» [Teatro Escondido Gran Vía]: sala distinta (La Bruja Canalla ≠ Teatro Escondido Gran Vía) | yo-solo-queria-un-pancito-en-la-otra-movida: ficha sin opiniones
-Yo, Ya De Chemi Moreno [La Otra Movida] -> yo-ya-chemi-moreno-en-la-otra-movida: ficha sin opiniones
-Yo, Ya De Chemi Moreno [La Parroquia Del Humor] -> yo-ya-chemi-moreno-en-la-otra-movida: ficha sin opiniones
-¡Esto Es Un Monólogo! En Huertas [La Parroquia Del Humor] -> esto-es-un-monologo-en-huertas: ficha sin opiniones
-¡Esto es un monólogo! [La Bruja Canalla] -> esto-es-un-monologo-en-la-latina: ficha sin opiniones | esto-es-un-monologo-en-huertas: ficha sin opiniones | esto-es-un-monologo-en-la-otra-movida: ficha sin opiniones
+Fugaz, Por Javier Luxor [Off Latina] -> fugaz-por-javier-luxor: ficha sin opiniones
+La Magia Existe – Alexander Main [Teatro Escondido Gran Vía] -> la-magia-existe-en-madrid: ficha sin opiniones
+Magia De Cerca…Muy De Cerca [Sala Houdini] -> magia-de-cerca-muy-de-cerca: ficha sin opiniones | grada-magica-magia-muy-de-cerca: ficha sin opiniones | joe-monty-magia-y-humor-muy-de-cerca: ficha sin opiniones
+¡Imposible! Javier Luxor [Off Latina] -> imposible-javier-luxor: ficha sin opiniones
