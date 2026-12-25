@@ -576,10 +576,32 @@
    ],
    "province": "Madrid",
    "start": "2021-12-31",
-   "end": "2027-01-01",
+   "end": "2027-01-02",
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edb00-9c22-70c1-a35c-cd6f638dd228%252Fraw&w=384&q=75",
    "first_seen": "2026-12-25T09:41:49.550275+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
+   "days": [
+    "2027-01-04",
+    "2027-01-25"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-c44e-717e-96f3-3d8e3dcc475d",
+   "title": "Semen",
+   "text": "Semen Teatro Arlequín Gran Vía Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-02-16",
+   "end": "2027-02-22",
+   "venue": "Teatro Arlequín Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed548-ce9a-73ed-93d1-c818b7c74a5b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -621,28 +643,6 @@
      "approx": true
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
-   "days": [
-    "2027-01-04",
-    "2027-01-25"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-c44e-717e-96f3-3d8e3dcc475d",
-   "title": "Semen",
-   "text": "Semen Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-02-16",
-   "end": "2027-02-22",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed548-ce9a-73ed-93d1-c818b7c74a5b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
    "days": [
@@ -1313,6 +1313,39 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-10",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque",
+   "url": "https://www.abonoteatro.com/evento/01a15381-1aed-7051-8504-7639c5c446a4",
+   "title": "FIN DE IMPRO",
+   "text": "FIN DE IMPRO Collage Burlesque Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-22",
+   "end": "2027-01-28",
+   "venue": "Collage Burlesque",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a183da-73ad-7147-884e-440840bef6c4%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#la-perra-roja-nave-73": {
    "days": [
     "2026-12-26"
@@ -1365,6 +1398,42 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019f190c-e620-737d-bfd7-2c2fb24ac690",
+   "title": "¿Y SI FUNCIONA?",
+   "text": "¿Y SI FUNCIONA? Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-04",
+   "end": "2027-03-27",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.2,
+    "count": 14,
+    "url": "https://feverup.com/m/666981"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 14,
+     "url": "https://feverup.com/m/666981",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#las-gayshas-off-latina": {
    "days": [
@@ -1496,6 +1565,30 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway": {
+   "days": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019fff51-717d-71e9-832b-88f8a72c1866",
+   "title": "¿LOCA , YO?",
+   "text": "¿LOCA , YO? Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-13",
+   "end": "2027-03-28",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff50-90ac-70ce-a340-9932b2ff06dd%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#vivir-en-el-estrecho-off-latina": {
    "days": [
     "2026-12-27"
@@ -1594,6 +1687,30 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway": {
+   "days": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019febed-aec7-7251-88f0-77e8f7d2e9b5",
+   "title": "NO MIRES ATRÁS...",
+   "text": "NO MIRES ATRÁS... Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-07",
+   "end": "2027-03-28",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019febec-fe9e-72e0-bb65-7c9781731346%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:19:37.510483+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#merceria-paloma-off-latina": {
    "days": [
     "2026-12-27"
@@ -1680,39 +1797,6 @@
    "end": "2027-01-30",
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-10",
-    "2027-01-14",
-    "2027-01-21",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque",
-   "url": "https://www.abonoteatro.com/evento/01a15381-1aed-7051-8504-7639c5c446a4",
-   "title": "FIN DE IMPRO",
-   "text": "FIN DE IMPRO Collage Burlesque Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-22",
-   "end": "2027-01-28",
-   "venue": "Collage Burlesque",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a183da-73ad-7147-884e-440840bef6c4%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -1817,38 +1901,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
-   "days": [
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019febf0-e203-7282-af6b-32d478797490",
-   "title": "¡NO ABRAS LAS PUERTA!",
-   "text": "¡NO ABRAS LAS PUERTA! Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-07",
-   "end": "2027-03-31",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f551-ad5a-732a-bb5a-d417054b56d6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
    "days": [
     "2026-12-30",
@@ -1931,42 +1983,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019f190c-e620-737d-bfd7-2c2fb24ac690",
-   "title": "¿Y SI FUNCIONA?",
-   "text": "¿Y SI FUNCIONA? Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-04",
-   "end": "2027-03-27",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.2,
-    "count": 14,
-    "url": "https://feverup.com/m/666981"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 14,
-     "url": "https://feverup.com/m/666981",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#las-vegas-christmas-show-teatro-las-vegas": {
    "days": [
     "2027-01-02"
@@ -2008,54 +2024,6 @@
    "end": "2027-03-27",
    "venue": "Off Latina",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c90c-7b8d-731c-ab87-818cb38c00f9%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:19:37.510483+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway": {
-   "days": [
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019fff51-717d-71e9-832b-88f8a72c1866",
-   "title": "¿LOCA , YO?",
-   "text": "¿LOCA , YO? Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-13",
-   "end": "2027-03-28",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff50-90ac-70ce-a340-9932b2ff06dd%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway": {
-   "days": [
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019febed-aec7-7251-88f0-77e8f7d2e9b5",
-   "title": "NO MIRES ATRÁS...",
-   "text": "NO MIRES ATRÁS... Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-07",
-   "end": "2027-03-28",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019febec-fe9e-72e0-bb65-7c9781731346%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T16:19:37.510483+00:00",
    "rating": null,
    "ratings": []
@@ -2819,6 +2787,38 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
+   "days": [
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019febf0-e203-7282-af6b-32d478797490",
+   "title": "¡NO ABRAS LAS PUERTA!",
+   "text": "¡NO ABRAS LAS PUERTA! Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-07",
+   "end": "2027-03-31",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f551-ad5a-732a-bb5a-d417054b56d6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#canajazz-ambigu-del-teatro-pavon": {
    "days": [
     "2026-12-27",
@@ -2964,40 +2964,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#tardeoke-el-concurso-musical-mas-divertido-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "days": [
-    "2026-12-26",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tardeoke-el-concurso-musical-mas-divertido-platea-teatro-rivas-vaciamadrid-nueva-direccion",
-   "url": "https://www.abonoteatro.com/evento/01a1c4e6-6d4f-7326-80b1-483ffa67dca0",
-   "title": "TARDEOKÉ: ¡El concurso musical más divertido!",
-   "text": "TARDEOKÉ: ¡El concurso musical más divertido! Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-05",
-   "end": "2027-01-30",
-   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1c4e6-6a21-7061-88cb-9ce052146b97%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
    "days": [
@@ -3263,6 +3229,40 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#tardeoke-el-concurso-musical-mas-divertido-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
+   "days": [
+    "2026-12-26",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tardeoke-el-concurso-musical-mas-divertido-platea-teatro-rivas-vaciamadrid-nueva-direccion",
+   "url": "https://www.abonoteatro.com/evento/01a1c4e6-6d4f-7326-80b1-483ffa67dca0",
+   "title": "TARDEOKÉ: ¡El concurso musical más divertido!",
+   "text": "TARDEOKÉ: ¡El concurso musical más divertido! Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Música",
+   "category": "Música",
+   "categories": [
+    "Música"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-05",
+   "end": "2027-01-30",
+   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1c4e6-6a21-7061-88cb-9ce052146b97%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/tardeoke-el-concurso-musical-mas-divertido_e4956517/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#jurado-100-la-bruja-canalla": {
    "days": [
     "2027-01-23"
@@ -3300,32 +3300,6 @@
    "venue": "Sala Galileo Galilei",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a29dd2-0954-73db-b744-163040dadb63%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T13:01:16.316610+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#gran-circo-holiday-circo-del-panico-recinto-ferial-de-alcobendas": {
-   "days": [
-    "2026-12-25",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-01"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#gran-circo-holiday-circo-del-panico-recinto-ferial-de-alcobendas",
-   "url": "https://www.abonoteatro.com/evento/01a13602-3427-707a-a47a-8cf4c9801a7e",
-   "title": "GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO",
-   "text": "GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO Recinto Ferial De Alcobendas Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-10",
-   "end": "2027-01-01",
-   "venue": "Recinto Ferial De Alcobendas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a13601-a7ee-73bc-8a0d-71a25f0e9e9d%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -3533,6 +3507,32 @@
    "end": "2027-02-07",
    "venue": "Circo Quirós (Junto Cc Isla Azul)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0a0-a377-71b5-b331-c6c8672bf534%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#gran-circo-holiday-circo-del-panico-recinto-ferial-de-alcobendas": {
+   "days": [
+    "2026-12-25",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-01"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#gran-circo-holiday-circo-del-panico-recinto-ferial-de-alcobendas",
+   "url": "https://www.abonoteatro.com/evento/01a13602-3427-707a-a47a-8cf4c9801a7e",
+   "title": "GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO",
+   "text": "GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO Recinto Ferial De Alcobendas Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-10",
+   "end": "2027-01-01",
+   "venue": "Recinto Ferial De Alcobendas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a13601-a7ee-73bc-8a0d-71a25f0e9e9d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4140,42 +4140,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-25",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-20",
-    "2027-01-22"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-6e1d-73d7-9278-97b7196a3200",
-   "title": "Tampoco Es Para Tanto, En Huertas",
-   "text": "Tampoco Es Para Tanto, En Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-14",
-   "end": "2027-01-22",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eda01-f3e1-7260-8896-e570fcce1165%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.8,
-    "count": 5,
-    "url": "https://feverup.com/m/349074"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8.8,
-     "count": 5,
-     "url": "https://feverup.com/m/349074"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
    "days": [
     "2026-12-25",
@@ -4228,6 +4192,72 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2026-12-28",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-11",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c83e-49c6-737f-9ccc-4fd0309e3c10",
+   "title": "Soy un Kiwi",
+   "text": "Soy un Kiwi La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-30",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c83a-8bf7-70e5-9373-19e34cd46f01%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-25",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-20",
+    "2027-01-22"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-6e1d-73d7-9278-97b7196a3200",
+   "title": "Tampoco Es Para Tanto, En Huertas",
+   "text": "Tampoco Es Para Tanto, En Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-14",
+   "end": "2027-01-22",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eda01-f3e1-7260-8896-e570fcce1165%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.8,
+    "count": 5,
+    "url": "https://feverup.com/m/349074"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8.8,
+     "count": 5,
+     "url": "https://feverup.com/m/349074"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor": {
    "days": [
     "2026-12-25",
@@ -4276,6 +4306,60 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
+   "title": "Hechizos Open Mic",
+   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-25",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
    "days": [
@@ -4999,36 +5083,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla": {
-   "days": [
-    "2026-12-26",
-    "2026-12-28",
-    "2027-01-02",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-11",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c83e-49c6-737f-9ccc-4fd0309e3c10",
-   "title": "Soy un Kiwi",
-   "text": "Soy un Kiwi La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-30",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c83a-8bf7-70e5-9373-19e34cd46f01%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#rafa-carmona-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-26"
@@ -5387,60 +5441,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
-   "title": "Hechizos Open Mic",
-   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#escuchamos-y-juzgamos-espacio-gran-via": {
    "days": [
@@ -15786,7 +15786,7 @@
    "imdb_at": "2026-12-25T10:39:11.253485+00:00"
   },
   "yelmo cines espana": {
-   "at": "2026-12-23T16:40:13.096932+00:00",
+   "at": "2026-12-25T17:30:24.587320+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -15795,7 +15795,7 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-23T16:40:13.096932+00:00"
+   "imdb_at": "2026-12-25T17:30:24.587320+00:00"
   }
  },
  "atra_ev": {
@@ -19558,5 +19558,5 @@
    "err": true
   }
  },
- "atra_list_try": "2026-12-25T16:37:07.549758+00:00"
+ "atra_list_try": "2026-12-25T17:30:24.587320+00:00"
 }
