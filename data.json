@@ -539,7 +539,7 @@
    ],
    "province": "Madrid",
    "start": "2021-12-31",
-   "end": "2027-01-02",
+   "end": "2027-01-01",
    "venue": "Gran Teatro Caixabank Príncipe Pío",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edb00-9c22-70c1-a35c-cd6f638dd228%252Fraw&w=384&q=75",
    "first_seen": "2026-12-25T09:41:49.550275+00:00",
@@ -7944,50 +7944,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini": {
-   "days": [
-    "2026-12-25",
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-13",
-    "2027-01-20",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-7c59-721b-a2ee-f11a4c9cc00f",
-   "title": "Si No Lo Veo, No Lo Creo",
-   "text": "Si No Lo Veo, No Lo Creo Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2025-10-01",
-   "end": "2027-03-31",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0aa82-3901-707f-bc7e-72755b10760c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.9,
-    "count": 1279,
-    "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 9.9,
-     "count": 1161,
-     "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
-    },
-    {
-     "source": "Fever",
-     "score": 9.8,
-     "count": 118,
-     "url": "https://feverup.com/m/181507",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#ni-truco-ni-trato-teatro-arlequin-gran-via": {
    "days": [
     "2026-12-26"
@@ -8042,6 +7998,50 @@
      "score": 9.6,
      "count": 60,
      "url": "https://feverup.com/m/184320"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini": {
+   "days": [
+    "2026-12-25",
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-7c59-721b-a2ee-f11a4c9cc00f",
+   "title": "Si No Lo Veo, No Lo Creo",
+   "text": "Si No Lo Veo, No Lo Creo Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2025-10-01",
+   "end": "2027-03-31",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0aa82-3901-707f-bc7e-72755b10760c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.9,
+    "count": 1279,
+    "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 9.9,
+     "count": 1161,
+     "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
+    },
+    {
+     "source": "Fever",
+     "score": 9.8,
+     "count": 118,
+     "url": "https://feverup.com/m/181507",
+     "approx": true
     }
    ]
   },
@@ -16632,7 +16632,7 @@
   },
   "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-la-otra-movida-la-otra-movida": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
@@ -16673,7 +16673,7 @@
   },
   "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#microascos-la-parroquia-del-humor": {
@@ -16944,7 +16944,7 @@
   },
   "https://www.abonoteatro.com/programacion#te-lo-digo-con-carino-la-otra-movida": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#trifulca-parada-42": {
@@ -17027,12 +17027,12 @@
   },
   "https://www.abonoteatro.com/programacion#ya-soy-abuelo-bro-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#cosas-de-autista-la-parroquia-del-humor": {
@@ -17052,7 +17052,7 @@
   },
   "https://www.abonoteatro.com/programacion#esto-es-un-monologo-en-huertas-la-parroquia-del-humor": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solita-la-bruja-canalla": {
@@ -17062,12 +17062,12 @@
   },
   "https://www.abonoteatro.com/programacion#me-veo-en-wallapop-diego-arjona-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-en-huertas-la-parroquia-del-humor": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solita-dianela-padron-la-parroquia-del-humor": {
@@ -17097,17 +17097,17 @@
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-parada-42": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#soltero-y-entero-teatro-de-las-aguas": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-ya-de-chemi-moreno-la-otra-movida": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-show-de-molina-gomez-la-bruja-canalla": {
@@ -17133,12 +17133,12 @@
   },
   "https://www.abonoteatro.com/programacion#yo-ya-de-chemi-moreno-la-parroquia-del-humor": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#lo-de-menos-es-el-nombre-en-la-otra-movida-la-otra-movida": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#raul-navareno-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
@@ -17153,7 +17153,7 @@
   },
   "https://www.abonoteatro.com/programacion#la-impro-de-mi-vida-en-huertas-la-parroquia-del-humor": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#agusto-la-parroquia-del-humor": {
@@ -17198,17 +17198,17 @@
   },
   "https://www.abonoteatro.com/programacion#la-impro-de-mi-vida-en-la-otra-movida-la-otra-movida": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-parada-42": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#lo-de-menos-es-el-nombre-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-no-me-arrastro-lucho-por-lo-nuestro-la-otra-movida": {
@@ -17224,7 +17224,7 @@
   },
   "https://www.abonoteatro.com/programacion#lo-de-los-monologos-teatro-escondido-gran-via": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-tati-cirese-teatro-escondido-gran-via": {
@@ -17295,12 +17295,12 @@
   },
   "https://www.abonoteatro.com/programacion#yo-no-me-arrastro-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#esto-es-un-monologo-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#100-jurado-la-otra-movida": {
@@ -17310,7 +17310,7 @@
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-la-otra-movida": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor": {
@@ -17330,12 +17330,12 @@
   },
   "https://www.abonoteatro.com/programacion#juanka-neurona-la-butaca-amarilla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#100-jurado-en-huertas-la-parroquia-del-humor": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#los-odiosos-4-la-bruja-canalla": {
@@ -17411,12 +17411,12 @@
   },
   "https://www.abonoteatro.com/programacion#yo-solo-queria-un-pancito-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#yo-no-me-arrastro-lucho-por-lo-nuestro-parada-42": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#calla-la-otra-movida": {
@@ -17436,12 +17436,12 @@
   },
   "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini": {
@@ -17451,7 +17451,7 @@
   },
   "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#power-magia-y-mentalismo-la-escalera-de-jacob": {
@@ -17466,12 +17466,12 @@
   },
   "https://www.abonoteatro.com/programacion#me-parto-la-magia-la-butaca-amarilla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#iphonsi-desconectado-teatro-escondido-gran-via": {
@@ -17487,17 +17487,17 @@
   },
   "https://www.abonoteatro.com/programacion#magia-en-la-bruja-canalla-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#otras-magias-caperucita-la-bruja-canalla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#laberinto-de-ilusion-off-latina": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#las-encantadoras-ilusiones-la-canibal-fabrica-de-cerveza": {
@@ -17507,17 +17507,17 @@
   },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#destinos-la-escalera-de-jacob": {
@@ -17532,7 +17532,7 @@
   },
   "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
@@ -17542,12 +17542,12 @@
   },
   "https://www.abonoteatro.com/programacion#joe-monty-magia-y-humor-muy-de-cerca-sala-houdini": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#ardo-en-magia-la-bruja-canalla": {
@@ -17577,7 +17577,7 @@
   },
   "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
    "v": 4,
-   "at": "2026-12-23T20:30:31.964975+00:00",
+   "at": "2026-12-25T21:10:23.147521+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-magia-existe-alexander-main-teatro-escondido-gran-via": {
@@ -19531,5 +19531,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-25T20:29:43.819767+00:00"
+ "atra_list_try": "2026-12-25T21:10:23.147521+00:00"
 }
