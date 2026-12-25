@@ -1,10 +1,12 @@
-Actualizado: 2026-12-25T08:52:17.221799+00:00
+Actualizado: 2026-12-25T09:41:49.550275+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 36 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
+Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 3. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
@@ -31,7 +33,7 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (25)
+COINCIDENCIAS APROXIMADAS (26)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
@@ -44,6 +46,7 @@ Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «EL PSICOLOGO DEL HUMOR. ESPECIAL NAVIDAD» [Espacio Gran Vía (F)]  ≈  «El psicólogo del humor»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
+Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Atrápalo: «Te quiero… pero no es lo mismo» [La Parroquia Del Humor]  ≈  «Te quiero... pero no es lo mismo, en Huertas»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
@@ -58,7 +61,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (278)
+EVENTOS SIN NOTA (279)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -88,6 +91,7 @@ Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Bar
 Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
+CONCIERTO DE AÑO NUEVO [Gran Teatro Caixabank Príncipe Pío]
 CONCIERTO DE NAVIDAD CON SWING "TRIBUTO A LUIS MIGUEL Y BUBLÉ" [Sala La Imaginaria]
 CONCIERTO DE SALSA CUBANA con William Vivanco [Sala La Imaginaria]
 CONCIERTODE NAVIDAD "ROCK CON ñ" [The New Valdemoro El Restón]
@@ -142,7 +146,6 @@ GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas]
 HISTÓRICAS PERDIDAS [Teatro De Las Aguas]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
-Huertas Comedy Show [La Parroquia Del Humor]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impro Impar Show [Axel Hotel Madrid]
 Iphonsi Desconectado [Teatro Escondido Gran Vía]
@@ -216,6 +219,7 @@ Molina Gómez En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Molina Gómez [La Butaca Amarilla]
 Monólogos en La Bruja Canalla [La Bruja Canalla]
 Movistar Estudiantes . Temporada 2026/27 [Movistar Arena Baloncesto]
+Museo De La Magia - Visita Guiada Con Magia [Leyendas De La Magia (Aranjuez)]
 Museo Lázaro Galdiano [Museo Lázaro Galdiano]
 Museo de la Felicidad [Museo de la Felicidad]
 Mágicas Navidades + Ice Festival [Parque Mágicas Navidades]
@@ -338,5 +342,7 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (3)
+CONCIERTO DE AÑO NUEVO [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Chap Magic - La magia de la navidad [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Museo De La Magia - Visita Guiada Con Magia [Leyendas De La Magia (Aranjuez)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
