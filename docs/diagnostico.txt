@@ -1,7 +1,7 @@
-Actualizado: 2026-12-25T10:39:11.253485+00:00
+Actualizado: 2026-12-25T11:34:12.487207+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
+Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
 Catálogo: 50 fichas. Eventos por enlazar: 3. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
@@ -10,7 +10,7 @@ Fichas del catálogo con 'pegados': ninguna
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-IMDb: 20 películas consultadas, 2 con nota
+IMDb: 2 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
