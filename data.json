@@ -618,43 +618,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#tantra-en-carabanchel-teatro-arlequin-gran-via": {
-   "days": [
-    "2027-01-04",
-    "2027-01-11",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-25",
-    "2027-01-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tantra-en-carabanchel-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019f852f-0eae-7056-ba6d-b24ccba44947",
-   "title": "TANTRA EN CARABANCHEL",
-   "text": "TANTRA EN CARABANCHEL Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-14",
-   "end": "2027-01-26",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f852e-8811-72d4-99c3-0a2626a588f2%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.0,
-    "count": 6,
-    "url": "https://www.atrapalo.com/entradas/tantra-en-carabanchel_e4951525/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 6.0,
-     "count": 6,
-     "url": "https://www.atrapalo.com/entradas/tantra-en-carabanchel_e4951525/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
    "days": [
     "2027-01-08",
@@ -736,6 +699,43 @@
      "score": 7.7,
      "count": 6,
      "url": "https://revistagodot.com/valoraciones-obras-de-teatro/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#tantra-en-carabanchel-teatro-arlequin-gran-via": {
+   "days": [
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-25",
+    "2027-01-26"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tantra-en-carabanchel-teatro-arlequin-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019f852f-0eae-7056-ba6d-b24ccba44947",
+   "title": "TANTRA EN CARABANCHEL",
+   "text": "TANTRA EN CARABANCHEL Teatro Arlequín Gran Vía Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-14",
+   "end": "2027-01-26",
+   "venue": "Teatro Arlequín Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f852e-8811-72d4-99c3-0a2626a588f2%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/tantra-en-carabanchel_e4951525/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 6.0,
+     "count": 6,
+     "url": "https://www.atrapalo.com/entradas/tantra-en-carabanchel_e4951525/"
     }
    ]
   },
