@@ -2924,6 +2924,25 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria",
+   "url": "https://www.abonoteatro.com/evento/01a230eb-be90-7236-9af4-eb432c044e85",
+   "title": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\"",
+   "text": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\" Sala La Imaginaria Música",
+   "category": "Música",
+   "categories": [
+    "Música"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-06",
+   "end": "2026-12-27",
+   "venue": "Sala La Imaginaria",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a230e9-a06d-7355-934f-90e309395183%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-26T21:32:25.839260+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#fuego-frecuencia-sala-zenith": {
    "days": [
     "2026-12-27"
@@ -3872,6 +3891,26 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#magia-familiar-conexion-con-el-mago-vic-sala-la-imaginaria": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#magia-familiar-conexion-con-el-mago-vic-sala-la-imaginaria",
+   "url": "https://www.abonoteatro.com/evento/01a1d4b4-092c-7357-b7ef-54c7f5154006",
+   "title": "Magia Familiar, Conexión con el Mago Vic",
+   "text": "Magia Familiar, Conexión con el Mago Vic Sala La Imaginaria Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia",
+    "Infantil / Familiar"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "venue": "Sala La Imaginaria",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d4b3-8dff-735b-9352-e618cb755ca0%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-26T21:32:25.839260+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-la-navidad-teatro-escondido-gran-via": {
    "days": [
     "2027-01-02",
@@ -4262,123 +4301,67 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
+  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
    "days": [
-    "2026-12-26",
     "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
-   "title": "Hechizos Open Mic",
-   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-30",
     "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
     "2027-01-09",
     "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
     "2027-01-16",
     "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
     "2027-01-23",
     "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
     "2027-01-30"
    ],
-   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
-   "title": "Huertas Comedy Open Mic",
-   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
+   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
+   "title": "Vermut y Risas, en La Latina",
+   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
    "category": "Monólogo",
    "categories": [
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2025-06-02",
+   "start": "2026-09-26",
    "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-27",
+    "2027-01-09",
+    "2027-01-16"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/01a11573-16c1-711f-805a-0dce051c99e5",
+   "title": "3 patas pa un banco",
+   "text": "3 patas pa un banco La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-17",
+   "end": "2027-01-16",
    "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11572-bb8d-7009-ace4-4b17d6cb7431%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 6.2,
-    "count": 5,
-    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/"
    },
    "ratings": [
     {
      "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-    },
-    {
-     "source": "Fever",
-     "score": 7.2,
-     "count": 5,
-     "url": "https://feverup.com/m/347165"
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/",
+     "approx": true
     }
    ]
   },
@@ -4494,95 +4477,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c9ba-47eb-70e1-a155-cfe78e924645",
-   "title": "Vermut Rojo Open Mic, en La Latina",
-   "text": "Vermut Rojo Open Mic, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-03",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c9b9-ea22-73e6-83d4-d5726743401d%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2026-12-27",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
-   "title": "Vermut y Risas, en La Latina",
-   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-27",
-    "2027-01-09",
-    "2027-01-16"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/01a11573-16c1-711f-805a-0dce051c99e5",
-   "title": "3 patas pa un banco",
-   "text": "3 patas pa un banco La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-17",
-   "end": "2027-01-16",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11572-bb8d-7009-ace4-4b17d6cb7431%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 3.0,
-    "count": 3,
-    "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 3.0,
-     "count": 3,
-     "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/",
-     "approx": true
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
    "days": [
@@ -4932,6 +4826,126 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c852-6ed0-72fe-9bf8-697cbc38e33d",
+   "title": "Hechizos Open Mic",
+   "text": "Hechizos Open Mic La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-25",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c851-fb56-7202-8b60-bd2889633377%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
+   "title": "Huertas Comedy Open Mic",
+   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-02",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.2,
+    "count": 5,
+    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+    },
+    {
+     "source": "Fever",
+     "score": 7.2,
+     "count": 5,
+     "url": "https://feverup.com/m/347165"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#un-argentino-en-madrid-la-otra-movida": {
    "days": [
@@ -5888,6 +5902,31 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c9ba-47eb-70e1-a155-cfe78e924645",
+   "title": "Vermut Rojo Open Mic, en La Latina",
+   "text": "Vermut Rojo Open Mic, en La Latina La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-03",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c9b9-ea22-73e6-83d4-d5726743401d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#cosas-de-autista-la-parroquia-del-humor": {
    "days": [
@@ -9064,27 +9103,6 @@
    "end": "2026-12-27",
    "venue": "Plaza De La Puerta De Madrid",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18ea-e919-726e-90f3-f81004c45d86%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#tour-por-san-lorenzo-del-escorial-ayuntamiento-de-san-lorenzo-de-el-escorial": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tour-por-san-lorenzo-del-escorial-ayuntamiento-de-san-lorenzo-de-el-escorial",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-f873-70ed-8787-ee4995dae285",
-   "title": "Tour Por San Lorenzo Del Escorial",
-   "text": "Tour Por San Lorenzo Del Escorial Ayuntamiento De San Lorenzo De El Escorial Visitas Guiadas / Talleres",
-   "category": "Visitas Guiadas / Talleres",
-   "categories": [
-    "Visitas Guiadas / Talleres"
-   ],
-   "province": "Madrid",
-   "start": "2025-11-23",
-   "end": "2026-12-27",
-   "venue": "Ayuntamiento De San Lorenzo De El Escorial",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e21-be5d-7139-8be6-357d7af26a71%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
