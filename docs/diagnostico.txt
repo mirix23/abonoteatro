@@ -1,12 +1,9 @@
-Actualizado: 2026-12-26T10:59:20.743711+00:00
+Actualizado: 2026-12-26T11:31:02.325607+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 36 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
 Sitemap de Atrápalo: 3313 fichas
-Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
-Catálogo: 3318 fichas. Eventos por enlazar: 1. Fichas leídas: 1. Fallos de lectura HTTP: 0. Tiempo: 3s (límite 150s).
+Catálogo: 3318 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
@@ -38,7 +35,6 @@ Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
-Atrápalo: «Inmaduro a los 50» [La Butaca Amarilla]  ≈  «Nacho.G - Inmaduro a los 50»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
@@ -53,13 +49,14 @@ Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parec
 Atrápalo: «Te lo digo con cariño» [La Bruja Canalla]  ≈  «Te lo digo con cariño, en La Latina»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
+Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
 Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdini»
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (272)
+EVENTOS SIN NOTA (270)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -158,7 +155,6 @@ LAS VEGAS CHRISTMAS SHOW [Teatro Las Vegas]
 LITTLE LARA SINGS THE BLUES [Sala Galileo Galilei]
 LORCA EN LA HABANA [Teatro De Las Aguas]
 LUIS ÁLVAREZ - CAMBIA TU VIDA EN UN SEGUNDO [Gran Teatro Caixabank Príncipe Pío]
-LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío]
 La Casa De Bernarda Alba [Teatro Serrano]
 La Impro De Mi Vida, En Huertas [La Parroquia Del Humor]
 La Impro De Mi Vida, En La Otra Movida [La Otra Movida]
@@ -238,7 +234,6 @@ Rafa Carmona En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ratones Al Ataque: Operación Navidad [Mk2 Palacio De Hielo]
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Reiniciando [Teatro De Las Aguas]
-Relatos infames [Teseo Teatro]
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo]
 Ruta Por Chinchón [Convento De Las Clarisas]
@@ -333,4 +328,5 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+El Rey De Trebol - Magia De Cerca [Sala Houdini] -> el-rey-de-trebol-magia-de-cerca: no se pudo leer la ficha

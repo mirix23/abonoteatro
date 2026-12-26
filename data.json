@@ -421,28 +421,6 @@
   "https://www.abonoteatro.com/programacion#zanahoria-parada-42"
  ],
  "items": {
-  "https://www.abonoteatro.com/programacion#luis-alvarez-un-angel-en-la-tierra-camaron-gran-teatro-caixabank-principe-pio": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#luis-alvarez-un-angel-en-la-tierra-camaron-gran-teatro-caixabank-principe-pio",
-   "url": "https://www.abonoteatro.com/evento/019ee04b-4033-7178-aadc-06718cb1a31a",
-   "title": "LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA \"CAMARÓN\"",
-   "text": "LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA \"CAMARÓN\" Gran Teatro Caixabank Príncipe Pío Conferencia",
-   "category": "Conferencia",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Conferencia"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-13",
-   "end": "2026-12-26",
-   "venue": "Gran Teatro Caixabank Príncipe Pío",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11b2f-01ff-70a9-959d-7afec2c1d032%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
    "days": [
     "2026-12-26",
@@ -1368,40 +1346,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/01a2500f-9654-72ed-beba-269a47f14a06",
-   "title": "Inmaduro a los 50",
-   "text": "Inmaduro a los 50 La Butaca Amarilla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25014-3d1c-71a7-b040-4c626c457a37%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 3.0,
-    "count": 3,
-    "url": "https://www.atrapalo.com/entradas/nacho-g-inmaduro-a-los-50_e4948916/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 3.0,
-     "count": 3,
-     "url": "https://www.atrapalo.com/entradas/nacho-g-inmaduro-a-los-50_e4948916/",
-     "approx": true
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
    "days": [
@@ -3820,32 +3764,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
-   "title": "Sweet Space Museum – Diciembre",
-   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-02",
-   "end": "2026-12-31",
-   "venue": "Sweet Space Museum",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
    "days": [
     "2026-12-26",
@@ -3928,6 +3846,32 @@
    "end": "2027-01-31",
    "venue": "Palacio De Gaviria",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
+   "title": "Sweet Space Museum – Diciembre",
+   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-02",
+   "end": "2026-12-31",
+   "venue": "Sweet Space Museum",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4558,29 +4502,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-otra-movida": {
-   "days": [
-    "2026-12-26",
-    "2027-01-07",
-    "2027-01-22"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/01a182b8-6fae-7188-8974-75fd98548530",
-   "title": "3 patas pa un banco",
-   "text": "3 patas pa un banco La Otra Movida Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-27",
-   "end": "2027-01-22",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a182b8-414e-72bc-8043-1767e7bdc707%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#calla-parada-42": {
    "days": [
     "2026-12-26",
@@ -4682,27 +4603,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#relatos-infames-teseo-teatro": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#relatos-infames-teseo-teatro",
-   "url": "https://www.abonoteatro.com/evento/01a1200e-62ae-7219-99b5-914582062aba",
-   "title": "Relatos infames",
-   "text": "Relatos infames Teseo Teatro Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-11",
-   "end": "2026-12-26",
-   "venue": "Teseo Teatro",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1200d-c0fb-72b0-a74f-9d1c6a9d92ba%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-23T14:44:10.644369+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#terapia-casi-gratis-teatro-de-las-aguas": {
    "days": [
     "2026-12-26"
@@ -4766,28 +4666,6 @@
    "end": "2027-01-24",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed685-1adf-7060-833d-4316f3d6df75%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#humor-de-parejas-teatro-escondido-gran-via": {
-   "days": [
-    "2026-12-26",
-    "2027-01-08"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#humor-de-parejas-teatro-escondido-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-2997-71e8-ad62-0b44a8ff29d9",
-   "title": "Humor De Parejas",
-   "text": "Humor De Parejas Teatro Escondido Gran Vía Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-11-28",
-   "end": "2027-01-08",
-   "venue": "Teatro Escondido Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f4c91-cb45-72d9-b28f-082cc838219f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -6419,6 +6297,29 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-otra-movida": {
+   "days": [
+    "2026-12-26",
+    "2027-01-07",
+    "2027-01-22"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/01a182b8-6fae-7188-8974-75fd98548530",
+   "title": "3 patas pa un banco",
+   "text": "3 patas pa un banco La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-27",
+   "end": "2027-01-22",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a182b8-414e-72bc-8043-1767e7bdc707%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-la-bruja-canalla": {
    "days": [
     "2027-01-07",
@@ -6558,6 +6459,28 @@
    "end": "2027-01-08",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed695-f543-7198-a2d6-c2b68c3136ea%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#humor-de-parejas-teatro-escondido-gran-via": {
+   "days": [
+    "2026-12-26",
+    "2027-01-08"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#humor-de-parejas-teatro-escondido-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-2997-71e8-ad62-0b44a8ff29d9",
+   "title": "Humor De Parejas",
+   "text": "Humor De Parejas Teatro Escondido Gran Vía Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-11-28",
+   "end": "2027-01-08",
+   "venue": "Teatro Escondido Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f4c91-cb45-72d9-b28f-082cc838219f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8390,30 +8313,36 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
+  "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-b0d0-706a-b8f7-4eeb0f600d2f",
+   "title": "El Rey De Trebol - Magia De Cerca",
+   "text": "El Rey De Trebol - Magia De Cerca Sala Houdini Magia",
    "category": "Magia",
    "categories": [
     "Magia"
    ],
    "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
+   "start": "2026-03-22",
+   "end": "2026-12-26",
    "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed654-8436-712e-873c-b73b6769a3c5%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-26T11:31:02.325607+00:00",
+   "rating": {
+    "score": 10.0,
+    "count": 213,
+    "url": "https://feverup.com/m/184221"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 10,
+     "count": 213,
+     "url": "https://feverup.com/m/184221",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
    "days": [
@@ -8514,6 +8443,31 @@
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f038e-b9cf-715a-a099-1e7e61821325%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T13:32:31.061422+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -20231,5 +20185,5 @@
    "count": 8
   }
  },
- "atra_list_try": "2026-12-26T10:59:20.743711+00:00"
+ "atra_list_try": "2026-12-26T11:31:02.325607+00:00"
 }
