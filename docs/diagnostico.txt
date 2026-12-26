@@ -1,4 +1,4 @@
-Actualizado: 2026-12-26T20:01:37.568415+00:00
+Actualizado: 2026-12-26T20:59:49.489172+00:00
 
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
@@ -52,7 +52,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (278)
+EVENTOS SIN NOTA (277)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -233,7 +233,6 @@ Piénsatelo Bien [Sala Houdini]
 Plan B [Sala Komodia]
 Protocolo [Teatro De Las Aguas]
 RUTA SENDERISTA ZARZALEJO A SILLA DE FELIPE II [Iglesia Nuestra Señora De La Asunción (Zarzalejo)]
-Rafa Carmona En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ratones Al Ataque: Operación Navidad [Mk2 Palacio De Hielo]
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Reiniciando [Teatro De Las Aguas]
