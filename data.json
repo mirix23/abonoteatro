@@ -1535,29 +1535,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
-   "days": [
-    "2026-12-27",
-    "2027-01-16",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
-   "title": "Protocolo",
-   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-03-07",
-   "end": "2027-01-30",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
    "days": [
     "2026-12-27"
@@ -2598,6 +2575,29 @@
    "end": "2027-01-29",
    "venue": "Sala Komodia",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1cb1d-f023-7090-bc86-bd76e9520565%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
+   "days": [
+    "2026-12-27",
+    "2027-01-16",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
+   "title": "Protocolo",
+   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-03-07",
+   "end": "2027-01-30",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4185,28 +4185,6 @@
    "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#museo-de-la-magia-visita-guiada-con-magia-leyendas-de-la-magia-aranjuez": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#museo-de-la-magia-visita-guiada-con-magia-leyendas-de-la-magia-aranjuez",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-b2d1-72cc-a817-cfb2c66b2013",
-   "title": "Museo De La Magia - Visita Guiada Con Magia",
-   "text": "Museo De La Magia - Visita Guiada Con Magia Leyendas De La Magia (Aranjuez) Magia",
-   "category": "Magia",
-   "categories": [
-    "Parque Temático / Exposición",
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2025-04-27",
-   "end": "2026-12-27",
-   "venue": "Leyendas De La Magia (Aranjuez)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed664-5c58-71c3-ae22-6bce4d8e57e1%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-25T09:41:49.550275+00:00",
    "rating": null,
    "ratings": []
   },
@@ -7651,7 +7629,7 @@
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2027-01-17",
+   "start": "2026-12-26",
    "end": "2027-01-17",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c2-e2f6-7298-93f8-2a84b260c304%252Fraw&w=384&q=75",
@@ -8455,30 +8433,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
    "days": [
     "2026-12-27",
@@ -8581,6 +8535,30 @@
    "end": "2027-02-26",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65c-5de2-7318-81be-b7a68bb40f5c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
