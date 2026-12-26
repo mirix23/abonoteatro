@@ -1,11 +1,12 @@
-Actualizado: 2026-12-26T10:07:01.099688+00:00
+Actualizado: 2026-12-26T10:59:20.743711+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
 Listados de Atrápalo: 36 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
 Sitemap de Atrápalo: 3313 fichas
-Catálogo: 3318 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
+Catálogo: 3318 fichas. Eventos por enlazar: 1. Fichas leídas: 1. Fallos de lectura HTTP: 0. Tiempo: 3s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
@@ -32,7 +33,7 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (26)
+COINCIDENCIAS APROXIMADAS (24)
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
@@ -44,7 +45,6 @@ Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabare
 Atrápalo: «Circo Quiros - Esencia» [Circo Quirós (Junto Cc Isla Azul)]  ≈  «Circo Quirós presenta Esencia»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa un banco, en Huertas»
-Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
 Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Atrápalo: «Te quiero… pero no es lo mismo» [La Parroquia Del Humor]  ≈  «Te quiero... pero no es lo mismo, en Huertas»
 Fever: «Croquetas De Cocido» [La Parroquia Del Humor]  ≈  «Croquetas de Cocido en Huertas»
@@ -53,7 +53,6 @@ Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parec
 Atrápalo: «Te lo digo con cariño» [La Bruja Canalla]  ≈  «Te lo digo con cariño, en La Latina»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
-Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
 Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdini»
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
@@ -90,6 +89,7 @@ Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Bar
 Batallas de Impro: Las Guerras de Calamburia [La Sala de la Impro]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
+CONCIERTO DE NAVIDAD CON SWING "TRIBUTO A LUIS MIGUEL Y BUBLÉ" [Sala La Imaginaria]
 CONCIERTO DE SALSA CUBANA con William Vivanco [Sala La Imaginaria]
 CONCIERTODE NAVIDAD "ROCK CON ñ" [The New Valdemoro El Restón]
 COSAS DE AUTISTA [Parada 42]
@@ -118,7 +118,6 @@ ELLAS [Espacio Broadway]
 El Director [Mk2 Palacio De Hielo]
 El Gato Con Sombrero [Mk2 Palacio De Hielo]
 El Imitador [Gran Teatro Pavón]
-El Juego De La Mente - Magia Mental Con Ariel Hamui [Teatro Escondido Gran Vía]
 El Reencuentro [Teatro De Las Aguas]
 El Show de Molina Gómez [La Bruja Canalla]
 El Tardeo De La Comedia [La Otra Movida]
@@ -141,6 +140,7 @@ GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas]
 HISTÓRICAS PERDIDAS [Teatro De Las Aguas]
 High School Musical, El Tributo [Axel Hotel Madrid]
 Historias Desde El Magi-Allá 2.0. [Sala Houdini]
+Huertas Comedy Show [La Parroquia Del Humor]
 Humor De Parejas [Teatro Escondido Gran Vía]
 Impro Impar Show [Axel Hotel Madrid]
 Iphonsi Desconectado [Teatro Escondido Gran Vía]
@@ -160,7 +160,6 @@ LORCA EN LA HABANA [Teatro De Las Aguas]
 LUIS ÁLVAREZ - CAMBIA TU VIDA EN UN SEGUNDO [Gran Teatro Caixabank Príncipe Pío]
 LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío]
 La Casa De Bernarda Alba [Teatro Serrano]
-La Habitación [Sala Komodia]
 La Impro De Mi Vida, En Huertas [La Parroquia Del Humor]
 La Impro De Mi Vida, En La Otra Movida [La Otra Movida]
 La Noche De Los Camareros En Parada 42 [Parada 42]
@@ -334,5 +333,4 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
-El Rey De Trebol - Magia De Cerca [Sala Houdini] -> el-rey-de-trebol-magia-de-cerca: no se pudo leer la ficha
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
