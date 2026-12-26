@@ -1316,40 +1316,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/01a2500f-9654-72ed-beba-269a47f14a06",
-   "title": "Inmaduro a los 50",
-   "text": "Inmaduro a los 50 La Butaca Amarilla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25014-3d1c-71a7-b040-4c626c457a37%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-26T12:36:20.237306+00:00",
-   "rating": {
-    "score": 3.0,
-    "count": 3,
-    "url": "https://www.atrapalo.com/entradas/nacho-g-inmaduro-a-los-50_e4948916/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 3.0,
-     "count": 3,
-     "url": "https://www.atrapalo.com/entradas/nacho-g-inmaduro-a-los-50_e4948916/",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
    "days": [
     "2026-12-26",
@@ -1523,6 +1489,29 @@
      "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
+   "days": [
+    "2026-12-27",
+    "2027-01-16",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
+   "title": "Protocolo",
+   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-03-07",
+   "end": "2027-01-30",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
    "days": [
@@ -2602,29 +2591,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
-   "days": [
-    "2026-12-27",
-    "2027-01-16",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
-   "title": "Protocolo",
-   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-03-07",
-   "end": "2027-01-30",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#caballo-azul-sala-de-teatro-bululu2120": {
    "days": [
     "2027-01-16",
@@ -3503,65 +3469,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria",
-   "url": "https://www.abonoteatro.com/evento/01a1e4ca-1f00-72fd-b0e7-30385c15f678",
-   "title": "Cabaret Infernal",
-   "text": "Cabaret Infernal Sala La Imaginaria Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-20",
-   "end": "2026-12-27",
-   "venue": "Sala La Imaginaria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1e4c8-f134-711e-aafe-656c0193e5de%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#extasis-erotic-gay-cabaret-show-axel-hotel-madrid": {
-   "days": [
-    "2026-12-26",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#extasis-erotic-gay-cabaret-show-axel-hotel-madrid",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-90d6-71ef-b1ee-459742f301d1",
-   "title": "Extasis, Erotic Gay Cabaret Show",
-   "text": "Extasis, Erotic Gay Cabaret Show Axel Hotel Madrid Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2023-06-09",
-   "end": "2027-01-23",
-   "venue": "Axel Hotel Madrid",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e6-1165-72b2-bb10-a155b7d9fb42%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.2,
-    "count": 17,
-    "url": "https://feverup.com/m/631965"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 17,
-     "url": "https://feverup.com/m/631965",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#gran-circo-holiday-circo-del-panico-recinto-ferial-de-alcobendas": {
    "days": [
     "2026-12-27",
@@ -3629,6 +3536,28 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria",
+   "url": "https://www.abonoteatro.com/evento/01a1e4ca-1f00-72fd-b0e7-30385c15f678",
+   "title": "Cabaret Infernal",
+   "text": "Cabaret Infernal Sala La Imaginaria Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-20",
+   "end": "2026-12-27",
+   "venue": "Sala La Imaginaria",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1e4c8-f134-711e-aafe-656c0193e5de%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
    "days": [
@@ -3737,6 +3666,43 @@
      "score": 9.2,
      "count": 26,
      "url": "https://feverup.com/m/631996"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#extasis-erotic-gay-cabaret-show-axel-hotel-madrid": {
+   "days": [
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#extasis-erotic-gay-cabaret-show-axel-hotel-madrid",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-90d6-71ef-b1ee-459742f301d1",
+   "title": "Extasis, Erotic Gay Cabaret Show",
+   "text": "Extasis, Erotic Gay Cabaret Show Axel Hotel Madrid Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2023-06-09",
+   "end": "2027-01-23",
+   "venue": "Axel Hotel Madrid",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e6-1165-72b2-bb10-a155b7d9fb42%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.2,
+    "count": 17,
+    "url": "https://feverup.com/m/631965"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 17,
+     "url": "https://feverup.com/m/631965",
+     "approx": true
     }
    ]
   },
@@ -4309,176 +4275,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-26",
-    "2026-12-30",
-    "2027-01-08",
-    "2027-01-15",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-cdf6-71c9-b553-526e1f6ff8cc",
-   "title": "Adulto En Prácticas ( Abuelo En Serio)",
-   "text": "Adulto En Prácticas ( Abuelo En Serio) La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-11-13",
-   "end": "2027-01-30",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
-   "title": "Los Monólogos De Huertas",
-   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-27",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 9,
-    "url": "https://feverup.com/m/362313"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8,
-     "count": 9,
-     "url": "https://feverup.com/m/362313",
-     "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c3af-5556-709f-bfb7-434820874db4",
-   "title": "Monólogos en La Bruja Canalla",
-   "text": "Monólogos en La Bruja Canalla La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla": {
-   "days": [
-    "2026-12-26",
-    "2026-12-28",
-    "2027-01-02",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-11",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c83e-49c6-737f-9ccc-4fd0309e3c10",
-   "title": "Soy un Kiwi",
-   "text": "Soy un Kiwi La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-30",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c83a-8bf7-70e5-9373-19e34cd46f01%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#rafa-carmona-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-26"
@@ -4620,6 +4416,119 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
+   "title": "Los Monólogos De Huertas",
+   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-27",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
+     "approx": true
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c3af-5556-709f-bfb7-434820874db4",
+   "title": "Monólogos en La Bruja Canalla",
+   "text": "Monólogos en La Bruja Canalla La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-25",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
    "days": [
     "2027-01-03",
@@ -4640,6 +4549,34 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c9b9-ea22-73e6-83d4-d5726743401d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
+   "title": "Vermut y Risas, en La Latina",
+   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4978,32 +4915,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-la-bruja-canalla": {
-   "days": [
-    "2026-12-27",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-14",
-    "2027-01-16",
-    "2027-01-19"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c8fa-b0a5-721a-90b8-a6c902a2c880",
-   "title": "La noche de los camareros",
-   "text": "La noche de los camareros La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-16",
-   "end": "2027-01-19",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8fa-45ed-72c4-8545-d88083d2dfd7%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-27",
@@ -5222,6 +5133,38 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2026-12-28",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-11",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#soy-un-kiwi-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c83e-49c6-737f-9ccc-4fd0309e3c10",
+   "title": "Soy un Kiwi",
+   "text": "Soy un Kiwi La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-30",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c83a-8bf7-70e5-9373-19e34cd46f01%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via": {
    "days": [
     "2026-12-28",
@@ -5276,6 +5219,31 @@
    "end": "2027-01-27",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c900-f99e-7326-bc66-5f28d5481ab6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-26",
+    "2026-12-30",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-cdf6-71c9-b553-526e1f6ff8cc",
+   "title": "Adulto En Prácticas ( Abuelo En Serio)",
+   "text": "Adulto En Prácticas ( Abuelo En Serio) La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-11-13",
+   "end": "2027-01-30",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -5489,34 +5457,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
-   "title": "Vermut y Risas, en La Latina",
-   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-la-parroquia-del-humor": {
    "days": [
     "2027-01-02",
@@ -5724,6 +5664,32 @@
    "end": "2027-01-21",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5b7-39a0-709f-9a3c-c0207af1c29c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-la-bruja-canalla": {
+   "days": [
+    "2026-12-27",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-14",
+    "2027-01-16",
+    "2027-01-19"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-noche-de-los-camareros-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c8fa-b0a5-721a-90b8-a6c902a2c880",
+   "title": "La noche de los camareros",
+   "text": "La noche de los camareros La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-16",
+   "end": "2027-01-19",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8fa-45ed-72c4-8545-d88083d2dfd7%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -6200,7 +6166,7 @@
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2027-01-03",
+   "start": "2026-12-26",
    "end": "2027-01-03",
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a27a32-b269-7266-91ca-de2d0df36cd9%252Fraw&w=384&q=75",
