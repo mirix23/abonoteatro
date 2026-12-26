@@ -1713,6 +1713,58 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019febf0-e203-7282-af6b-32d478797490",
+   "title": "¡NO ABRAS LAS PUERTA!",
+   "text": "¡NO ABRAS LAS PUERTA! Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-07",
+   "end": "2027-03-31",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f551-ad5a-732a-bb5a-d417054b56d6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-20"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a1ef62-df66-72a8-8138-f01de2a034ec",
+   "title": "Baby y Boomer",
+   "text": "Baby y Boomer La Bruja Canalla Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-21",
+   "end": "2027-01-20",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1ef64-56c5-729e-bf0d-78a476ebdf5a%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
    "days": [
     "2026-12-30",
@@ -1735,28 +1787,6 @@
    "end": "2027-01-30",
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a05864-a1eb-71e9-88b1-5458245bafa6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
-   "days": [
-    "2027-01-02",
-    "2027-01-20"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a1ef62-df66-72a8-8138-f01de2a034ec",
-   "title": "Baby y Boomer",
-   "text": "Baby y Boomer La Bruja Canalla Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-21",
-   "end": "2027-01-20",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1ef64-56c5-729e-bf0d-78a476ebdf5a%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -2809,36 +2839,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
-   "days": [],
-   "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019febf0-e203-7282-af6b-32d478797490",
-   "title": "¡NO ABRAS LAS PUERTA!",
-   "text": "¡NO ABRAS LAS PUERTA! Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-07",
-   "end": "2027-03-31",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f551-ad5a-732a-bb5a-d417054b56d6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#canajazz-ambigu-del-teatro-pavon": {
    "days": [
     "2027-01-03",
@@ -3060,31 +3060,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway": {
-   "days": [
-    "2026-12-29",
-    "2027-01-05",
-    "2027-01-12",
-    "2027-01-19",
-    "2027-01-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019f19cd-c5f6-736a-8173-53e4cf2646b8",
-   "title": "BINGO MUSICAL DALPAO",
-   "text": "BINGO MUSICAL DALPAO Espacio Broadway Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-04",
-   "end": "2027-03-30",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f19cd-1f75-732f-98b6-3b1b4c31687f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#a-clase-de-rock-la-historia-de-la-musica-mas-rebelde-sala-galileo-galilei": {
    "days": [
     "2026-12-30"
@@ -3229,6 +3204,31 @@
    "venue": "Espacio Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a032fd-0b39-70d9-bbe7-847005cf624c%252Fraw&w=384&q=75",
    "first_seen": "2026-12-26T14:26:50.996790+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway": {
+   "days": [
+    "2026-12-29",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019f19cd-c5f6-736a-8173-53e4cf2646b8",
+   "title": "BINGO MUSICAL DALPAO",
+   "text": "BINGO MUSICAL DALPAO Espacio Broadway Música",
+   "category": "Música",
+   "categories": [
+    "Música"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-04",
+   "end": "2027-03-30",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f19cd-1f75-732f-98b6-3b1b4c31687f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -4628,66 +4628,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
-   "title": "Los Monólogos De Huertas",
-   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-27",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 9,
-    "url": "https://feverup.com/m/362313"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8,
-     "count": 9,
-     "url": "https://feverup.com/m/362313",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-26",
@@ -4740,27 +4680,6 @@
    "end": "2027-01-30",
    "venue": "La Butaca Amarilla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9f8-8982-72f7-977d-d60f90892128%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#terapia-casi-gratis-teatro-de-las-aguas": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#terapia-casi-gratis-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-45f9-7362-868d-9b7a20661c59",
-   "title": "Terapia Casi Gratis",
-   "text": "Terapia Casi Gratis Teatro De Las Aguas Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-03-20",
-   "end": "2026-12-26",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a16383-bc9f-7323-8cb9-b7c9f0ba327c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4858,6 +4777,66 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
+   "title": "Los Monólogos De Huertas",
+   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-27",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
    "days": [
@@ -8497,6 +8476,30 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
    "days": [
     "2026-12-26",
@@ -8622,30 +8625,6 @@
    "end": "2027-02-26",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65c-5de2-7318-81be-b7a68bb40f5c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []

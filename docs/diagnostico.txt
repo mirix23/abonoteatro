@@ -1,14 +1,6 @@
-Actualizado: 2026-12-26T14:26:50.996790+00:00
+Actualizado: 2026-12-26T15:00:12.858283+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listado https://www.atrapalo.com/entradas/madrid/: ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
-Listados de Atrápalo: 0 fichas con nota
-Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
-Sitemap de Atrápalo: 3313 fichas
-Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
-Catálogo: 3318 fichas. Eventos por enlazar: 19. Fichas leídas: 17. Fallos de lectura HTTP: 0. Tiempo: 46s (límite 150s).
-Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
 
@@ -61,7 +53,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (281)
+EVENTOS SIN NOTA (280)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -295,7 +287,6 @@ Tampoco es para tanto [La Bruja Canalla]
 Tati Cruz [La Butaca Amarilla]
 Te lo digo con cariño [La Otra Movida]
 Te quiero… pero no es lo mismo [Parada 42]
-Terapia Casi Gratis [Teatro De Las Aguas]
 Tortitas VIPS [VIPS MADRID]
 Tour Complutum Ciudad Romana [Ciudad Romana De Complutum]
 Tour Ecos Del Toledo Desconocido [Plaza De Zocodover (Toledo)]
@@ -344,21 +335,4 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (17)
-19 Días: Tributo al maestro Sabina [Espacio Gran Vía] -> 19-dias-tributo-al-maestro-sabina: ficha sin opiniones
-A RITMO DE COPLA [Espacio Gran Vía] -> a-ritmo-de-copla: ficha sin opiniones
-DESPECHA [Espacio Gran Vía] -> despecha: ficha sin opiniones
-Divas, Un Homenaje A Las Grandes Voces [Espacio Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-ELIXIR - Erotic Cabaret Show [Espacio Gran Vía] -> elixir-erotic-cabaret-show: ficha sin opiniones
-ESCANDALO! [Espacio Gran Vía] -> escandalo: ficha sin opiniones
-El Sexólogo Del Humor [Espacio Gran Vía] -> el-sexologo-del-humor: ficha sin opiniones
-Esto Es Hollywood [Espacio Gran Vía] -> esto-es-hollywood: ficha sin opiniones
-Golden Crooner [Espacio Gran Vía] -> golden-crooner: ficha sin opiniones
-Hotel Deseo [Espacio Gran Vía] -> hotel-deseo: ficha sin opiniones
-LAS REINAS DEL POP [Espacio Gran Vía] -> las-reinas-del-pop: ficha sin opiniones
-Leyendas De Rock [Espacio Gran Vía] -> leyendas-del-rock: ficha sin opiniones
-MARIDO DE ALQUILER [Espacio Gran Vía] -> marido-en-alquiler: ficha sin opiniones
-NEW YORK, NEW YORK. Vive los éxitos de Broadway [Espacio Gran Vía] -> new-york-new-york-vive-los-exitos-de-broadway: ficha sin opiniones
-NOCHES ENCENDIDAS [Espacio Gran Vía] -> noches-encendidas: ficha sin opiniones
-NUMERO DESCONOCIDO [Espacio Gran Vía] -> numero-desconocido: ficha sin opiniones
-Spanish Horror Story [Espacio Gran Vía] -> spanish-horror-story: ficha sin opiniones
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
