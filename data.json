@@ -3765,6 +3765,42 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey",
+   "url": "https://www.abonoteatro.com/evento/01a18c17-c498-7089-87f4-181d0692bbdc",
+   "title": "PISTA DE HIELO DE SUEÑARGANDA",
+   "text": "PISTA DE HIELO DE SUEÑARGANDA SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
    "days": [
     "2026-12-26",
@@ -3811,42 +3847,6 @@
    "end": "2027-01-31",
    "venue": "Palacio De Gaviria",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey",
-   "url": "https://www.abonoteatro.com/evento/01a18c17-c498-7089-87f4-181d0692bbdc",
-   "title": "PISTA DE HIELO DE SUEÑARGANDA",
-   "text": "PISTA DE HIELO DE SUEÑARGANDA SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-10",
-   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -16324,7 +16324,7 @@
   },
   "https://www.abonoteatro.com/programacion#luis-alvarez-un-angel-en-la-tierra-camaron-gran-teatro-caixabank-principe-pio": {
    "v": 4,
-   "at": "2026-12-24T06:51:22.886702+00:00",
+   "at": "2026-12-26T07:46:59.326687+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#la-celestina-teatro-serrano": {
@@ -16746,7 +16746,7 @@
   },
   "https://www.abonoteatro.com/programacion#reiniciando-teatro-de-las-aguas": {
    "v": 4,
-   "at": "2026-12-24T06:51:22.886702+00:00",
+   "at": "2026-12-26T07:46:59.326687+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
@@ -17034,7 +17034,7 @@
   },
   "https://www.abonoteatro.com/programacion#the-all-night-long-big-band-sala-galileo-galilei": {
    "v": 4,
-   "at": "2026-12-24T06:51:22.886702+00:00",
+   "at": "2026-12-26T07:46:59.326687+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul": {
@@ -18139,7 +18139,7 @@
   },
   "https://www.abonoteatro.com/programacion#madame-blablasky-off-latina": {
    "v": 4,
-   "at": "2026-12-24T06:51:22.886702+00:00",
+   "at": "2026-12-26T07:46:59.326687+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#fugaz-por-javier-luxor-off-latina": {
@@ -18522,7 +18522,7 @@
   },
   "https://www.abonoteatro.com/programacion#puro-imposible-sala-houdini": {
    "v": 4,
-   "at": "2026-12-24T06:51:22.886702+00:00",
+   "at": "2026-12-26T07:46:59.326687+00:00",
    "entry": null
   },
   "https://www.abonoteatro.com/programacion#el-juego-de-la-mente-magia-mental-con-ariel-hamui-teatro-escondido-gran-via": {
@@ -20113,5 +20113,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-25T22:01:34.844106+00:00"
+ "atra_list_try": "2026-12-26T07:46:59.326687+00:00"
 }
