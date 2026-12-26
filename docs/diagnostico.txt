@@ -1,10 +1,6 @@
-Actualizado: 2026-12-26T07:46:59.326687+00:00
+Actualizado: 2026-12-26T08:36:00.091221+00:00
 
-Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 51 páginas leídas, 50 espectáculos
-Sitemap de Atrápalo: 3313 fichas
-Catálogo: 3323 fichas. Eventos por enlazar: 5. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
-Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
 
@@ -332,9 +328,4 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (5)
-LUIS ÁLVAREZ - UN ÁNGEL EN LA TIERRA "CAMARÓN" [Gran Teatro Caixabank Príncipe Pío] -> luis-alvarez-un-angel-en-la-tierra: ficha sin opiniones
-Madame Blablasky [Off Latina] -> madame-blablasky: ficha sin opiniones
-Puro Imposible [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Reiniciando [Teatro De Las Aguas] -> reiniciando: ficha sin opiniones
-THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei] -> the-all-night-long-big-band: ficha sin opiniones
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
