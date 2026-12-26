@@ -3035,27 +3035,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria",
-   "url": "https://www.abonoteatro.com/evento/01a230eb-be90-7236-9af4-eb432c044e85",
-   "title": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\"",
-   "text": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\" Sala La Imaginaria Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-06",
-   "end": "2026-12-27",
-   "venue": "Sala La Imaginaria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a230e9-a06d-7355-934f-90e309395183%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-26T10:59:20.743711+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#fuego-frecuencia-sala-zenith": {
    "days": [
     "2026-12-27"
@@ -8017,27 +7996,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#ni-truco-ni-trato-teatro-arlequin-gran-via": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#ni-truco-ni-trato-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/01a0ed82-de32-735c-ab33-1f4341bf8b65",
-   "title": "NI TRUCO NI TRATO",
-   "text": "NI TRUCO NI TRATO Teatro Arlequín Gran Vía Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-03",
-   "end": "2026-12-26",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0ed82-691a-72ac-be77-63f0c6c4774f%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-23T14:44:10.644369+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini": {
    "days": [
     "2026-12-27",
@@ -8262,62 +8220,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini": {
-   "days": [],
-   "href": "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-b0d0-706a-b8f7-4eeb0f600d2f",
-   "title": "El Rey De Trebol - Magia De Cerca",
-   "text": "El Rey De Trebol - Magia De Cerca Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-03-22",
-   "end": "2026-12-26",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed654-8436-712e-873c-b73b6769a3c5%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-26T11:31:02.325607+00:00",
-   "rating": {
-    "score": 10.0,
-    "count": 213,
-    "url": "https://feverup.com/m/184221"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 10,
-     "count": 213,
-     "url": "https://feverup.com/m/184221",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
    "days": [
     "2026-12-26",
@@ -8417,6 +8319,31 @@
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f038e-b9cf-715a-a099-1e7e61821325%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T13:32:31.061422+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
