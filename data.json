@@ -2963,50 +2963,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-a039-7102-a30b-9692ad235e07",
-   "title": "Tablao Flamenco - Vallekas Flamenka",
-   "text": "Tablao Flamenco - Vallekas Flamenka Taberna Flamenca El Cortijo Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2024-01-21",
-   "end": "2026-12-30",
-   "venue": "Taberna Flamenca El Cortijo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5c0-3e61-73af-95c6-016cce0ee551%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#conciertode-navidad-rock-con-n-the-new-valdemoro-el-reston": {
-   "days": [
-    "2026-12-26"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#conciertode-navidad-rock-con-n-the-new-valdemoro-el-reston",
-   "url": "https://www.abonoteatro.com/evento/01a16816-2012-736e-b2c2-5fd2b5158015",
-   "title": "CONCIERTODE NAVIDAD \"ROCK CON ñ\"",
-   "text": "CONCIERTODE NAVIDAD \"ROCK CON ñ\" The New Valdemoro El Restón Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "venue": "The New Valdemoro El Restón",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a16816-1ec6-73c9-87fe-92212827c3d0%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#feeling-good-off-latina": {
    "days": [
     "2026-12-26"
@@ -3056,6 +3012,29 @@
    "end": "2026-12-27",
    "venue": "Sala Zenith",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a299b4-ada1-7053-a451-9ea30fd115d0%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-a039-7102-a30b-9692ad235e07",
+   "title": "Tablao Flamenco - Vallekas Flamenka",
+   "text": "Tablao Flamenco - Vallekas Flamenka Taberna Flamenca El Cortijo Música",
+   "category": "Música",
+   "categories": [
+    "Música"
+   ],
+   "province": "Madrid",
+   "start": "2024-01-21",
+   "end": "2026-12-30",
+   "venue": "Taberna Flamenca El Cortijo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5c0-3e61-73af-95c6-016cce0ee551%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4437,39 +4416,27 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
+  "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla": {
    "days": [
     "2026-12-26",
-    "2027-01-15",
-    "2027-01-29"
+    "2027-01-30"
    ],
-   "href": "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-f0fe-7130-ab05-37f054d82161",
-   "title": "Miguel Sincero En Platea",
-   "text": "Miguel Sincero En Platea Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
+   "href": "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-5728-7233-bd4f-62ab78ba5bde",
+   "title": "Molina Gómez",
+   "text": "Molina Gómez La Butaca Amarilla Monólogo",
    "category": "Monólogo",
    "categories": [
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2022-05-14",
-   "end": "2027-01-29",
-   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019efe4d-01c2-7165-87f6-011fbe91bb95%252Fraw&w=384&q=75",
+   "start": "2026-01-10",
+   "end": "2027-01-30",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9f8-8982-72f7-977d-d60f90892128%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 8,
-    "url": "https://www.atrapalo.com/entradas/miguel-sincero-en-platea_e4858121/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 8.0,
-     "count": 8,
-     "url": "https://www.atrapalo.com/entradas/miguel-sincero-en-platea_e4858121/"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#trifulca-la-otra-movida": {
    "days": [
@@ -4513,54 +4480,6 @@
    "end": "2027-01-24",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed685-1adf-7060-833d-4316f3d6df75%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#milf-mujer-inteligente-libre-y-feliz-teatro-escondido-gran-via": {
-   "days": [
-    "2026-12-26",
-    "2027-01-08",
-    "2027-01-09"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#milf-mujer-inteligente-libre-y-feliz-teatro-escondido-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-dd8c-7256-9fd4-278812e5ac4d",
-   "title": "Milf (Mujer, Inteligente, Libre Y Feliz)",
-   "text": "Milf (Mujer, Inteligente, Libre Y Feliz) Teatro Escondido Gran Vía Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-10-18",
-   "end": "2027-01-09",
-   "venue": "Teatro Escondido Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6af-b4ca-700e-b725-9c5eb8688730%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-26",
-    "2026-12-30",
-    "2027-01-08",
-    "2027-01-15",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-cdf6-71c9-b553-526e1f6ff8cc",
-   "title": "Adulto En Prácticas ( Abuelo En Serio)",
-   "text": "Adulto En Prácticas ( Abuelo En Serio) La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-11-13",
-   "end": "2027-01-30",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4948,6 +4867,58 @@
    "end": "2027-01-10",
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed59a-f231-7260-a43c-fc5fcc26ad06%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
+   "days": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c9ba-47eb-70e1-a155-cfe78e924645",
+   "title": "Vermut Rojo Open Mic, en La Latina",
+   "text": "Vermut Rojo Open Mic, en La Latina La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-03",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c9b9-ea22-73e6-83d4-d5726743401d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
+   "title": "Vermut y Risas, en La Latina",
+   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -5481,6 +5452,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-26",
+    "2026-12-30",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-cdf6-71c9-b553-526e1f6ff8cc",
+   "title": "Adulto En Prácticas ( Abuelo En Serio)",
+   "text": "Adulto En Prácticas ( Abuelo En Serio) La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-11-13",
+   "end": "2027-01-30",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#dos-gordos-muy-grasiosos-la-bruja-canalla": {
    "days": [
     "2026-12-30"
@@ -5689,34 +5685,6 @@
      "approx": true
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
-   "title": "Vermut y Risas, en La Latina",
-   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-la-parroquia-del-humor": {
    "days": [
@@ -6116,30 +6084,6 @@
      "approx": true
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-rojo-open-mic-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c9ba-47eb-70e1-a155-cfe78e924645",
-   "title": "Vermut Rojo Open Mic, en La Latina",
-   "text": "Vermut Rojo Open Mic, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-03",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c9b9-ea22-73e6-83d4-d5726743401d%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#cosas-de-autista-la-parroquia-del-humor": {
    "days": [
@@ -6694,6 +6638,29 @@
    "end": "2027-01-30",
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed70f-2730-7215-bda8-f29dc0e272c4%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#milf-mujer-inteligente-libre-y-feliz-teatro-escondido-gran-via": {
+   "days": [
+    "2026-12-26",
+    "2027-01-08",
+    "2027-01-09"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#milf-mujer-inteligente-libre-y-feliz-teatro-escondido-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-dd8c-7256-9fd4-278812e5ac4d",
+   "title": "Milf (Mujer, Inteligente, Libre Y Feliz)",
+   "text": "Milf (Mujer, Inteligente, Libre Y Feliz) Teatro Escondido Gran Vía Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-10-18",
+   "end": "2027-01-09",
+   "venue": "Teatro Escondido Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6af-b4ca-700e-b725-9c5eb8688730%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -7376,6 +7343,40 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
+   "days": [
+    "2026-12-26",
+    "2027-01-15",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-f0fe-7130-ab05-37f054d82161",
+   "title": "Miguel Sincero En Platea",
+   "text": "Miguel Sincero En Platea Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2022-05-14",
+   "end": "2027-01-29",
+   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019efe4d-01c2-7165-87f6-011fbe91bb95%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/miguel-sincero-en-platea_e4858121/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 8.0,
+     "count": 8,
+     "url": "https://www.atrapalo.com/entradas/miguel-sincero-en-platea_e4858121/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#escuchad-y-aprended-la-bruja-canalla": {
    "days": [
@@ -8281,28 +8282,6 @@
    "end": "2027-01-30",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23b5d-b544-726c-92e3-0d4d1001d2a4%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla": {
-   "days": [
-    "2026-12-26",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-5728-7233-bd4f-62ab78ba5bde",
-   "title": "Molina Gómez",
-   "text": "Molina Gómez La Butaca Amarilla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-01-10",
-   "end": "2027-01-30",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9f8-8982-72f7-977d-d60f90892128%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
