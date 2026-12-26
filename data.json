@@ -1347,6 +1347,40 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla": {
+   "days": [
+    "2026-12-26"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/01a2500f-9654-72ed-beba-269a47f14a06",
+   "title": "Inmaduro a los 50",
+   "text": "Inmaduro a los 50 La Butaca Amarilla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25014-3d1c-71a7-b040-4c626c457a37%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-26T12:36:20.237306+00:00",
+   "rating": {
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/nacho-g-inmaduro-a-los-50_e4948916/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/nacho-g-inmaduro-a-los-50_e4948916/",
+     "approx": true
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
    "days": [
     "2026-12-26",
@@ -1394,38 +1428,6 @@
      "score": 6.0,
      "count": 6,
      "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#vivir-en-el-estrecho-off-latina": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vivir-en-el-estrecho-off-latina",
-   "url": "https://www.abonoteatro.com/evento/01a16cf2-34c5-72b3-b5a1-23524dd5ee4e",
-   "title": "¿VIVIR EN EL ESTRECHO?",
-   "text": "¿VIVIR EN EL ESTRECHO? Off Latina Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-01",
-   "end": "2026-12-27",
-   "venue": "Off Latina",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a16cf1-52fd-72d0-a246-80db770df20a%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/vivir-en-el-estrecho_e4956339/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/vivir-en-el-estrecho_e4956339/"
     }
    ]
   },
@@ -2366,7 +2368,7 @@
    ],
    "province": "Madrid",
    "start": "2023-06-06",
-   "end": "2027-01-24",
+   "end": "2027-01-10",
    "venue": "Axel Hotel Madrid",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5a6-7ed3-733d-8e89-7e0def0b13b7%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
@@ -3305,39 +3307,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
-   "days": [
-    "2026-12-26",
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey",
-   "url": "https://www.abonoteatro.com/evento/01a181e0-141b-7392-8576-a5115d19e6e7",
-   "title": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD",
-   "text": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Infantil / Familiar",
-   "category": "Infantil / Familiar",
-   "categories": [
-    "Circo / Cabaret",
-    "Infantil / Familiar"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-10",
-   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18826-20be-732b-9174-cd72a30380d7%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
    "days": [
     "2026-12-26",
@@ -3464,6 +3433,39 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
+   "days": [
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey",
+   "url": "https://www.abonoteatro.com/evento/01a181e0-141b-7392-8576-a5115d19e6e7",
+   "title": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD",
+   "text": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Infantil / Familiar",
+   "category": "Infantil / Familiar",
+   "categories": [
+    "Circo / Cabaret",
+    "Infantil / Familiar"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18826-20be-732b-9174-cd72a30380d7%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul": {
    "days": [
@@ -3764,92 +3766,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey",
-   "url": "https://www.abonoteatro.com/evento/01a18c17-c498-7089-87f4-181d0692bbdc",
-   "title": "PISTA DE HIELO DE SUEÑARGANDA",
-   "text": "PISTA DE HIELO DE SUEÑARGANDA SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-10",
-   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria",
-   "url": "https://www.abonoteatro.com/evento/01a23757-d4df-7000-8ecd-2f123281197c",
-   "title": "Salvador Dali Infinito",
-   "text": "Salvador Dali Infinito Palacio De Gaviria Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-31",
-   "venue": "Palacio De Gaviria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
    "days": [
     "2026-12-26",
@@ -3930,6 +3846,92 @@
    "end": "2027-01-10",
    "venue": "Museo de la Felicidad",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria",
+   "url": "https://www.abonoteatro.com/evento/01a23757-d4df-7000-8ecd-2f123281197c",
+   "title": "Salvador Dali Infinito",
+   "text": "Salvador Dali Infinito Palacio De Gaviria Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-31",
+   "venue": "Palacio De Gaviria",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey",
+   "url": "https://www.abonoteatro.com/evento/01a18c17-c498-7089-87f4-181d0692bbdc",
+   "title": "PISTA DE HIELO DE SUEÑARGANDA",
+   "text": "PISTA DE HIELO DE SUEÑARGANDA SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4520,29 +4522,6 @@
    "end": "2027-01-17",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c2-e2f6-7298-93f8-2a84b260c304%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-26",
-    "2027-01-23",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-b72e-73dc-9c26-662f7448ff47",
-   "title": "Sin Secuelas Aparentes",
-   "text": "Sin Secuelas Aparentes La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-04-30",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1830-0e93-7384-a97a-0725ce579fa6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -7559,6 +7538,29 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-26",
+    "2027-01-23",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-b72e-73dc-9c26-662f7448ff47",
+   "title": "Sin Secuelas Aparentes",
+   "text": "Sin Secuelas Aparentes La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-04-30",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1830-0e93-7384-a97a-0725ce579fa6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#el-trainer-la-parroquia-del-humor": {
    "days": [
     "2027-01-23"
@@ -8190,59 +8192,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#magia-en-la-bruja-canalla-la-bruja-canalla": {
-   "days": [
-    "2026-12-26",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-14",
-    "2027-01-16",
-    "2027-01-21",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magia-en-la-bruja-canalla-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a1a2a7-fb02-7369-b903-6e50517ca46c",
-   "title": "Magia en La Bruja Canalla",
-   "text": "Magia en La Bruja Canalla La Bruja Canalla Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-07",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a2a7-7a2f-70bd-b869-8fc401728937%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#otras-magias-caperucita-la-bruja-canalla": {
-   "days": [
-    "2026-12-26",
-    "2027-01-14",
-    "2027-01-23",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#otras-magias-caperucita-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a1a0c8-48a5-7209-bce1-c34fdb86418b",
-   "title": "Otras magias caperucita",
-   "text": "Otras magias caperucita La Bruja Canalla Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-21",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c7-cf1b-706a-be66-a03ca9dce520%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
    "days": [
     "2026-12-26",
@@ -8312,6 +8261,31 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini": {
    "days": [],
@@ -8446,31 +8420,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
    "days": [
     "2026-12-28",
@@ -8548,27 +8497,6 @@
    "end": "2027-01-06",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65b-803d-739b-b110-e042d37c8c4e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#me-parto-la-magia-la-butaca-amarilla": {
-   "days": [
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#me-parto-la-magia-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-f737-710a-82d5-077c48cf4bd9",
-   "title": "Me Parto La Magia",
-   "text": "Me Parto La Magia La Butaca Amarilla Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-04-05",
-   "end": "2026-12-30",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f8943-0f1a-71c1-8767-d96a3d50e353%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8670,6 +8598,35 @@
    "end": "2027-01-21",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f4b2-669c-702f-8202-92e5ac4defef%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#magia-en-la-bruja-canalla-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-14",
+    "2027-01-16",
+    "2027-01-21",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magia-en-la-bruja-canalla-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a1a2a7-fb02-7369-b903-6e50517ca46c",
+   "title": "Magia en La Bruja Canalla",
+   "text": "Magia en La Bruja Canalla La Bruja Canalla Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-07",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a2a7-7a2f-70bd-b869-8fc401728937%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8860,6 +8817,30 @@
    "end": "2027-06-27",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a08afe-bc07-735d-ad18-d5ccb0f78a49%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#otras-magias-caperucita-la-bruja-canalla": {
+   "days": [
+    "2026-12-26",
+    "2027-01-14",
+    "2027-01-23",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#otras-magias-caperucita-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a1a0c8-48a5-7209-bce1-c34fdb86418b",
+   "title": "Otras magias caperucita",
+   "text": "Otras magias caperucita La Bruja Canalla Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-21",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c7-cf1b-706a-be66-a03ca9dce520%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -20185,5 +20166,5 @@
    "count": 8
   }
  },
- "atra_list_try": "2026-12-26T11:31:02.325607+00:00"
+ "atra_list_try": "2026-12-26T12:36:20.237306+00:00"
 }
