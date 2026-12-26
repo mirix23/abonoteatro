@@ -4384,94 +4384,27 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida": {
+  "https://www.abonoteatro.com/programacion#calla-parada-42": {
    "days": [
     "2026-12-26",
-    "2026-12-27",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-29",
-    "2027-01-30"
+    "2027-01-17"
    ],
-   "href": "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-cb07-73a0-9777-2dfc57976420",
-   "title": "El Tardeo De La Comedia",
-   "text": "El Tardeo De La Comedia La Otra Movida Monólogo",
+   "href": "https://www.abonoteatro.com/programacion#calla-parada-42",
+   "url": "https://www.abonoteatro.com/evento/01a1a0c2-ee81-73cb-957a-b1fd719c51ea",
+   "title": "Calla!!!",
+   "text": "Calla!!! Parada 42 Monólogo",
    "category": "Monólogo",
    "categories": [
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2026-01-10",
-   "end": "2027-01-31",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06671-7b7f-7147-8799-ad655c16d0a0%252Fraw&w=384&q=75",
+   "start": "2026-12-26",
+   "end": "2027-01-17",
+   "venue": "Parada 42",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c2-e2f6-7298-93f8-2a84b260c304%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-2f54-7226-b00c-74eb9258ab1f",
-   "title": "La Otra Movida Comedy",
-   "text": "La Otra Movida Comedy La Otra Movida Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-09-11",
-   "end": "2027-01-31",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-e38d-717f-9ae8-46d4aacabb80%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.0,
-    "count": 33,
-    "url": "https://feverup.com/m/458389"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.0,
-     "count": 33,
-     "url": "https://feverup.com/m/458389"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#la-parada-comedy-club-parada-42": {
    "days": [
@@ -4526,108 +4459,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#marique-la-otra-movida": {
-   "days": [
-    "2026-12-26",
-    "2027-01-07",
-    "2027-01-17"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#marique-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-c203-730c-b9f5-26c7ab32aa4c",
-   "title": "Mari¿Qué?",
-   "text": "Mari¿Qué? La Otra Movida Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-03-15",
-   "end": "2027-01-17",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9ee-63ca-731c-9062-e821d0fe4ca0%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#superpringados-parada-42": {
-   "days": [
-    "2026-12-26",
-    "2027-01-22",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#superpringados-parada-42",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-81e8-7244-9c83-6cd627b564c8",
-   "title": "Superpringados",
-   "text": "Superpringados Parada 42 Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-06-05",
-   "end": "2027-01-28",
-   "venue": "Parada 42",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1837-7e83-721f-b552-ebdca0c817fe%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#buitrago-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "days": [
-    "2026-12-26",
-    "2027-01-09",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#buitrago-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-88d3-73f7-92b3-b66b54f0dffa",
-   "title": "Buitrago En Platea",
-   "text": "Buitrago En Platea Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-21",
-   "end": "2027-01-29",
-   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0432f-636d-71ea-b7a7-963db4212572%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 8,
-    "url": "https://www.atrapalo.com/entradas/buitrago-en-platea_e4903340/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 8.0,
-     "count": 8,
-     "url": "https://www.atrapalo.com/entradas/buitrago-en-platea_e4903340/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#calla-parada-42": {
-   "days": [
-    "2026-12-26",
-    "2027-01-17"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#calla-parada-42",
-   "url": "https://www.abonoteatro.com/evento/01a1a0c2-ee81-73cb-957a-b1fd719c51ea",
-   "title": "Calla!!!",
-   "text": "Calla!!! Parada 42 Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-26",
-   "end": "2027-01-17",
-   "venue": "Parada 42",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c2-e2f6-7298-93f8-2a84b260c304%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#miguel-sincero-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-26",
@@ -4661,28 +4492,6 @@
      "url": "https://www.atrapalo.com/entradas/miguel-sincero-en-platea_e4858121/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla": {
-   "days": [
-    "2026-12-26",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-5728-7233-bd4f-62ab78ba5bde",
-   "title": "Molina Gómez",
-   "text": "Molina Gómez La Butaca Amarilla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-01-10",
-   "end": "2027-01-30",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9f8-8982-72f7-977d-d60f90892128%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#trifulca-la-otra-movida": {
    "days": [
@@ -4922,6 +4731,60 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-2f54-7226-b00c-74eb9258ab1f",
+   "title": "La Otra Movida Comedy",
+   "text": "La Otra Movida Comedy La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-09-11",
+   "end": "2027-01-31",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-e38d-717f-9ae8-46d4aacabb80%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.0,
+    "count": 33,
+    "url": "https://feverup.com/m/458389"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.0,
+     "count": 33,
+     "url": "https://feverup.com/m/458389"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#rafa-carmona-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
@@ -5194,6 +5057,41 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-cb07-73a0-9777-2dfc57976420",
+   "title": "El Tardeo De La Comedia",
+   "text": "El Tardeo De La Comedia La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-01-10",
+   "end": "2027-01-31",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06671-7b7f-7147-8799-ad655c16d0a0%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#jamona-la-otra-movida": {
    "days": [
     "2026-12-27",
@@ -5350,28 +5248,6 @@
    "end": "2027-01-31",
    "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9dd-dfd4-7307-aa06-401164fba45e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-27",
-    "2027-01-21"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-0125-73fb-a76c-04bbdbf03c54",
-   "title": "Nunca Es Tarde",
-   "text": "Nunca Es Tarde La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-10-25",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06675-af03-72cd-b6c1-240a056548ed%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -6598,6 +6474,29 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#marique-la-otra-movida": {
+   "days": [
+    "2026-12-26",
+    "2027-01-07",
+    "2027-01-17"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#marique-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-c203-730c-b9f5-26c7ab32aa4c",
+   "title": "Mari¿Qué?",
+   "text": "Mari¿Qué? La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-03-15",
+   "end": "2027-01-17",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9ee-63ca-731c-9062-e821d0fe4ca0%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#a-bocajarro-la-bruja-canalla": {
    "days": [
     "2027-01-08",
@@ -6820,6 +6719,40 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#buitrago-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
+   "days": [
+    "2026-12-26",
+    "2027-01-09",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#buitrago-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-88d3-73f7-92b3-b66b54f0dffa",
+   "title": "Buitrago En Platea",
+   "text": "Buitrago En Platea Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-21",
+   "end": "2027-01-29",
+   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0432f-636d-71ea-b7a7-963db4212572%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/buitrago-en-platea_e4903340/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 8.0,
+     "count": 8,
+     "url": "https://www.atrapalo.com/entradas/buitrago-en-platea_e4903340/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#el-show-de-molina-gomez-la-bruja-canalla": {
    "days": [
@@ -7746,6 +7679,28 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-27",
+    "2027-01-21"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#nunca-es-tarde-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-0125-73fb-a76c-04bbdbf03c54",
+   "title": "Nunca Es Tarde",
+   "text": "Nunca Es Tarde La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-10-25",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06675-af03-72cd-b6c1-240a056548ed%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#esto-es-un-monologo-la-bruja-canalla": {
    "days": [
     "2027-01-22",
@@ -7785,6 +7740,29 @@
    "end": "2027-01-22",
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed68c-9baf-7209-8981-5eaa65a4a32d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#superpringados-parada-42": {
+   "days": [
+    "2026-12-26",
+    "2027-01-22",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#superpringados-parada-42",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-81e8-7244-9c83-6cd627b564c8",
+   "title": "Superpringados",
+   "text": "Superpringados Parada 42 Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-06-05",
+   "end": "2027-01-28",
+   "venue": "Parada 42",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1837-7e83-721f-b552-ebdca0c817fe%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8307,6 +8285,28 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla": {
+   "days": [
+    "2026-12-26",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#molina-gomez-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-5728-7233-bd4f-62ab78ba5bde",
+   "title": "Molina Gómez",
+   "text": "Molina Gómez La Butaca Amarilla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-01-10",
+   "end": "2027-01-30",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9f8-8982-72f7-977d-d60f90892128%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#calla-la-otra-movida": {
    "days": [],
    "href": "https://www.abonoteatro.com/programacion#calla-la-otra-movida",
@@ -8500,29 +8500,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
-   "days": [
-    "2026-12-26",
-    "2026-12-28",
-    "2026-12-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-19d3-72c1-b723-8db5308e005e",
-   "title": "Manuel Alcalde - Close Fiction (un show de magia de cerca)",
-   "text": "Manuel Alcalde - Close Fiction (un show de magia de cerca) Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2023-07-01",
-   "end": "2026-12-29",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e10-710e-716b-a862-8ab08543f4b0%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
    "days": [
     "2026-12-27",
@@ -8625,6 +8602,29 @@
    "end": "2027-02-26",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65c-5de2-7318-81be-b7a68bb40f5c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
+   "days": [
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-19d3-72c1-b723-8db5308e005e",
+   "title": "Manuel Alcalde - Close Fiction (un show de magia de cerca)",
+   "text": "Manuel Alcalde - Close Fiction (un show de magia de cerca) Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2023-07-01",
+   "end": "2026-12-29",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e10-710e-716b-a862-8ab08543f4b0%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -15962,7 +15962,7 @@
    "orig": "",
    "year": null,
    "title": "2001: Una Odisea Del Espacio (V.O.S.E.)",
-   "imdb_at": "2026-12-24T15:40:26.540831+00:00"
+   "imdb_at": "2026-12-26T16:28:15.222334+00:00"
   },
   "ahora suegros son ellos": {
    "at": "2026-12-25T10:39:11.253485+00:00",
@@ -16109,7 +16109,7 @@
    "orig": "",
    "year": null,
    "title": "Misterioso Asesinato En Manhattan (V.O.S.E.)",
-   "imdb_at": "2026-12-24T15:40:26.540831+00:00"
+   "imdb_at": "2026-12-26T16:28:15.222334+00:00"
   },
   "mk2 cine paz": {
    "at": "2026-12-25T10:39:11.253485+00:00",
