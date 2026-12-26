@@ -1327,29 +1327,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#calles-que-van-a-dar-al-mar-teatro-de-las-aguas": {
-   "days": [
-    "2026-12-26",
-    "2027-01-17",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#calles-que-van-a-dar-al-mar-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/01a11aab-7c54-705f-91d5-6ed55feb8db9",
-   "title": "CALLES QUE VAN A DAR AL MAR",
-   "text": "CALLES QUE VAN A DAR AL MAR Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-11",
-   "end": "2027-01-31",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11aab-7bcd-7134-bb68-35683b3c5fa9%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#inmaduro-a-los-50-la-butaca-amarilla": {
    "days": [
     "2026-12-26"
@@ -2657,6 +2634,29 @@
      "url": "https://www.atrapalo.com/entradas/caballo-azul_e4955765/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#calles-que-van-a-dar-al-mar-teatro-de-las-aguas": {
+   "days": [
+    "2026-12-26",
+    "2027-01-17",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#calles-que-van-a-dar-al-mar-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/01a11aab-7c54-705f-91d5-6ed55feb8db9",
+   "title": "CALLES QUE VAN A DAR AL MAR",
+   "text": "CALLES QUE VAN A DAR AL MAR Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-11",
+   "end": "2027-01-31",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11aab-7bcd-7134-bb68-35683b3c5fa9%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#las-cosillas-del-querer-la-butaca-amarilla": {
    "days": [
@@ -4068,32 +4068,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
-   "title": "Sweet Space Museum – Diciembre",
-   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-02",
-   "end": "2026-12-31",
-   "venue": "Sweet Space Museum",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
    "days": [
     "2026-12-26",
@@ -4257,6 +4231,32 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
+   "title": "Sweet Space Museum – Diciembre",
+   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-02",
+   "end": "2026-12-31",
+   "venue": "Sweet Space Museum",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#museo-lazaro-galdiano-museo-lazaro-galdiano": {
    "days": [
     "2026-12-29",
@@ -4383,28 +4383,6 @@
      "url": "https://www.atrapalo.com/entradas/que-le-voy-a-hacer-si-yo-_e4955668/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#calla-parada-42": {
-   "days": [
-    "2026-12-26",
-    "2027-01-17"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#calla-parada-42",
-   "url": "https://www.abonoteatro.com/evento/01a1a0c2-ee81-73cb-957a-b1fd719c51ea",
-   "title": "Calla!!!",
-   "text": "Calla!!! Parada 42 Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-26",
-   "end": "2027-01-17",
-   "venue": "Parada 42",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c2-e2f6-7298-93f8-2a84b260c304%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#la-parada-comedy-club-parada-42": {
    "days": [
@@ -7654,6 +7632,28 @@
    "end": "2027-01-30",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8fc-8efb-7296-b3b1-29642b271af7%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#calla-parada-42": {
+   "days": [
+    "2026-12-26",
+    "2027-01-17"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#calla-parada-42",
+   "url": "https://www.abonoteatro.com/evento/01a1a0c2-ee81-73cb-957a-b1fd719c51ea",
+   "title": "Calla!!!",
+   "text": "Calla!!! Parada 42 Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "venue": "Parada 42",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c2-e2f6-7298-93f8-2a84b260c304%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
