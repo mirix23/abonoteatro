@@ -570,29 +570,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
-   "days": [
-    "2027-01-04",
-    "2027-01-25",
-    "2027-02-08"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-c44e-717e-96f3-3d8e3dcc475d",
-   "title": "Semen",
-   "text": "Semen Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-02-16",
-   "end": "2027-02-22",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed548-ce9a-73ed-93d1-c818b7c74a5b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#101-dalmatas-gran-teatro-caixabank-principe-pio": {
    "days": [
     "2027-01-06",
@@ -634,6 +611,29 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
+   "days": [
+    "2027-01-04",
+    "2027-01-25",
+    "2027-02-08"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-c44e-717e-96f3-3d8e3dcc475d",
+   "title": "Semen",
+   "text": "Semen Teatro Arlequín Gran Vía Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-02-16",
+   "end": "2027-02-22",
+   "venue": "Teatro Arlequín Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed548-ce9a-73ed-93d1-c818b7c74a5b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
    "days": [
@@ -1331,46 +1331,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
-   "days": [
-    "2026-12-26",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019f190c-e620-737d-bfd7-2c2fb24ac690",
-   "title": "¿Y SI FUNCIONA?",
-   "text": "¿Y SI FUNCIONA? Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-04",
-   "end": "2027-03-27",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.2,
-    "count": 14,
-    "url": "https://feverup.com/m/666981"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 14,
-     "url": "https://feverup.com/m/666981",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#calles-que-van-a-dar-al-mar-teatro-de-las-aguas": {
    "days": [
     "2026-12-26",
@@ -1876,6 +1836,46 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway": {
+   "days": [
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019f190c-e620-737d-bfd7-2c2fb24ac690",
+   "title": "¿Y SI FUNCIONA?",
+   "text": "¿Y SI FUNCIONA? Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-04",
+   "end": "2027-03-27",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.2,
+    "count": 14,
+    "url": "https://feverup.com/m/666981"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 14,
+     "url": "https://feverup.com/m/666981",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#las-gayshas-off-latina": {
    "days": [
@@ -3048,27 +3048,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria",
-   "url": "https://www.abonoteatro.com/evento/01a230eb-be90-7236-9af4-eb432c044e85",
-   "title": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\"",
-   "text": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\" Sala La Imaginaria Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-06",
-   "end": "2026-12-27",
-   "venue": "Sala La Imaginaria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a230e9-a06d-7355-934f-90e309395183%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#fuego-frecuencia-sala-zenith": {
    "days": [
     "2026-12-27"
@@ -3765,32 +3744,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
-   "title": "Sweet Space Museum – Diciembre",
-   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-02",
-   "end": "2026-12-31",
-   "venue": "Sweet Space Museum",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
    "days": [
     "2026-12-26",
@@ -3837,6 +3790,32 @@
    "end": "2027-01-31",
    "venue": "Palacio De Gaviria",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
+   "title": "Sweet Space Museum – Diciembre",
+   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-02",
+   "end": "2026-12-31",
+   "venue": "Sweet Space Museum",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8469,6 +8448,37 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-b0d0-706a-b8f7-4eeb0f600d2f",
+   "title": "El Rey De Trebol - Magia De Cerca",
+   "text": "El Rey De Trebol - Magia De Cerca Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-03-22",
+   "end": "2026-12-26",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed654-8436-712e-873c-b73b6769a3c5%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-26T09:29:08.755847+00:00",
+   "rating": {
+    "score": 10.0,
+    "count": 213,
+    "url": "https://feverup.com/m/184221"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 10,
+     "count": 213,
+     "url": "https://feverup.com/m/184221",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
    "days": [
@@ -20111,7 +20121,13 @@
    "v": 4,
    "at": "2026-12-25T19:37:52.577777+00:00",
    "ok": false
+  },
+  "https://www.atrapalo.com/entradas/el-rey-de-trebol-magia-de-cerca_e4844393/": {
+   "v": 4,
+   "at": "2026-12-26T09:29:08.755847+00:00",
+   "ok": false,
+   "err": true
   }
  },
- "atra_list_try": "2026-12-26T07:46:59.326687+00:00"
+ "atra_list_try": "2026-12-26T09:29:08.755847+00:00"
 }
