@@ -1351,38 +1351,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/019f18f5-2079-736c-b34a-badd5c754e3e",
-   "title": "EL ENCUESTADOR",
-   "text": "EL ENCUESTADOR La Butaca Amarilla Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-30",
-   "end": "2026-12-27",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18f4-790a-70ed-a3bd-d3c3a5fed90f%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-27T12:38:11.554872+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 8,
-    "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 8,
-     "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
    "days": [
     "2026-12-28",
