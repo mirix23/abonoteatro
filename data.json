@@ -440,61 +440,6 @@
   "https://www.abonoteatro.com/programacion#zanahoria-parada-42"
  ],
  "items": {
-  "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio": {
-   "days": [
-    "2026-12-30",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-02-05",
-    "2027-02-06",
-    "2027-02-07",
-    "2027-02-12",
-    "2027-02-13",
-    "2027-02-14"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-cde2-7297-8dcd-b93bab1a9284",
-   "title": "We Will Rock You, El Musical",
-   "text": "We Will Rock You, El Musical Gran Teatro Caixabank Príncipe Pío Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-10-11",
-   "end": "2027-03-28",
-   "venue": "Gran Teatro Caixabank Príncipe Pío",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed510-c3c1-7050-b4df-bb7596adf08c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.9,
-    "count": 1301,
-    "url": "https://www.atrapalo.com/entradas/we-will-rock-you-el-musical-en-madrid_e4917390/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 8.8,
-     "count": 1044,
-     "url": "https://www.atrapalo.com/entradas/we-will-rock-you-el-musical-en-madrid_e4917390/"
-    },
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 257,
-     "url": "https://feverup.com/m/95238",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#la-celestina-teatro-serrano": {
    "days": [
     "2027-01-02"
@@ -654,6 +599,61 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio": {
+   "days": [
+    "2026-12-30",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-cde2-7297-8dcd-b93bab1a9284",
+   "title": "We Will Rock You, El Musical",
+   "text": "We Will Rock You, El Musical Gran Teatro Caixabank Príncipe Pío Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-10-11",
+   "end": "2027-03-28",
+   "venue": "Gran Teatro Caixabank Príncipe Pío",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed510-c3c1-7050-b4df-bb7596adf08c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.9,
+    "count": 1301,
+    "url": "https://www.atrapalo.com/entradas/we-will-rock-you-el-musical-en-madrid_e4917390/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 8.8,
+     "count": 1044,
+     "url": "https://www.atrapalo.com/entradas/we-will-rock-you-el-musical-en-madrid_e4917390/"
+    },
+    {
+     "source": "Fever",
+     "score": 9.2,
+     "count": 257,
+     "url": "https://feverup.com/m/95238",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#la-regenta-teatro-serrano": {
    "days": [
@@ -856,30 +856,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#el-imitador-gran-teatro-pavon": {
-   "days": [
-    "2027-01-18",
-    "2027-02-05",
-    "2027-02-09",
-    "2027-02-16"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-imitador-gran-teatro-pavon",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-dff3-72b4-a2e7-5a78238e6607",
-   "title": "El Imitador",
-   "text": "El Imitador Gran Teatro Pavón Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-09-21",
-   "end": "2027-03-23",
-   "venue": "Gran Teatro Pavón",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25bcb-2839-7219-8955-5040e5cc6d5b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano": {
    "days": [
     "2027-01-22",
@@ -1044,6 +1020,30 @@
      "url": "https://www.atrapalo.com/entradas/violinisticas_e4918351/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#el-imitador-gran-teatro-pavon": {
+   "days": [
+    "2027-01-18",
+    "2027-02-05",
+    "2027-02-09",
+    "2027-02-16"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-imitador-gran-teatro-pavon",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-dff3-72b4-a2e7-5a78238e6607",
+   "title": "El Imitador",
+   "text": "El Imitador Gran Teatro Pavón Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-09-21",
+   "end": "2027-03-23",
+   "venue": "Gran Teatro Pavón",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25bcb-2839-7219-8955-5040e5cc6d5b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#whitney-houston-hologram-tour-gran-teatro-caixabank-principe-pio": {
    "days": [
@@ -1323,38 +1323,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#merceria-paloma-off-latina": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#merceria-paloma-off-latina",
-   "url": "https://www.abonoteatro.com/evento/019fdb51-4a26-709e-81d0-3f81c6ddae44",
-   "title": "MERCERÍA PALOMA",
-   "text": "MERCERÍA PALOMA Off Latina Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-08-16",
-   "end": "2026-12-27",
-   "venue": "Off Latina",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fdb50-aa38-728d-b36a-726cd9410bc4%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 2.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/merceria-paloma_e4952060/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 2.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/merceria-paloma_e4952060/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
    "days": [],
    "href": "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla",
@@ -1568,28 +1536,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
-   "days": [
-    "2027-01-02",
-    "2027-01-20"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a1ef62-df66-72a8-8138-f01de2a034ec",
-   "title": "Baby y Boomer",
-   "text": "Baby y Boomer La Bruja Canalla Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-21",
-   "end": "2027-01-20",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1ef64-56c5-729e-bf0d-78a476ebdf5a%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
    "days": [
     "2027-01-02",
@@ -1612,6 +1558,69 @@
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a05864-a1eb-71e9-88b1-5458245bafa6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-20"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#baby-y-boomer-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a1ef62-df66-72a8-8138-f01de2a034ec",
+   "title": "Baby y Boomer",
+   "text": "Baby y Boomer La Bruja Canalla Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-21",
+   "end": "2027-01-20",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1ef64-56c5-729e-bf0d-78a476ebdf5a%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
+   "days": [
+    "2027-01-16",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
+   "title": "Protocolo",
+   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-03-07",
+   "end": "2027-01-30",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#sin-prejuicio-teatro-de-las-aguas": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#sin-prejuicio-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/01a11ab4-dae4-7013-935d-839b06257277",
+   "title": "SIN PREJUICIO",
+   "text": "SIN PREJUICIO Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-10",
+   "end": "2027-01-02",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11ab4-da59-7386-9439-fe765283fa33%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-27T17:25:09.512505+00:00",
    "rating": null,
    "ratings": []
   },
@@ -1818,6 +1827,36 @@
      "score": 6.0,
      "count": 6,
      "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#miente-mas-que-pinocho-teatro-de-las-aguas": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#miente-mas-que-pinocho-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/01a288cc-0165-70a7-a829-4a4cfb981edc",
+   "title": "MIENTE MÁS QUE PINOCHO",
+   "text": "MIENTE MÁS QUE PINOCHO Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-20",
+   "end": "2027-01-03",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a288cb-1e61-712f-bcb5-29bb22503d9c%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-27T17:25:09.512505+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/miente-mas-que-pinocho_e4957325/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 8.0,
+     "count": 8,
+     "url": "https://www.atrapalo.com/entradas/miente-mas-que-pinocho_e4957325/"
     }
    ]
   },
@@ -2488,28 +2527,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
-   "days": [
-    "2027-01-16",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
-   "title": "Protocolo",
-   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-03-07",
-   "end": "2027-01-30",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla": {
    "days": [
     "2027-01-16",
@@ -2910,27 +2927,6 @@
    "end": "2027-02-22",
    "venue": "Sala Galileo Galilei",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25bed-d728-7048-8a5e-5298b2058df1%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#fuego-frecuencia-sala-zenith": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#fuego-frecuencia-sala-zenith",
-   "url": "https://www.abonoteatro.com/evento/01a299b4-ae5c-72f2-8b0d-6926b4dd51e8",
-   "title": "Fuego & Frecuencia",
-   "text": "Fuego & Frecuencia Sala Zenith Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "venue": "Sala Zenith",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a299b4-ada1-7053-a451-9ea30fd115d0%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4246,32 +4242,6 @@
      "url": "https://www.atrapalo.com/entradas/que-le-voy-a-hacer-si-yo-_e4955668/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-8c3b-73ce-a7dd-e1e182399462",
-   "title": "Micro Abierto Recién Horneado",
-   "text": "Micro Abierto Recién Horneado Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-12",
-   "end": "2027-01-31",
-   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9dd-dfd4-7307-aa06-401164fba45e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#la-parada-comedy-club-parada-42": {
    "days": [
@@ -5742,6 +5712,32 @@
      "url": "https://feverup.com/m/655479"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-8c3b-73ce-a7dd-e1e182399462",
+   "title": "Micro Abierto Recién Horneado",
+   "text": "Micro Abierto Recién Horneado Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-12",
+   "end": "2027-01-31",
+   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9dd-dfd4-7307-aa06-401164fba45e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-en-la-otra-movida-la-otra-movida": {
    "days": [
@@ -8144,44 +8140,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e3d0-71a0-beee-4e705cea69d1",
-   "title": "Magia, Humor Y Lo Que Surja",
-   "text": "Magia, Humor Y Lo Que Surja Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-02-06",
-   "end": "2027-03-27",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0aa81-e158-735e-9162-9d6ab11eb068%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 60,
-    "url": "https://feverup.com/m/184320"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 60,
-     "url": "https://feverup.com/m/184320"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini": {
    "days": [
     "2026-12-30",
@@ -8227,6 +8185,44 @@
      "count": 118,
      "url": "https://feverup.com/m/181507",
      "approx": true
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e3d0-71a0-beee-4e705cea69d1",
+   "title": "Magia, Humor Y Lo Que Surja",
+   "text": "Magia, Humor Y Lo Que Surja Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-02-06",
+   "end": "2027-03-27",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0aa81-e158-735e-9162-9d6ab11eb068%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 60,
+    "url": "https://feverup.com/m/184320"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 60,
+     "url": "https://feverup.com/m/184320"
     }
    ]
   },
@@ -20188,5 +20184,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-27T08:36:39.827687+00:00"
+ "atra_list_try": "2026-12-27T17:25:09.512505+00:00"
 }
