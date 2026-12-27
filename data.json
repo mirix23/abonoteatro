@@ -3485,6 +3485,48 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
+   "days": [
+    "2027-01-03",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-138f-7365-9b2c-38ce4436d40c",
+   "title": "Vespera, Cabaret Erótico",
+   "text": "Vespera, Cabaret Erótico Axel Hotel Madrid Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2025-05-15",
+   "end": "2027-01-24",
+   "venue": "Axel Hotel Madrid",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5fa-b8bc-73dc-b61a-bb8331be5415%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 71,
+    "url": "https://feverup.com/m/631963"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 71,
+     "url": "https://feverup.com/m/631963",
+     "approx": true
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
    "days": [
     "2026-12-30",
@@ -3631,48 +3673,6 @@
      "score": 9.2,
      "count": 17,
      "url": "https://feverup.com/m/631965",
-     "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
-   "days": [
-    "2027-01-03",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-138f-7365-9b2c-38ce4436d40c",
-   "title": "Vespera, Cabaret Erótico",
-   "text": "Vespera, Cabaret Erótico Axel Hotel Madrid Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2025-05-15",
-   "end": "2027-01-24",
-   "venue": "Axel Hotel Madrid",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5fa-b8bc-73dc-b61a-bb8331be5415%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 71,
-    "url": "https://feverup.com/m/631963"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 71,
-     "url": "https://feverup.com/m/631963",
      "approx": true
     }
    ]
@@ -3954,6 +3954,30 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
+   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
+   "title": "Mágicas Navidades + Ice Festival",
+   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-14",
+   "end": "2026-12-30",
+   "venue": "Parque Mágicas Navidades",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
    "days": [
     "2026-12-27",
@@ -3976,30 +4000,6 @@
    "venue": "Sweet Space Museum",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
-   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
-   "title": "Mágicas Navidades + Ice Festival",
-   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-14",
-   "end": "2026-12-30",
-   "venue": "Parque Mágicas Navidades",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
    "rating": null,
    "ratings": []
   },
@@ -4541,121 +4541,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#comedia-a-las-6-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#comedia-a-las-6-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-8a4f-7326-b14d-429d01069d95",
-   "title": "Comedia A Las 6",
-   "text": "Comedia A Las 6 La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-12-10",
-   "end": "2027-01-28",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed78c-7071-705f-9f66-c9d45815298e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
-   "title": "Los Monólogos De Huertas",
-   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-27",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 9,
-    "url": "https://feverup.com/m/362313"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8,
-     "count": 9,
-     "url": "https://feverup.com/m/362313",
-     "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#zanahoria-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-28",
-    "2027-01-18",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#zanahoria-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/01a181c5-ac20-73c0-9dea-8d429b36b207",
-   "title": "Zanahoria",
-   "text": "Zanahoria La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-15",
-   "end": "2027-01-29",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a181c5-a67d-735b-8f84-a3e202d4c836%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#alta-comedia-la-bruja-canalla": {
    "days": [
     "2026-12-28",
@@ -4794,6 +4679,65 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
+   "title": "Los Monólogos De Huertas",
+   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-27",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
+     "approx": true
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via": {
    "days": [
     "2026-12-28",
@@ -4883,30 +4827,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-30",
-    "2027-01-08",
-    "2027-01-15",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-cdf6-71c9-b553-526e1f6ff8cc",
-   "title": "Adulto En Prácticas ( Abuelo En Serio)",
-   "text": "Adulto En Prácticas ( Abuelo En Serio) La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-11-13",
-   "end": "2027-01-30",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#dos-gordos-muy-grasiosos-la-bruja-canalla": {
    "days": [
     "2026-12-30"
@@ -4924,31 +4844,6 @@
    "end": "2026-12-30",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c848-079a-7025-9d2d-0f68bae3e802%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-08",
-    "2027-01-16",
-    "2027-01-25"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-6c87-73d2-846e-913a324840bb",
-   "title": "Super Duper: Un Monólogo De Mario Velasco",
-   "text": "Super Duper: Un Monólogo De Mario Velasco La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-07-11",
-   "end": "2027-01-25",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed66c-546d-7334-b590-f739f89e726b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -5105,6 +5000,31 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-16",
+    "2027-01-25"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#super-duper-un-monologo-de-mario-velasco-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-6c87-73d2-846e-913a324840bb",
+   "title": "Super Duper: Un Monólogo De Mario Velasco",
+   "text": "Super Duper: Un Monólogo De Mario Velasco La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-07-11",
+   "end": "2027-01-25",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed66c-546d-7334-b590-f739f89e726b%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
    "days": [
@@ -5969,6 +5889,39 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#comedia-a-las-6-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#comedia-a-las-6-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-8a4f-7326-b14d-429d01069d95",
+   "title": "Comedia A Las 6",
+   "text": "Comedia A Las 6 La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-12-10",
+   "end": "2027-01-28",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed78c-7071-705f-9f66-c9d45815298e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
    "days": [
     "2027-01-04",
@@ -6143,6 +6096,30 @@
    "end": "2027-01-28",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1119a-3bd2-71dd-a9f1-8627e5bb1033%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-30",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#adulto-en-practicas-abuelo-en-serio-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-cdf6-71c9-b553-526e1f6ff8cc",
+   "title": "Adulto En Prácticas ( Abuelo En Serio)",
+   "text": "Adulto En Prácticas ( Abuelo En Serio) La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-11-13",
+   "end": "2027-01-30",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6a6-9ddc-71c5-bd02-8ee234984768%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -7393,6 +7370,29 @@
    "end": "2027-01-17",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c2-e2f6-7298-93f8-2a84b260c304%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#zanahoria-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-28",
+    "2027-01-18",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#zanahoria-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/01a181c5-ac20-73c0-9dea-8d429b36b207",
+   "title": "Zanahoria",
+   "text": "Zanahoria La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-15",
+   "end": "2027-01-29",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a181c5-a67d-735b-8f84-a3e202d4c836%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
