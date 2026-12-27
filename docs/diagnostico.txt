@@ -1,12 +1,6 @@
-Actualizado: 2026-12-27T08:36:39.827687+00:00
+Actualizado: 2026-12-27T09:29:43.792590+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 37 fichas con nota
-Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
-Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
-Sitemap de Atrápalo: 3313 fichas
-Catálogo: 3318 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
-Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
 
@@ -33,8 +27,8 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 =====
 
 COINCIDENCIAS APROXIMADAS (23)
-Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
+Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
@@ -57,7 +51,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (277)
+EVENTOS SIN NOTA (276)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -195,7 +189,6 @@ Madame Blablasky [Off Latina]
 Maestrissimo - Yllana [Gran Teatro Caixabank Príncipe Pío]
 Magia A Lo Loco [Teatro Escondido Gran Vía]
 Magia De Cerca…Muy De Cerca [Sala Houdini]
-Magia Familiar, Conexión con el Mago Vic [Sala La Imaginaria]
 Magia en La Bruja Canalla [La Bruja Canalla]
 Magicomedia [Collage Burlesque]
 Mago Krestón [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
@@ -215,7 +208,7 @@ Mk2 Cine Paz [Mk2 Cine Paz]
 Molina Gómez En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Molina Gómez [La Butaca Amarilla]
 Monólogos en La Bruja Canalla [La Bruja Canalla]
-Movistar Estudiantes . Temporada 2026/27 [Movistar Arena Baloncesto]
+Museo De La Magia - Visita Guiada Con Magia [Leyendas De La Magia (Aranjuez)]
 Museo Lázaro Galdiano [Museo Lázaro Galdiano]
 Museo de la Felicidad [Museo de la Felicidad]
 Mágicas Navidades + Ice Festival [Parque Mágicas Navidades]
@@ -336,5 +329,4 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
-Tour Navideño Por Madrid [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)

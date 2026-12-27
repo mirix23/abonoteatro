@@ -440,6 +440,45 @@
   "https://www.abonoteatro.com/programacion#zanahoria-parada-42"
  ],
  "items": {
+  "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
+   "days": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon",
+   "url": "https://www.abonoteatro.com/evento/019f89bf-694c-7060-9b07-2a9eaea935c0",
+   "title": "PEGADOS - UN MUSICAL DIFERENTE",
+   "text": "PEGADOS - UN MUSICAL DIFERENTE Gran Teatro Pavón Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-28",
+   "end": "2027-02-07",
+   "venue": "Gran Teatro Pavón",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f89be-f246-7320-80f0-1d6a65fa2f50%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/pegados_e4951503/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 4.0,
+     "count": 4,
+     "url": "https://www.atrapalo.com/entradas/pegados_e4951503/",
+     "approx": true
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio": {
    "days": [
     "2026-12-30",
@@ -523,45 +562,6 @@
      "score": 1.0,
      "count": 0,
      "url": "https://www.atrapalo.com/entradas/la-celestina_e4937016/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
-   "days": [
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24",
-    "2027-01-31",
-    "2027-02-01",
-    "2027-02-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon",
-   "url": "https://www.abonoteatro.com/evento/019f89bf-694c-7060-9b07-2a9eaea935c0",
-   "title": "PEGADOS - UN MUSICAL DIFERENTE",
-   "text": "PEGADOS - UN MUSICAL DIFERENTE Gran Teatro Pavón Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-28",
-   "end": "2027-02-07",
-   "venue": "Gran Teatro Pavón",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f89be-f246-7320-80f0-1d6a65fa2f50%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 4.0,
-    "count": 4,
-    "url": "https://www.atrapalo.com/entradas/pegados_e4951503/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 4.0,
-     "count": 4,
-     "url": "https://www.atrapalo.com/entradas/pegados_e4951503/",
-     "approx": true
     }
    ]
   },
@@ -2348,29 +2348,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla": {
-   "days": [
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/01a0f1f2-e52b-70a4-a137-3836b95c2b6c",
-   "title": "TODO INCLUIDO",
-   "text": "TODO INCLUIDO La Butaca Amarilla Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-04",
-   "end": "2027-01-23",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0f1f2-e05b-716d-8604-87b0e179e5b5%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#servicio-de-habitaciones-axel-hotel-madrid": {
    "days": [
     "2027-01-10"
@@ -2555,6 +2532,29 @@
    "end": "2027-01-29",
    "venue": "Sala Komodia",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1cb1d-f023-7090-bc86-bd76e9520565%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla": {
+   "days": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/01a0f1f2-e52b-70a4-a137-3836b95c2b6c",
+   "title": "TODO INCLUIDO",
+   "text": "TODO INCLUIDO La Butaca Amarilla Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-04",
+   "end": "2027-01-23",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0f1f2-e05b-716d-8604-87b0e179e5b5%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -3918,28 +3918,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#magia-familiar-conexion-con-el-mago-vic-sala-la-imaginaria": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magia-familiar-conexion-con-el-mago-vic-sala-la-imaginaria",
-   "url": "https://www.abonoteatro.com/evento/01a1d4b4-092c-7357-b7ef-54c7f5154006",
-   "title": "Magia Familiar, Conexión con el Mago Vic",
-   "text": "Magia Familiar, Conexión con el Mago Vic Sala La Imaginaria Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia",
-    "Infantil / Familiar"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "venue": "Sala La Imaginaria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d4b3-8dff-735b-9352-e618cb755ca0%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-26T21:32:25.839260+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-la-navidad-teatro-escondido-gran-via": {
    "days": [
     "2027-01-02",
@@ -4037,6 +4015,26 @@
    "venue": "Caixaforum Madrid",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f0e87-5264-722e-9eca-1aa5a24a8433%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#museo-de-la-magia-visita-guiada-con-magia-leyendas-de-la-magia-aranjuez": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#museo-de-la-magia-visita-guiada-con-magia-leyendas-de-la-magia-aranjuez",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-b2d1-72cc-a817-cfb2c66b2013",
+   "title": "Museo De La Magia - Visita Guiada Con Magia",
+   "text": "Museo De La Magia - Visita Guiada Con Magia Leyendas De La Magia (Aranjuez) Magia",
+   "category": "Magia",
+   "categories": [
+    "Parque Temático / Exposición",
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2025-04-27",
+   "end": "2026-12-27",
+   "venue": "Leyendas De La Magia (Aranjuez)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed664-5c58-71c3-ae22-6bce4d8e57e1%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-27T09:29:43.792590+00:00",
    "rating": null,
    "ratings": []
   },
@@ -8402,37 +8400,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-8004-70a3-90ad-98d27f25dda6",
-   "title": "Con Monty Y A Lo Loco",
-   "text": "Con Monty Y A Lo Loco Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2024-01-19",
-   "end": "2027-03-27",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed66a-3025-733b-ab88-7e0de174b75f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
    "days": [
     "2026-12-27",
@@ -8546,6 +8513,37 @@
      "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-8004-70a3-90ad-98d27f25dda6",
+   "title": "Con Monty Y A Lo Loco",
+   "text": "Con Monty Y A Lo Loco Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2024-01-19",
+   "end": "2027-03-27",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed66a-3025-733b-ab88-7e0de174b75f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
    "days": [
@@ -9073,27 +9071,6 @@
      "approx": true
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#movistar-estudiantes-temporada-2026-27-movistar-arena-baloncesto": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#movistar-estudiantes-temporada-2026-27-movistar-arena-baloncesto",
-   "url": "https://www.abonoteatro.com/evento/01a08fdc-04b7-7040-96ed-16cf4d1e32bd",
-   "title": "Movistar Estudiantes . Temporada 2026/27",
-   "text": "Movistar Estudiantes . Temporada 2026/27 Movistar Arena Baloncesto Deporte",
-   "category": "Deporte",
-   "categories": [
-    "Deporte"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-27",
-   "end": "2026-12-27",
-   "venue": "Movistar Arena Baloncesto",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a25fdf-f36f-7058-840a-964920050f95%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#navidad-en-el-hipodromo-jornadas-family-days-hipodromo-de-la-zarzuela": {
    "days": [
