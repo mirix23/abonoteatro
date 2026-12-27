@@ -1351,33 +1351,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24",
-    "2027-01-31",
-    "2027-02-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019febed-aec7-7251-88f0-77e8f7d2e9b5",
-   "title": "NO MIRES ATRÁS...",
-   "text": "NO MIRES ATRÁS... Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-07",
-   "end": "2027-03-28",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019febec-fe9e-72e0-bb65-7c9781731346%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:19:37.510483+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#merceria-paloma-off-latina": {
    "days": [
     "2026-12-27"
@@ -1846,6 +1819,33 @@
    "venue": "Espacio Broadway",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff50-90ac-70ce-a340-9932b2ff06dd%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019febed-aec7-7251-88f0-77e8f7d2e9b5",
+   "title": "NO MIRES ATRÁS...",
+   "text": "NO MIRES ATRÁS... Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-07",
+   "end": "2027-03-28",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019febec-fe9e-72e0-bb65-7c9781731346%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:19:37.510483+00:00",
    "rating": null,
    "ratings": []
   },
@@ -4018,31 +4018,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
-   "title": "Sweet Space Museum – Diciembre",
-   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-02",
-   "end": "2026-12-31",
-   "venue": "Sweet Space Museum",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
    "days": [
     "2026-12-27",
@@ -4088,6 +4063,31 @@
    "end": "2027-01-31",
    "venue": "Palacio De Gaviria",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
+   "title": "Sweet Space Museum – Diciembre",
+   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-02",
+   "end": "2026-12-31",
+   "venue": "Sweet Space Museum",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4312,6 +4312,35 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
+   "title": "Vermut y Risas, en La Latina",
+   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
    "days": [
     "2026-12-27",
@@ -4343,6 +4372,66 @@
      "score": 3.0,
      "count": 3,
      "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/",
+     "approx": true
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
+   "title": "Los Monólogos De Huertas",
+   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-27",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
      "approx": true
     }
    ]
@@ -4813,66 +4902,6 @@
      "score": 1.0,
      "count": 0,
      "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
-   "title": "Los Monólogos De Huertas",
-   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-27",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 9,
-    "url": "https://feverup.com/m/362313"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8,
-     "count": 9,
-     "url": "https://feverup.com/m/362313",
-     "approx": true
     }
    ]
   },
@@ -5383,35 +5412,6 @@
      "approx": true
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
-   "title": "Vermut y Risas, en La Latina",
-   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-la-parroquia-del-humor": {
    "days": [
@@ -8359,6 +8359,32 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
+   "days": [
+    "2026-12-27",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-23",
+    "2027-01-28",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/01a264a3-072d-7072-a6ce-abb0b6998f3c",
+   "title": "Disfruta: Magia mental",
+   "text": "Disfruta: Magia mental La Butaca Amarilla Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-12",
+   "end": "2027-01-30",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a264a2-8c56-735f-880a-4035ca7ac0f9%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via": {
    "days": [
     "2026-12-27"
@@ -8951,32 +8977,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
-   "days": [
-    "2026-12-27",
-    "2027-01-14",
-    "2027-01-21",
-    "2027-01-23",
-    "2027-01-28",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/01a264a3-072d-7072-a6ce-abb0b6998f3c",
-   "title": "Disfruta: Magia mental",
-   "text": "Disfruta: Magia mental La Butaca Amarilla Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-12",
-   "end": "2027-01-30",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a264a2-8c56-735f-880a-4035ca7ac0f9%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#mago-kreston-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2027-01-24"
@@ -9072,27 +9072,6 @@
    "venue": "Altos Del Pavón",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a07bad-a7d4-72f3-8ff3-0f028428bc17%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#tour-navideno-por-madrid-fuente-de-orfeo": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tour-navideno-por-madrid-fuente-de-orfeo",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-4b82-7157-958d-8e1ec37bc9b4",
-   "title": "Tour Navideño Por Madrid",
-   "text": "Tour Navideño Por Madrid Fuente De Orfeo Visitas Guiadas / Talleres",
-   "category": "Visitas Guiadas / Talleres",
-   "categories": [
-    "Visitas Guiadas / Talleres"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-06",
-   "end": "2026-12-27",
-   "venue": "Fuente De Orfeo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a118-934a-7251-8e24-76aabad51e9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-27T08:36:39.827687+00:00",
    "rating": null,
    "ratings": []
   },
@@ -9812,14 +9791,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 7.4,
-    "count": 16558,
+    "count": 17033,
     "url": "https://www.imdb.com/title/tt35410859/"
    },
    "ratings": [
     {
      "source": "IMDb",
      "score": 7.4,
-     "count": 16558,
+     "count": 17033,
      "url": "https://www.imdb.com/title/tt35410859/"
     }
    ]
@@ -9865,14 +9844,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 7.4,
-    "count": 16558,
+    "count": 17033,
     "url": "https://www.imdb.com/title/tt35410859/"
    },
    "ratings": [
     {
      "source": "IMDb",
      "score": 7.4,
-     "count": 16558,
+     "count": 17033,
      "url": "https://www.imdb.com/title/tt35410859/"
     }
    ]
@@ -10018,14 +9997,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 8.0,
-    "count": 25896,
+    "count": 26416,
     "url": "https://www.imdb.com/title/tt35511966/"
    },
    "ratings": [
     {
      "source": "IMDb",
      "score": 8.0,
-     "count": 25896,
+     "count": 26416,
      "url": "https://www.imdb.com/title/tt35511966/"
     }
    ]
@@ -15968,7 +15947,7 @@
    "imdb_at": "2026-12-26T16:28:15.222334+00:00"
   },
   "ahora suegros son ellos": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -15977,7 +15956,7 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "cine yelmo espana": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -15989,10 +15968,10 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "cinesa espana": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16001,10 +15980,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "director": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16013,10 +15992,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "gato con sombrero": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16025,10 +16004,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "fuengirola mk2 cinesur miramar": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16037,10 +16016,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "toledo cinesur luz tajo": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16049,10 +16028,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "velez malaga mk2 cinesur ingenio": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16061,7 +16040,7 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "fatherland": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -16073,15 +16052,15 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "bola negra": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [
     {
      "source": "IMDb",
      "score": 8.0,
-     "count": 25896,
+     "count": 26416,
      "url": "https://www.imdb.com/title/tt35511966/"
     }
    ],
@@ -16092,10 +16071,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "juegos hambre amanecer cosecha": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16104,7 +16083,7 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "misterioso asesinato manhattan v o s e": {
    "at": "2026-12-22T14:49:50.617971+00:00",
@@ -16115,7 +16094,7 @@
    "imdb_at": "2026-12-26T16:28:15.222334+00:00"
   },
   "mk2 cine paz": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16124,10 +16103,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "nuevas miradas cine asiatico": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16136,7 +16115,7 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "preestreno exclusivo fjord vose": {
    "at": "2026-12-22T14:49:50.617971+00:00",
@@ -16163,7 +16142,7 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "ratones al ataque operacion navidad": {
    "at": "2026-12-25T11:34:12.487207+00:00",
@@ -16187,7 +16166,7 @@
     "búsqueda: HTTP 403, título de la página «Un momento…»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "sesion exclusiva fjord": {
    "at": "2026-12-22T14:49:50.617971+00:00",
@@ -16217,7 +16196,7 @@
    "imdb_at": "2026-12-25T11:34:12.487207+00:00"
   },
   "2001 odisea espacio": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16226,10 +16205,10 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "misterioso asesinato manhattan": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
@@ -16238,15 +16217,15 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "fjord": {
-   "at": "2026-12-25T10:39:11.253485+00:00",
+   "at": "2026-12-27T10:59:47.790618+00:00",
    "srcs": [
     {
      "source": "IMDb",
      "score": 7.4,
-     "count": 16558,
+     "count": 17033,
      "url": "https://www.imdb.com/title/tt35410859/"
     }
    ],
@@ -16257,7 +16236,7 @@
     "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T10:39:11.253485+00:00"
+   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "yelmo cines espana": {
    "at": "2026-12-25T17:30:24.587320+00:00",
