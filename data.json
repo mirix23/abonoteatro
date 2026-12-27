@@ -1351,6 +1351,55 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
+   "days": [
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
+   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
+   "title": "CÓMICOS CENSURADOS",
+   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "Collage Burlesque",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 6.0,
+     "count": 6,
+     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#merceria-paloma-off-latina": {
    "days": [
     "2026-12-27"
@@ -1418,38 +1467,6 @@
      "score": 6.0,
      "count": 6,
      "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/019f18f5-2079-736c-b34a-badd5c754e3e",
-   "title": "EL ENCUESTADOR",
-   "text": "EL ENCUESTADOR La Butaca Amarilla Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-30",
-   "end": "2026-12-27",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18f4-790a-70ed-a3bd-d3c3a5fed90f%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-26T10:59:20.743711+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 8,
-    "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 8,
-     "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
     }
    ]
   },
@@ -1547,55 +1564,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
-   "days": [
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
-   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
-   "title": "CÓMICOS CENSURADOS",
-   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "Collage Burlesque",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.0,
-    "count": 6,
-    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 6.0,
-     "count": 6,
-     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway": {
    "days": [
@@ -2938,27 +2906,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#concierto-de-navidad-con-swing-tributo-a-luis-miguel-y-buble-sala-la-imaginaria",
-   "url": "https://www.abonoteatro.com/evento/01a230eb-be90-7236-9af4-eb432c044e85",
-   "title": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\"",
-   "text": "CONCIERTO DE NAVIDAD CON SWING \"TRIBUTO A LUIS MIGUEL Y BUBLÉ\" Sala La Imaginaria Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-06",
-   "end": "2026-12-27",
-   "venue": "Sala La Imaginaria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a230e9-a06d-7355-934f-90e309395183%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-26T21:32:25.839260+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#fuego-frecuencia-sala-zenith": {
    "days": [
     "2026-12-27"
@@ -4018,6 +3965,41 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey",
+   "url": "https://www.abonoteatro.com/evento/01a18c17-c498-7089-87f4-181d0692bbdc",
+   "title": "PISTA DE HIELO DE SUEÑARGANDA",
+   "text": "PISTA DE HIELO DE SUEÑARGANDA SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
    "days": [
     "2026-12-27",
@@ -4088,41 +4070,6 @@
    "end": "2026-12-31",
    "venue": "Sweet Space Museum",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey",
-   "url": "https://www.abonoteatro.com/evento/01a18c17-c498-7089-87f4-181d0692bbdc",
-   "title": "PISTA DE HIELO DE SUEÑARGANDA",
-   "text": "PISTA DE HIELO DE SUEÑARGANDA SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-10",
-   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4311,35 +4258,6 @@
      "url": "https://www.atrapalo.com/entradas/que-le-voy-a-hacer-si-yo-_e4955668/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
-   "title": "Vermut y Risas, en La Latina",
-   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
    "days": [
@@ -5412,6 +5330,35 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vermut-y-risas-en-la-latina-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c85c-6cd4-72d0-8dd7-28002608edeb",
+   "title": "Vermut y Risas, en La Latina",
+   "text": "Vermut y Risas, en La Latina La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#te-quiero-pero-no-es-lo-mismo-la-parroquia-del-humor": {
    "days": [
@@ -8406,6 +8353,41 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.8,
+    "count": 2118,
+    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 9.8,
+     "count": 2118,
+     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
    "days": [
     "2026-12-27",
@@ -8458,41 +8440,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.8,
-    "count": 2118,
-    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 9.8,
-     "count": 2118,
-     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
    "days": [
@@ -16145,16 +16092,16 @@
    "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "ratones al ataque operacion navidad": {
-   "at": "2026-12-25T11:34:12.487207+00:00",
+   "at": "2026-12-27T11:39:37.184428+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Ratones Al Ataque: Operación Navidad",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T11:34:12.487207+00:00"
+   "imdb_at": "2026-12-27T11:39:37.184428+00:00"
   },
   "scrooge fantasmas navidad": {
    "at": "2026-12-23T10:08:22.346593+00:00",
@@ -16184,16 +16131,16 @@
    "imdb_at": "2026-12-24T15:40:26.540831+00:00"
   },
   "talento para matar": {
-   "at": "2026-12-25T11:34:12.487207+00:00",
+   "at": "2026-12-27T11:39:37.184428+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Talento Para Matar",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-25T11:34:12.487207+00:00"
+   "imdb_at": "2026-12-27T11:39:37.184428+00:00"
   },
   "2001 odisea espacio": {
    "at": "2026-12-27T10:59:47.790618+00:00",

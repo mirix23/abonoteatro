@@ -1,11 +1,11 @@
-Actualizado: 2026-12-27T10:59:47.790618+00:00
+Actualizado: 2026-12-27T11:39:37.184428+00:00
 
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-IMDb: 18 películas consultadas, 2 con nota
+IMDb: 2 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -20,9 +20,9 @@ Misterioso Asesinato En Manhattan (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403,
 Mk2 Cine Paz -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Nuevas Miradas De Cine Asiático -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Preestreno exclusivo: FJORD (VOSE) -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
-Ratones Al Ataque: Operación Navidad -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
+Ratones Al Ataque: Operación Navidad -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Sesión exclusiva: FJORD -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
-Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «Un momento…» | 0 enlaces a fichas en los resultados, 0 candidatas
+Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 
 =====
@@ -52,7 +52,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (273)
+EVENTOS SIN NOTA (272)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -82,7 +82,6 @@ Baby y Boomer! [La Otra Movida]
 Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Barrancas]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
-CONCIERTO DE NAVIDAD CON SWING "TRIBUTO A LUIS MIGUEL Y BUBLÉ" [Sala La Imaginaria]
 CONCIERTO DE SALSA CUBANA con William Vivanco [Sala La Imaginaria]
 COSAS DE AUTISTA [Parada 42]
 Cabaret Infernal [Sala La Imaginaria]
