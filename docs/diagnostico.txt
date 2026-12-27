@@ -1,6 +1,12 @@
-Actualizado: 2026-12-27T07:46:33.773095+00:00
+Actualizado: 2026-12-27T08:36:39.827687+00:00
 
-Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 37 fichas con nota
+Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
+Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
+Sitemap de Atrápalo: 3313 fichas
+Catálogo: 3318 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
 
@@ -287,8 +293,8 @@ Tortitas VIPS [VIPS MADRID]
 Tour Complutum Ciudad Romana [Ciudad Romana De Complutum]
 Tour Ecos Del Toledo Desconocido [Plaza De Zocodover (Toledo)]
 Tour Gincana Judería De Toledo [Plaza De El Salvador]
-Tour Guiado Por Alcalá De Henares [Plaza De La Puerta De Madrid]
 Tour Jardines Del Capricho [Entrada Jardines Del Capricho]
+Tour Navideño Por Madrid [Fuente De Orfeo]
 Tour Por Las Esculturas De Mariano Benlliure [Monumento A Goya]
 Tour Toletum [Plaza De Zocodover (Toledo)]
 Trifulca [La Otra Movida]
@@ -330,4 +336,5 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+Tour Navideño Por Madrid [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
