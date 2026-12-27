@@ -3960,39 +3960,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
-   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
-   "title": "Museo de la Felicidad",
-   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-03",
-   "end": "2027-01-10",
-   "venue": "Museo de la Felicidad",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
    "days": [
     "2026-12-27",
@@ -4123,6 +4090,39 @@
    "venue": "Parque Mágicas Navidades",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
    "first_seen": "2026-12-22T16:41:04.085228+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
+   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
+   "title": "Museo de la Felicidad",
+   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-03",
+   "end": "2027-01-10",
+   "venue": "Museo de la Felicidad",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -9031,6 +9031,27 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#tour-guiado-por-alcala-de-henares-plaza-de-la-puerta-de-madrid": {
+   "days": [
+    "2026-12-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tour-guiado-por-alcala-de-henares-plaza-de-la-puerta-de-madrid",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-229c-716f-b67d-43ca35d88377",
+   "title": "Tour Guiado Por Alcalá De Henares",
+   "text": "Tour Guiado Por Alcalá De Henares Plaza De La Puerta De Madrid Visitas Guiadas / Talleres",
+   "category": "Visitas Guiadas / Talleres",
+   "categories": [
+    "Visitas Guiadas / Talleres"
+   ],
+   "province": "Madrid",
+   "start": "2024-09-29",
+   "end": "2026-12-27",
+   "venue": "Plaza De La Puerta De Madrid",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18ea-e919-726e-90f3-f81004c45d86%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#visita-gran-castillo-de-pedraza-gran-castillo-de-pedraza": {
    "days": [
     "2026-12-27",
@@ -9052,27 +9073,6 @@
    "end": "2026-12-31",
    "venue": "Gran Castillo De Pedraza",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e36-9884-7362-8c68-8671594ccc56%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#tour-guiado-por-alcala-de-henares-plaza-de-la-puerta-de-madrid": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tour-guiado-por-alcala-de-henares-plaza-de-la-puerta-de-madrid",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-229c-716f-b67d-43ca35d88377",
-   "title": "Tour Guiado Por Alcalá De Henares",
-   "text": "Tour Guiado Por Alcalá De Henares Plaza De La Puerta De Madrid Visitas Guiadas / Talleres",
-   "category": "Visitas Guiadas / Talleres",
-   "categories": [
-    "Visitas Guiadas / Talleres"
-   ],
-   "province": "Madrid",
-   "start": "2024-09-29",
-   "end": "2026-12-27",
-   "venue": "Plaza De La Puerta De Madrid",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18ea-e919-726e-90f3-f81004c45d86%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
