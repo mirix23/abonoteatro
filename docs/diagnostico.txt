@@ -1,10 +1,12 @@
-Actualizado: 2026-12-27T20:25:45.334447+00:00
+Actualizado: 2026-12-27T21:01:44.795541+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 37 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 184. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 217. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
@@ -330,10 +332,11 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (184)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (217)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 101 Dálmatas [Gran Teatro Caixabank Príncipe Pío] -> 101-dalmatas-the-show: ficha sin opiniones
+3 patas pa un banco [La Otra Movida] -> «3 patas pa un banco, en Huertas» [La Parroquia del Humor]: sala distinta (La Otra Movida ≠ La Parroquia del Humor) | 3-patas-pa-un-banco-en-la-otra-movida: ficha sin opiniones
 A Bocajarro [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 A Todo Ritmo [Espacio Broadway] -> a-todo-ritmo: ficha sin opiniones
 A bocajarro [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -362,6 +365,7 @@ Calla!!! [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas
 Calla!!! [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Callas En Concierto [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Carlos Martínez- Monólogo [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Comedia A Las 6 [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Cosas de autista [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Cosas de autista [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -372,12 +376,15 @@ Diabluras Por David Asecas [Sala Houdini] -> ninguna ficha del catálogo de Atr�
 Distopia Y Astigmatismo En La Parroquia Del Humor [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Distopía y astigmatismo [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Divorciados Al Borde De Un Ataque De Nervios [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Dos Gordos muy Grasiosos [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 EL CRIMEN DE LA OFICINA [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 EL ÚLTIMO ENSAYO DE LISÍSTRATA [Teatro Serrano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+ESCUCHAMOS Y JUZGAMOS [Espacio Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Imitador [Gran Teatro Pavón] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Reencuentro [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Rey De Trebol - Magia De Cerca [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Show de Molina Gómez [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+El Tardeo De La Comedia [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 El Trainer [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 En La Penumbra [Sala Komodia] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Entrada Exposiciones Caixaforum Madrid [Caixaforum Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -393,7 +400,10 @@ GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas] -> nin
 HISTÓRICAS PERDIDAS [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 High School Musical, El Tributo [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Huertas Comedy Show [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Humor De Parejas [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Impro Impar Show [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Jamona [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Jorge Bedoya - Las Manos [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Juanete Deltó En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Jurado 100% [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -406,7 +416,12 @@ LUIS ÁLVAREZ - CAMBIA TU VIDA EN UN SEGUNDO [Gran Teatro Caixabank Príncipe P�
 La Casa De Bernarda Alba [Teatro Serrano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 La Noche De Los Camareros En Parada 42 [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 La Odisea [Teatro Serrano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+La Otra Movida Comedy [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+La Parada Comedy Club [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+La Pócima de la Risa [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 La Tarotista [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+La noche de los camareros [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+La vida me importa un huevo [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Las Cosillas Del Querer [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Las Encantadoras Ilusiones [La Caníbal Fábrica De Cerveza] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Las Gayshas [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -424,6 +439,7 @@ Maestrissimo - Yllana [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha de
 Magicomedia [Collage Burlesque] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magilocuras 3.0 [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Mago Krestón [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Malasaña Comedy Show [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Mamá Ya No Paga El Alquiler En Parroquia Del Humor [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Mari ¿Qué? [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Mari¿Qué? [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -434,6 +450,8 @@ Microascos [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo 
 Milf (Mujer, Inteligente, Libre Y Feliz) [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Molina Gómez En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Molina Gómez [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Monólogos Al Vermut [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Monólogos en La Bruja Canalla [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Museo Lázaro Galdiano [Museo Lázaro Galdiano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Museo de la Felicidad [Museo de la Felicidad] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Mágicas Navidades + Ice Festival [Parque Mágicas Navidades] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -441,11 +459,18 @@ NO MIRES ATRÁS... [Espacio Broadway] -> ninguna ficha del catálogo de Atrápal
 NUTRICIÓN CONSCIENTE: TALLER DE NUTRICIÓN ANTINFLAMATORIA PARA LA SALUD [Feel Strong (Navalcarnero)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Naturrarezas [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Navidad En El Hipódromo: Jornadas Family Days [Hipódromo De La Zarzuela] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Noche De Coños [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Noche De Cómicas, En Atocha [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Nunca Es Tarde [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Nunca Es Tarde [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 OTRA OLA DISTÓPICA [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+P*Tos Lunes [Espacio Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+PATRICIA DONN - A CUERDA Y TACÓN [Gran Teatro Pavón] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 PISTA DE HIELO DE SUEÑARGANDA [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Paradiso [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Plan B [Sala Komodia] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Protocolo [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Puzzle: El Show Que Te Hará Cuestionarte La Realidad [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 RUTA SENDERISTA ZARZALEJO A SILLA DE FELIPE II [Iglesia Nuestra Señora De La Asunción (Zarzalejo)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -456,6 +481,10 @@ SOLTERONAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene 
 Salvador Dali Infinito [Palacio De Gaviria] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Semen [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Servicio De Habitaciones [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Sin Secuelas Aparentes [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Sin Secuelas Aparentes [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Sin Secuelas Aparentes [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Sin secuelas aparentes [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Solo Amalio, En Huertas [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Soy Un Kiwi [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Soy un Kiwi [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -482,6 +511,10 @@ Taller De Clown Adultos [Altos Del Pavón] -> ninguna ficha del catálogo de Atr
 Taller De Respiración Consciente: Respira, Suelta Y Renueva [Centro De Bienestar Vidaes] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Taller Meditación Para El Bienestar Emocional [Centro De Bienestar Vidaes] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Taller Risoterapia Adultos [Altos Del Pavón] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tampoco Es Para Tanto, En Huertas [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tampoco Es Para Tanto, En La Otra Movida [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tampoco es para tanto [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tarot Comedy [Espacio Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tati Cruz [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tortitas VIPS [VIPS MADRID] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tour Complutum Ciudad Romana [Ciudad Romana De Complutum] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -498,6 +531,8 @@ Una Noche Con Federico [Teatro De Las Aguas] -> ninguna ficha del catálogo de A
 VILLANAS [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Valiente Hijo [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Valiente hijo [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Vermut y Risas, en La Latina [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Vespera, Cabaret Erótico [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Visita Gran Castillo De Pedraza [Gran Castillo De Pedraza] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Visita Guiada A Atienza [Atienza] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Visita Guiada A Sigüenza. La Ciudad Del Doncel [Sigüenza] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras

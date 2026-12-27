@@ -1587,15 +1587,15 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f190c-a07c-700f-838e-6d41cca39527%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 9.2,
-    "count": 14,
+    "score": 8.8,
+    "count": 15,
     "url": "https://feverup.com/m/666981"
    },
    "ratings": [
     {
      "source": "Fever",
-     "score": 9.2,
-     "count": 14,
+     "score": 8.8,
+     "count": 15,
      "url": "https://feverup.com/m/666981",
      "approx": true
     }
@@ -3710,8 +3710,8 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5f8-42ba-732d-9293-f6553c2cdabe%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 8.1,
-    "count": 24,
+    "score": 6.0,
+    "count": 6,
     "url": "https://www.atrapalo.com/entradas/bingo-la-noche-de-nicole_e4930270/"
    },
    "ratings": [
@@ -3720,12 +3720,6 @@
      "score": 6.0,
      "count": 6,
      "url": "https://www.atrapalo.com/entradas/bingo-la-noche-de-nicole_e4930270/"
-    },
-    {
-     "source": "Fever",
-     "score": 8.8,
-     "count": 18,
-     "url": "https://feverup.com/m/631964"
     }
    ]
   },
@@ -8177,14 +8171,14 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
     "score": 9.9,
-    "count": 1283,
+    "count": 1284,
     "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
    },
    "ratings": [
     {
      "source": "Atrápalo",
      "score": 9.9,
-     "count": 1165,
+     "count": 1166,
      "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/"
     },
     {
@@ -8331,14 +8325,14 @@
    "first_seen": "2026-12-27T19:30:26.163329+00:00",
    "rating": {
     "score": 10.0,
-    "count": 213,
+    "count": 214,
     "url": "https://feverup.com/m/184221"
    },
    "ratings": [
     {
      "source": "Fever",
      "score": 10,
-     "count": 213,
+     "count": 214,
      "url": "https://feverup.com/m/184221",
      "approx": true
     }
@@ -10036,7 +10030,7 @@
   {
    "title": "La madre que me parió",
    "score": 8.9,
-   "count": 2505,
+   "count": 2506,
    "url": "https://www.atrapalo.com/entradas/la-madre-que-me-pario_e4917324/",
    "n": "madre que me pario"
   },
@@ -10071,14 +10065,14 @@
   {
    "title": "La familia Addams, el musical",
    "score": 9.2,
-   "count": 42,
+   "count": 44,
    "url": "https://www.atrapalo.com/entradas/la-familia-addams-el-musical_e4943305/",
    "n": "familia addams"
   },
   {
    "title": "Corta el Cable Rojo, en Madrid",
    "score": 9.6,
-   "count": 11414,
+   "count": 11417,
    "url": "https://www.atrapalo.com/entradas/corta-el-cable-rojo-en-madrid_e4951266/",
    "n": "corta cable rojo"
   },
@@ -10120,21 +10114,21 @@
   {
    "title": "El Monólogo de los 80s y 90s - ¡Rie y canta! en Madrid",
    "score": 9.5,
-   "count": 1238,
+   "count": 1241,
    "url": "https://www.atrapalo.com/entradas/el-monologo-de-los-80s-y-90s-rie-y-canta-en-madrid_e4937398/",
    "n": "monologo 80s 90s rie canta"
   },
   {
    "title": "Un Dios Salvaje",
    "score": 7.9,
-   "count": 239,
+   "count": 242,
    "url": "https://www.atrapalo.com/entradas/un-dios-salvaje_e4943359/",
    "n": "dios salvaje"
   },
   {
    "title": "Rudolph y otros Pequeños Cuentos de Navidad",
    "score": 9.2,
-   "count": 198,
+   "count": 200,
    "url": "https://www.atrapalo.com/entradas/rudolph-y-otros-pequenos-cuentos-de-navidad_e4896303/",
    "n": "rudolph otros pequenos cuentos navidad"
   },
@@ -10148,7 +10142,7 @@
   {
    "title": "Cluedo 1860: El Golem",
    "score": 9.8,
-   "count": 1407,
+   "count": 1408,
    "url": "https://www.atrapalo.com/entradas/cluedo-1860-el-golem_e4928226/",
    "n": "cluedo 1860 golem"
   },
@@ -10182,8 +10176,8 @@
   },
   {
    "title": "Salta Conmigo, el show musical",
-   "score": 9.5,
-   "count": 10,
+   "score": 9.2,
+   "count": 12,
    "url": "https://www.atrapalo.com/entradas/salta-conmigo-el-show-musical_e4957147/",
    "n": "salta conmigo"
   },
@@ -10204,7 +10198,7 @@
   {
    "title": "Los 40: con lo que yo he sido - Patxi Zubeldia en Madrid",
    "score": 9.4,
-   "count": 218,
+   "count": 219,
    "url": "https://www.atrapalo.com/entradas/los-40-con-lo-que-yo-he-sido-patxi-zubeldia-en-madrid_e4917483/",
    "n": "40 con lo que yo he sido patxi zubeldia"
   },
@@ -10253,7 +10247,7 @@
   {
    "title": "Club de Comedia Soho - Monólogos en Plaza de España",
    "score": 9.1,
-   "count": 976,
+   "count": 977,
    "url": "https://www.atrapalo.com/entradas/club-de-comedia-soho-monologos-en-plaza-de-espana_e4917294/",
    "n": "club comedia soho monologos plaza espana"
   },
@@ -10281,7 +10275,7 @@
   {
    "title": "Si no lo veo, no lo creo",
    "score": 9.9,
-   "count": 1165,
+   "count": 1166,
    "url": "https://www.atrapalo.com/entradas/si-no-lo-veo-no-lo-creo_e4873911/",
    "n": "si no lo veo no lo creo"
   },
@@ -10293,7 +10287,7 @@
    "n": "circo navidad alpha circus"
   }
  ],
- "atrapalo_at": "2026-12-27T08:36:39.827687+00:00",
+ "atrapalo_at": "2026-12-27T21:01:44.795541+00:00",
  "tm": {
   "101-dalmatas": {
    "score": null,
@@ -13749,7 +13743,7 @@
   {
    "title": "Tablao Opera Flamenca",
    "score": 9.8,
-   "count": 116,
+   "count": 117,
    "url": "https://feverup.com/m/262021",
    "n": "tablao opera flamenca",
    "nv": "tablao opera flamenca"
@@ -13796,19 +13790,11 @@
   },
   {
    "title": "Degustación de cervezas + monólogo",
-   "score": 8.2,
-   "count": 12,
+   "score": 8.4,
+   "count": 13,
    "url": "https://feverup.com/m/643962",
    "n": "degustacion cervezas monologo",
    "nv": "otra movida"
-  },
-  {
-   "title": "Show de Flamenco con cena o consumición en La Carmela",
-   "score": 9.4,
-   "count": 38,
-   "url": "https://feverup.com/m/105973",
-   "n": "flamenco con cena o consumicion carmela",
-   "nv": "carmela"
   },
   {
    "title": "We Will Rock You en Gran Teatro Caixabank Príncipe Pío",
@@ -13819,12 +13805,28 @@
    "nv": "gran teatro caixabank principe pio"
   },
   {
+   "title": "Show de Flamenco con cena o consumición en La Carmela",
+   "score": 9.4,
+   "count": 38,
+   "url": "https://feverup.com/m/105973",
+   "n": "flamenco con cena o consumicion carmela",
+   "nv": "carmela"
+  },
+  {
    "title": "Club de Comedia Soho",
    "score": 9.2,
    "count": 99,
    "url": "https://feverup.com/m/621130",
    "n": "club comedia soho",
    "nv": "soho club"
+  },
+  {
+   "title": "Cena buffet con barra libre de bebidas y espectáculo Drag",
+   "score": 9.6,
+   "count": 294,
+   "url": "https://feverup.com/m/100982",
+   "n": "cena buffet con barra libre bebidas espectaculo drag",
+   "nv": "gula gula"
   },
   {
    "title": "Teatro Flamenco Madrid: Vive la experiencia del Flamenco",
@@ -13841,14 +13843,6 @@
    "url": "https://feverup.com/m/98029",
    "n": "espectaculo flamenco cueva lola",
    "nv": "cueva lola"
-  },
-  {
-   "title": "Cena buffet con barra libre de bebidas y espectáculo Drag",
-   "score": 9.6,
-   "count": 294,
-   "url": "https://feverup.com/m/100982",
-   "n": "cena buffet con barra libre bebidas espectaculo drag",
-   "nv": "gula gula"
   },
   {
    "title": "Adulto en Prácticas",
@@ -13883,6 +13877,14 @@
    "nv": ""
   },
   {
+   "title": "Vespera, cabaret erótico en Axel Hotel",
+   "score": 9.6,
+   "count": 71,
+   "url": "https://feverup.com/m/631963",
+   "n": "vespera cabaret erotico axel hotel",
+   "nv": "axel hotel"
+  },
+  {
    "title": "Espectáculo de Flamenco en directo",
    "score": 9.4,
    "count": 18,
@@ -13899,12 +13901,12 @@
    "nv": "parroquia humor"
   },
   {
-   "title": "La Magia Existe",
-   "score": 9.8,
-   "count": 8,
-   "url": "https://feverup.com/m/405414",
-   "n": "magia existe",
-   "nv": "teatro escondido gran via"
+   "title": "Flamenco íntimo en Café Ziryab con bebida incluida",
+   "score": 9.2,
+   "count": 25,
+   "url": "https://feverup.com/m/173385",
+   "n": "flamenco intimo cafe ziryab con bebida incluida",
+   "nv": "tablao flamenco cafe ziryab"
   },
   {
    "title": "Tardes de Tablao Flamenco",
@@ -13915,20 +13917,12 @@
    "nv": "centro cultural flamenco"
   },
   {
-   "title": "Vespera, cabaret erótico en Axel Hotel",
-   "score": 9.6,
-   "count": 71,
-   "url": "https://feverup.com/m/631963",
-   "n": "vespera cabaret erotico axel hotel",
-   "nv": "axel hotel"
-  },
-  {
-   "title": "Flamenco íntimo en Café Ziryab con bebida incluida",
-   "score": 9.2,
-   "count": 25,
-   "url": "https://feverup.com/m/173385",
-   "n": "flamenco intimo cafe ziryab con bebida incluida",
-   "nv": "tablao flamenco cafe ziryab"
+   "title": "La Magia Existe",
+   "score": 9.8,
+   "count": 8,
+   "url": "https://feverup.com/m/405414",
+   "n": "magia existe",
+   "nv": "teatro escondido gran via"
   },
   {
    "title": "Espectáculo de flamenco local en Taberna el Cortijo",
@@ -13947,6 +13941,14 @@
    "nv": "sala houdini"
   },
   {
+   "title": "Therapy Out Loud: Una comedia en directo sobre terapia de pareja",
+   "score": 8,
+   "count": 36,
+   "url": "https://feverup.com/m/787301",
+   "n": "therapy out loud comedia directo sobre terapia pareja",
+   "nv": "palacio prensa"
+  },
+  {
    "title": "La Parada Comedy Club",
    "score": 7.8,
    "count": 24,
@@ -13955,12 +13957,12 @@
    "nv": "pub parada 42"
   },
   {
-   "title": "Therapy Out Loud: Una comedia en directo sobre terapia de pareja",
-   "score": 8,
-   "count": 36,
-   "url": "https://feverup.com/m/787301",
-   "n": "therapy out loud comedia directo sobre terapia pareja",
-   "nv": "palacio prensa"
+   "title": "¿Y si funciona? en Espacio Broadway Madrid",
+   "score": 8.8,
+   "count": 15,
+   "url": "https://feverup.com/m/666981",
+   "n": "si funciona espacio broadway",
+   "nv": "espacio broadway"
   },
   {
    "title": "Puro imposible en la Sala Houdini",
@@ -13979,44 +13981,12 @@
    "nv": "museo cera"
   },
   {
-   "title": "El Monólogo de los 80s y 90s. RIE Y CANTA",
-   "score": 9.4,
-   "count": 175,
-   "url": "https://feverup.com/m/602465",
-   "n": "monologo 80s 90s rie canta",
-   "nv": "palacio prensa"
-  },
-  {
    "title": "ELIXIR - Erotic Cabaret Show",
    "score": 9.8,
    "count": 10,
    "url": "https://feverup.com/m/771136",
    "n": "elixir erotic cabaret",
    "nv": "espacio gran via"
-  },
-  {
-   "title": "¿Y si funciona? en Espacio Broadway Madrid",
-   "score": 9.2,
-   "count": 14,
-   "url": "https://feverup.com/m/666981",
-   "n": "si funciona espacio broadway",
-   "nv": "espacio broadway"
-  },
-  {
-   "title": "Bingo, El gran Bingo Drag en Ya´sta Club",
-   "score": 9.0,
-   "count": 91,
-   "url": "https://feverup.com/m/632426",
-   "n": "bingo gran bingo drag ya sta club",
-   "nv": "yasta club"
-  },
-  {
-   "title": "101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid",
-   "score": 9.4,
-   "count": 25,
-   "url": "https://feverup.com/m/254068",
-   "n": "101 dalmatas gran teatro caixabank principe pio",
-   "nv": "gran teatro caixabank principe pio"
   },
   {
    "title": "El Sexólogo del Humor",
@@ -14035,6 +14005,22 @@
    "nv": "soho club"
   },
   {
+   "title": "101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid",
+   "score": 9.4,
+   "count": 25,
+   "url": "https://feverup.com/m/254068",
+   "n": "101 dalmatas gran teatro caixabank principe pio",
+   "nv": "gran teatro caixabank principe pio"
+  },
+  {
+   "title": "Bingo, El gran Bingo Drag en Ya´sta Club",
+   "score": 9.0,
+   "count": 91,
+   "url": "https://feverup.com/m/632426",
+   "n": "bingo gran bingo drag ya sta club",
+   "nv": "yasta club"
+  },
+  {
    "title": "La casa de Bernarda Alba - Microclásico",
    "score": 10,
    "count": 26,
@@ -14051,14 +14037,6 @@
    "nv": "sala houdini"
   },
   {
-   "title": "Eva Soriano - DISFRUTONA",
-   "score": 9.4,
-   "count": 52,
-   "url": "https://feverup.com/m/320613",
-   "n": "eva soriano disfrutona",
-   "nv": "gran teatro caixabank principe pio"
-  },
-  {
    "title": "Generación Tuenti - Himar Armas",
    "score": 9.8,
    "count": 62,
@@ -14073,6 +14051,30 @@
    "url": "https://feverup.com/m/673059",
    "n": "rie hasta llorar mejores monologos",
    "nv": "gran teatro pavon"
+  },
+  {
+   "title": "Monólogos en La Parroquia del Humor",
+   "score": 8.2,
+   "count": 97,
+   "url": "https://feverup.com/m/286280",
+   "n": "monologos parroquia humor",
+   "nv": "parroquia humor"
+  },
+  {
+   "title": "Eva Soriano - DISFRUTONA",
+   "score": 9.4,
+   "count": 52,
+   "url": "https://feverup.com/m/320613",
+   "n": "eva soriano disfrutona",
+   "nv": "gran teatro caixabank principe pio"
+  },
+  {
+   "title": "Alucinante en la Sala Houdini",
+   "score": 9.6,
+   "count": 130,
+   "url": "https://feverup.com/m/168312",
+   "n": "alucinante sala houdini",
+   "nv": "sala houdini"
   },
   {
    "title": "Magia, humor y lo que surja",
@@ -14117,18 +14119,18 @@
   {
    "title": "Los Tres Cerditos: Teatro infantil educativo",
    "score": 8.8,
-   "count": 28,
+   "count": 29,
    "url": "https://feverup.com/m/485860",
    "n": "tres cerditos teatro infantil educativo",
    "nv": "soho club"
   },
   {
-   "title": "Monólogos en La Parroquia del Humor",
-   "score": 8.2,
-   "count": 97,
-   "url": "https://feverup.com/m/286280",
-   "n": "monologos parroquia humor",
-   "nv": "parroquia humor"
+   "title": "El enfermo imaginario",
+   "score": 9.6,
+   "count": 57,
+   "url": "https://feverup.com/m/454990",
+   "n": "enfermo imaginario",
+   "nv": "teatro victoria"
   },
   {
    "title": "La Otra Movida Comedy",
@@ -14139,28 +14141,12 @@
    "nv": "otra movida"
   },
   {
-   "title": "¡Se acabó la Siesta! con Juan Moreno en Madrid",
-   "score": 9.2,
-   "count": 49,
-   "url": "https://feverup.com/m/286513",
-   "n": "se acabo siesta con juan moreno",
-   "nv": "soho club"
-  },
-  {
-   "title": "El enfermo imaginario",
-   "score": 9.6,
-   "count": 56,
-   "url": "https://feverup.com/m/454990",
-   "n": "enfermo imaginario",
-   "nv": "teatro victoria"
-  },
-  {
-   "title": "Drag Saturdays en Lola 09: brunch, bingo y drag queens",
-   "score": 9.0,
-   "count": 1157,
-   "url": "https://feverup.com/m/91959",
-   "n": "drag saturdays lola 09 brunch bingo drag queens",
-   "nv": "lola 09"
+   "title": "Fantasía (bebés)",
+   "score": 10,
+   "count": 7,
+   "url": "https://feverup.com/m/663955",
+   "n": "fantasia",
+   "nv": "escalera jacob"
   },
   {
    "title": "El Crimen de la Oficina",
@@ -14171,20 +14157,28 @@
    "nv": "espacio broadway"
   },
   {
+   "title": "¡Se acabó la Siesta! con Juan Moreno en Madrid",
+   "score": 9.2,
+   "count": 49,
+   "url": "https://feverup.com/m/286513",
+   "n": "se acabo siesta con juan moreno",
+   "nv": "soho club"
+  },
+  {
+   "title": "Drag Saturdays en Lola 09: brunch, bingo y drag queens",
+   "score": 9.0,
+   "count": 1157,
+   "url": "https://feverup.com/m/91959",
+   "n": "drag saturdays lola 09 brunch bingo drag queens",
+   "nv": "lola 09"
+  },
+  {
    "title": "Cervecienta en Madrid",
    "score": 9.2,
    "count": 48,
    "url": "https://feverup.com/m/261424",
    "n": "cervecienta",
    "nv": "soho club"
-  },
-  {
-   "title": "Éxtasis Cabaret Show",
-   "score": 9.2,
-   "count": 17,
-   "url": "https://feverup.com/m/631965",
-   "n": "extasis cabaret",
-   "nv": "axel hotel"
   },
   {
    "title": "Tablao La Manuela: show de flamenco",
@@ -14195,36 +14189,20 @@
    "nv": "tablao manuela"
   },
   {
+   "title": "Éxtasis Cabaret Show",
+   "score": 9.2,
+   "count": 17,
+   "url": "https://feverup.com/m/631965",
+   "n": "extasis cabaret",
+   "nv": "axel hotel"
+  },
+  {
    "title": "Puzzle, el show que te hará cuestionarte la realidad",
    "score": 9.8,
    "count": 15,
    "url": "https://feverup.com/m/631990",
    "n": "puzzle que te hara cuestionarte realidad",
    "nv": "axel hotel"
-  },
-  {
-   "title": "Bingo Drag en Forajido Bar & Disco",
-   "score": 9.0,
-   "count": 23,
-   "url": "https://feverup.com/m/478395",
-   "n": "bingo drag forajido bar disco",
-   "nv": "forajido bar disco"
-  },
-  {
-   "title": "El Rey de Trébol - Magia de cerca en la Sala Houdini",
-   "score": 10,
-   "count": 213,
-   "url": "https://feverup.com/m/184221",
-   "n": "rey trebol magia cerca sala houdini",
-   "nv": "sala houdini"
-  },
-  {
-   "title": "Jaque a lo imposible en la Sala Houdini",
-   "score": 9.6,
-   "count": 70,
-   "url": "https://feverup.com/m/182701",
-   "n": "jaque a lo imposible sala houdini",
-   "nv": "sala houdini"
   },
   {
    "title": "ESCUCHAMOS Y JUZGAMOS",
@@ -14235,36 +14213,12 @@
    "nv": "espacio gran via"
   },
   {
-   "title": "Cüá. El show de impro más ganso",
-   "score": 9.6,
-   "count": 24,
-   "url": "https://feverup.com/m/71005",
-   "n": "cua impro mas ganso",
-   "nv": "teatro victoria"
-  },
-  {
-   "title": "Red Flag - Paula Púa",
-   "score": 8.8,
-   "count": 11,
-   "url": "https://feverup.com/m/594794",
-   "n": "red flag paula pua",
-   "nv": "soho club"
-  },
-  {
-   "title": "THE ROYAL GAG ORCHESTRA - YLLANA",
-   "score": 7.6,
-   "count": 5,
-   "url": "https://feverup.com/m/701158",
-   "n": "royal gag orchestra yllana",
-   "nv": "gran teatro caixabank principe pio"
-  },
-  {
-   "title": "Fantasía (bebés)",
-   "score": 10,
-   "count": 7,
-   "url": "https://feverup.com/m/663955",
-   "n": "fantasia",
-   "nv": "escalera jacob"
+   "title": "El Monólogo de los 80s y 90s. RIE Y CANTA",
+   "score": 9.4,
+   "count": 176,
+   "url": "https://feverup.com/m/602465",
+   "n": "monologo 80s 90s rie canta",
+   "nv": "palacio prensa"
   },
   {
    "title": "Hamlet",
@@ -14275,84 +14229,12 @@
    "nv": "teatro victoria"
   },
   {
-   "title": "Tampoco es para tanto, en Huertas",
-   "score": 8.8,
-   "count": 5,
-   "url": "https://feverup.com/m/349074",
-   "n": "tampoco es para tanto huertas",
-   "nv": "parroquia humor"
-  },
-  {
-   "title": "Numen (Hipnotismo)",
-   "score": 8.8,
-   "count": 7,
-   "url": "https://feverup.com/m/786563",
-   "n": "numen",
-   "nv": "teatro farandula"
-  },
-  {
-   "title": "BinGO! La noche de Nicole",
-   "score": 8.8,
-   "count": 18,
-   "url": "https://feverup.com/m/631964",
-   "n": "bingo noche nicole",
-   "nv": "axel hotel"
-  },
-  {
-   "title": "Soltera y entera en Madrid",
-   "score": 8.8,
-   "count": 10,
-   "url": "https://feverup.com/m/500299",
-   "n": "soltera entera",
-   "nv": "soho club"
-  },
-  {
-   "title": "Sal de mi mente",
-   "score": 9.6,
-   "count": 32,
-   "url": "https://feverup.com/m/662268",
-   "n": "sal mi mente",
-   "nv": "escalera jacob"
-  },
-  {
-   "title": "Tarot Comedy",
-   "score": 8.6,
-   "count": 19,
-   "url": "https://feverup.com/m/636083",
-   "n": "tarot comedy",
-   "nv": "espacio gran via"
-  },
-  {
-   "title": "Ligar en tiempos modernos en Soho Club Teatro",
-   "score": 9.0,
-   "count": 109,
-   "url": "https://feverup.com/m/178983",
-   "n": "ligar tiempos modernos soho club teatro",
-   "nv": "soho club"
-  },
-  {
    "title": "Bodas de sangre - Microclásico",
    "score": 9.6,
    "count": 31,
    "url": "https://feverup.com/m/352944",
    "n": "bodas sangre microclasico",
    "nv": "teatro victoria"
-  },
-  {
-   "title": "Impresionante en la Sala Houdini",
-   "score": 10,
-   "count": 107,
-   "url": "https://feverup.com/m/168311",
-   "n": "impresionante sala houdini",
-   "nv": "sala houdini"
-  },
-  {
-   "title": "Inefable",
-   "score": 9.8,
-   "count": 13,
-   "url": "https://feverup.com/m/353182",
-   "n": "inefable",
-   "nv": "teatro farandula"
   },
   {
    "title": "Estrellas y soñar",
@@ -14421,7 +14303,7 @@
   {
    "title": "Drácula de Bram Stoker en el Teatro Victoria",
    "score": 7.8,
-   "count": 26,
+   "count": 27,
    "url": "https://feverup.com/m/634486",
    "n": "dracula bram stoker teatro victoria",
    "nv": "teatro victoria"
@@ -14435,12 +14317,20 @@
    "nv": "espacio gran via"
   },
   {
-   "title": "GENERALI Hexagon Cup - Madrid 2027",
-   "score": 9.2,
-   "count": 645,
-   "url": "https://feverup.com/m/777589",
-   "n": "generali hexagon cup",
-   "nv": "caja magica"
+   "title": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
+   "score": 8.8,
+   "count": 4366,
+   "url": "https://feverup.com/m/708013",
+   "n": "formula 1 lenovo gran premio espana",
+   "nv": "madring"
+  },
+  {
+   "title": "Museo Legends: The Home of Football",
+   "score": 9.0,
+   "count": 1415,
+   "url": "https://feverup.com/m/600820",
+   "n": "museo legends home of football",
+   "nv": "legends home of football"
   },
   {
    "title": "Pista de Hielo Westfield Parquesur by Javier Fernández",
@@ -14453,10 +14343,66 @@
   {
    "title": "Palacio Real de El Pardo",
    "score": 9.2,
-   "count": 1991,
+   "count": 1993,
    "url": "https://feverup.com/m/142749",
    "n": "palacio real pardo",
    "nv": "palacio real pardo"
+  },
+  {
+   "title": "SkyMas: Christmas Drone Shows en el Hipódromo de la Zarzuela",
+   "score": 9.0,
+   "count": 1050,
+   "url": "https://feverup.com/m/813044",
+   "n": "skymas christmas drone shows hipodromo zarzuela",
+   "nv": "hipodromo zarzuela"
+  },
+  {
+   "title": "Red Flag - Paula Púa",
+   "score": 8.8,
+   "count": 11,
+   "url": "https://feverup.com/m/594794",
+   "n": "red flag paula pua",
+   "nv": "soho club"
+  },
+  {
+   "title": "Tampoco es para tanto, en Huertas",
+   "score": 8.8,
+   "count": 5,
+   "url": "https://feverup.com/m/349074",
+   "n": "tampoco es para tanto huertas",
+   "nv": "parroquia humor"
+  },
+  {
+   "title": "Soltera y entera en Madrid",
+   "score": 8.8,
+   "count": 10,
+   "url": "https://feverup.com/m/500299",
+   "n": "soltera entera",
+   "nv": "soho club"
+  },
+  {
+   "title": "Tarot Comedy",
+   "score": 8.6,
+   "count": 19,
+   "url": "https://feverup.com/m/636083",
+   "n": "tarot comedy",
+   "nv": "espacio gran via"
+  },
+  {
+   "title": "Ligar en tiempos modernos en Soho Club Teatro",
+   "score": 9.0,
+   "count": 109,
+   "url": "https://feverup.com/m/178983",
+   "n": "ligar tiempos modernos soho club teatro",
+   "nv": "soho club"
+  },
+  {
+   "title": "Los 40: con lo que yo he sido",
+   "score": 9.2,
+   "count": 41,
+   "url": "https://feverup.com/m/180990",
+   "n": "40 con lo que yo he sido",
+   "nv": "soho club"
   },
   {
    "title": "Noche de Coños",
@@ -14481,14 +14427,6 @@
    "url": "https://feverup.com/m/554905",
    "n": "open beer comicos probando sus mierdas",
    "nv": "beer station"
-  },
-  {
-   "title": "Los 40: con lo que yo he sido",
-   "score": 9.2,
-   "count": 41,
-   "url": "https://feverup.com/m/180990",
-   "n": "40 con lo que yo he sido",
-   "nv": "soho club"
   },
   {
    "title": "Monólogo con visita a fábrica de cerveza artesanal y pinta",
@@ -14523,6 +14461,14 @@
    "nv": "parroquia humor"
   },
   {
+   "title": "THE ROYAL GAG ORCHESTRA - YLLANA",
+   "score": 7.6,
+   "count": 5,
+   "url": "https://feverup.com/m/701158",
+   "n": "royal gag orchestra yllana",
+   "nv": "gran teatro caixabank principe pio"
+  },
+  {
    "title": "New York New York: vive los éxitos de Broadway",
    "score": 10,
    "count": 8,
@@ -14539,6 +14485,54 @@
    "nv": "yasta club"
   },
   {
+   "title": "GENERALI Hexagon Cup - Madrid 2027",
+   "score": 9.2,
+   "count": 645,
+   "url": "https://feverup.com/m/777589",
+   "n": "generali hexagon cup",
+   "nv": "caja magica"
+  },
+  {
+   "title": "El Rey de Trébol - Magia de cerca en la Sala Houdini",
+   "score": 10,
+   "count": 214,
+   "url": "https://feverup.com/m/184221",
+   "n": "rey trebol magia cerca sala houdini",
+   "nv": "sala houdini"
+  },
+  {
+   "title": "Jaque a lo imposible en la Sala Houdini",
+   "score": 9.6,
+   "count": 70,
+   "url": "https://feverup.com/m/182701",
+   "n": "jaque a lo imposible sala houdini",
+   "nv": "sala houdini"
+  },
+  {
+   "title": "Numen (Hipnotismo)",
+   "score": 8.8,
+   "count": 7,
+   "url": "https://feverup.com/m/786563",
+   "n": "numen",
+   "nv": "teatro farandula"
+  },
+  {
+   "title": "Impresionante en la Sala Houdini",
+   "score": 10,
+   "count": 107,
+   "url": "https://feverup.com/m/168311",
+   "n": "impresionante sala houdini",
+   "nv": "sala houdini"
+  },
+  {
+   "title": "Inefable",
+   "score": 9.8,
+   "count": 13,
+   "url": "https://feverup.com/m/353182",
+   "n": "inefable",
+   "nv": "teatro farandula"
+  },
+  {
    "title": "Fugaz por Javier Luxor en Teatro Off Latina",
    "score": 8.8,
    "count": 9,
@@ -14547,12 +14541,20 @@
    "nv": "teatro off latina"
   },
   {
-   "title": "Alucinante en la Sala Houdini",
+   "title": "Sobrenatural - Espectáculo de magia y mucho humor",
+   "score": 9.8,
+   "count": 61,
+   "url": "https://feverup.com/m/352596",
+   "n": "sobrenatural espectaculo magia mucho humor",
+   "nv": "teatro victoria"
+  },
+  {
+   "title": "Sal de mi mente",
    "score": 9.6,
-   "count": 130,
-   "url": "https://feverup.com/m/168312",
-   "n": "alucinante sala houdini",
-   "nv": "sala houdini"
+   "count": 33,
+   "url": "https://feverup.com/m/662268",
+   "n": "sal mi mente",
+   "nv": "escalera jacob"
   },
   {
    "title": "SOÑANDO MAGIA",
@@ -14571,17 +14573,9 @@
    "nv": "escalera jacob"
   },
   {
-   "title": "Sobrenatural - Espectáculo de magia y mucho humor",
-   "score": 9.8,
-   "count": 61,
-   "url": "https://feverup.com/m/352596",
-   "n": "sobrenatural espectaculo magia mucho humor",
-   "nv": "teatro victoria"
-  },
-  {
    "title": "El Médium - Pablo Raijenstein",
-   "score": 8.2,
-   "count": 22,
+   "score": 8,
+   "count": 23,
    "url": "https://feverup.com/m/318953",
    "n": "medium pablo raijenstein",
    "nv": "teatro victoria"
@@ -14627,19 +14621,19 @@
    "nv": "teatro off latina"
   },
   {
-   "title": "VA DE MAGIA",
-   "score": 10,
-   "count": 10,
-   "url": "https://feverup.com/m/662269",
-   "n": "va magia",
-   "nv": "escalera jacob"
-  },
-  {
    "title": "POWER : Magia y Mentalismo",
    "score": 10,
    "count": 5,
    "url": "https://feverup.com/m/706212",
    "n": "power magia mentalismo",
+   "nv": "escalera jacob"
+  },
+  {
+   "title": "VA DE MAGIA",
+   "score": 10,
+   "count": 10,
+   "url": "https://feverup.com/m/662269",
+   "n": "va magia",
    "nv": "escalera jacob"
   },
   {
@@ -14651,12 +14645,20 @@
    "nv": "canibal fabrica"
   },
   {
-   "title": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
-   "score": 8.8,
-   "count": 4366,
-   "url": "https://feverup.com/m/708013",
-   "n": "formula 1 lenovo gran premio espana",
-   "nv": "madring"
+   "title": "Real Cocina de Palacio",
+   "score": 9.0,
+   "count": 3556,
+   "url": "https://feverup.com/m/142269",
+   "n": "real cocina palacio",
+   "nv": "real cocina palacio"
+  },
+  {
+   "title": "Cüá. El show de impro más ganso",
+   "score": 9.6,
+   "count": 24,
+   "url": "https://feverup.com/m/71005",
+   "n": "cua impro mas ganso",
+   "nv": "teatro victoria"
   },
   {
    "title": "El psicólogo del humor",
@@ -20204,5 +20206,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-27T20:25:45.334447+00:00"
+ "atra_list_try": "2026-12-27T21:01:44.795541+00:00"
 }
