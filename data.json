@@ -440,45 +440,6 @@
   "https://www.abonoteatro.com/programacion#zanahoria-parada-42"
  ],
  "items": {
-  "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
-   "days": [
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24",
-    "2027-01-31",
-    "2027-02-01",
-    "2027-02-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon",
-   "url": "https://www.abonoteatro.com/evento/019f89bf-694c-7060-9b07-2a9eaea935c0",
-   "title": "PEGADOS - UN MUSICAL DIFERENTE",
-   "text": "PEGADOS - UN MUSICAL DIFERENTE Gran Teatro Pavón Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-28",
-   "end": "2027-02-07",
-   "venue": "Gran Teatro Pavón",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f89be-f246-7320-80f0-1d6a65fa2f50%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 4.0,
-    "count": 4,
-    "url": "https://www.atrapalo.com/entradas/pegados_e4951503/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 4.0,
-     "count": 4,
-     "url": "https://www.atrapalo.com/entradas/pegados_e4951503/",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio": {
    "days": [
     "2026-12-30",
@@ -562,6 +523,45 @@
      "score": 1.0,
      "count": 0,
      "url": "https://www.atrapalo.com/entradas/la-celestina_e4937016/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
+   "days": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-01",
+    "2027-02-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon",
+   "url": "https://www.abonoteatro.com/evento/019f89bf-694c-7060-9b07-2a9eaea935c0",
+   "title": "PEGADOS - UN MUSICAL DIFERENTE",
+   "text": "PEGADOS - UN MUSICAL DIFERENTE Gran Teatro Pavón Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-28",
+   "end": "2027-02-07",
+   "venue": "Gran Teatro Pavón",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f89be-f246-7320-80f0-1d6a65fa2f50%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 4.0,
+    "count": 4,
+    "url": "https://www.atrapalo.com/entradas/pegados_e4951503/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 4.0,
+     "count": 4,
+     "url": "https://www.atrapalo.com/entradas/pegados_e4951503/",
+     "approx": true
     }
    ]
   },
@@ -1447,29 +1447,6 @@
      "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
-   "days": [
-    "2026-12-27",
-    "2027-01-16",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
-   "title": "Protocolo",
-   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-03-07",
-   "end": "2027-01-30",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
    "days": [
@@ -2532,6 +2509,29 @@
    "end": "2027-01-29",
    "venue": "Sala Komodia",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1cb1d-f023-7090-bc86-bd76e9520565%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
+   "days": [
+    "2026-12-27",
+    "2027-01-16",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
+   "title": "Protocolo",
+   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-03-07",
+   "end": "2027-01-30",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4018,26 +4018,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#museo-de-la-magia-visita-guiada-con-magia-leyendas-de-la-magia-aranjuez": {
-   "days": [],
-   "href": "https://www.abonoteatro.com/programacion#museo-de-la-magia-visita-guiada-con-magia-leyendas-de-la-magia-aranjuez",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-b2d1-72cc-a817-cfb2c66b2013",
-   "title": "Museo De La Magia - Visita Guiada Con Magia",
-   "text": "Museo De La Magia - Visita Guiada Con Magia Leyendas De La Magia (Aranjuez) Magia",
-   "category": "Magia",
-   "categories": [
-    "Parque Temático / Exposición",
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2025-04-27",
-   "end": "2026-12-27",
-   "venue": "Leyendas De La Magia (Aranjuez)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed664-5c58-71c3-ae22-6bce4d8e57e1%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-27T09:29:43.792590+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
    "days": [
     "2026-12-27",
@@ -4666,27 +4646,6 @@
      "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-atocha_e4932681/"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#batallas-de-impro-las-guerras-de-calamburia-la-sala-de-la-impro": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#batallas-de-impro-las-guerras-de-calamburia-la-sala-de-la-impro",
-   "url": "https://www.abonoteatro.com/evento/01a162d9-a549-71d6-aab0-3674a7324635",
-   "title": "Batallas de Impro: Las Guerras de Calamburia",
-   "text": "Batallas de Impro: Las Guerras de Calamburia La Sala de la Impro Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-23",
-   "end": "2026-12-27",
-   "venue": "La Sala de la Impro",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a162d8-b79c-70f6-b1d5-0a7662448b16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
@@ -8400,32 +8359,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
-   "days": [
-    "2026-12-27",
-    "2027-01-14",
-    "2027-01-21",
-    "2027-01-23",
-    "2027-01-28",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/01a264a3-072d-7072-a6ce-abb0b6998f3c",
-   "title": "Disfruta: Magia mental",
-   "text": "Disfruta: Magia mental La Butaca Amarilla Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-12",
-   "end": "2027-01-30",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a264a2-8c56-735f-880a-4035ca7ac0f9%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via": {
    "days": [
     "2026-12-27"
@@ -8446,73 +8379,6 @@
    "first_seen": "2026-12-22T13:32:31.061422+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-29",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-05",
-    "2027-01-08",
-    "2027-01-15",
-    "2027-01-22",
-    "2027-01-29",
-    "2027-02-05",
-    "2027-02-12"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-17bb-724e-8cfb-1e9249650826",
-   "title": "Diabluras Por David Asecas",
-   "text": "Diabluras Por David Asecas Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2023-09-15",
-   "end": "2027-02-26",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65c-5de2-7318-81be-b7a68bb40f5c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.8,
-    "count": 2118,
-    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 9.8,
-     "count": 2118,
-     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
    "days": [
@@ -8567,6 +8433,41 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.8,
+    "count": 2118,
+    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 9.8,
+     "count": 2118,
+     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
    "days": [
     "2026-12-28",
@@ -8609,6 +8510,38 @@
    "end": "2027-01-06",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65b-803d-739b-b110-e042d37c8c4e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
+   "days": [
+    "2026-12-27",
+    "2026-12-29",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-17bb-724e-8cfb-1e9249650826",
+   "title": "Diabluras Por David Asecas",
+   "text": "Diabluras Por David Asecas Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2023-09-15",
+   "end": "2027-02-26",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65c-5de2-7318-81be-b7a68bb40f5c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9014,6 +8947,32 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c7-cf1b-706a-be66-a03ca9dce520%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
+   "days": [
+    "2026-12-27",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-23",
+    "2027-01-28",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/01a264a3-072d-7072-a6ce-abb0b6998f3c",
+   "title": "Disfruta: Magia mental",
+   "text": "Disfruta: Magia mental La Butaca Amarilla Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-12",
+   "end": "2027-01-30",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a264a2-8c56-735f-880a-4035ca7ac0f9%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
