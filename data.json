@@ -1319,87 +1319,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#hilda-pena-nave-73": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#hilda-pena-nave-73",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-fa7c-7333-9f2b-18392926d1b0",
-   "title": "Hilda Peña",
-   "text": "Hilda Peña Nave 73 Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-05-07",
-   "end": "2026-12-27",
-   "venue": "Nave 73",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d5ff-855a-7111-9b1b-d8d3f9dc2de9%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 7.7,
-    "count": 6,
-    "url": "https://revistagodot.com/valoraciones-obras-de-teatro/"
-   },
-   "ratings": [
-    {
-     "source": "Revista Godot",
-     "score": 7.7,
-     "count": 6,
-     "url": "https://revistagodot.com/valoraciones-obras-de-teatro/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
-   "days": [
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
-   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
-   "title": "CÓMICOS CENSURADOS",
-   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "Collage Burlesque",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.0,
-    "count": 6,
-    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 6.0,
-     "count": 6,
-     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#merceria-paloma-off-latina": {
    "days": [
     "2026-12-27"
@@ -1432,41 +1351,35 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#no-dispares-que-te-cuento-off-latina": {
+  "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
    "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24",
-    "2027-01-31",
-    "2027-02-07"
+    "2026-12-27"
    ],
-   "href": "https://www.abonoteatro.com/programacion#no-dispares-que-te-cuento-off-latina",
-   "url": "https://www.abonoteatro.com/evento/019fa801-cc7d-710b-884f-a187ed28db40",
-   "title": "NO DISPARES QUE TE CUENTO",
-   "text": "NO DISPARES QUE TE CUENTO Off Latina Teatro / Teatro Musical",
+   "href": "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/019f18f5-2079-736c-b34a-badd5c754e3e",
+   "title": "EL ENCUESTADOR",
+   "text": "EL ENCUESTADOR La Butaca Amarilla Teatro / Teatro Musical",
    "category": "Teatro / Teatro Musical",
    "categories": [
     "Teatro / Teatro Musical"
    ],
    "province": "Madrid",
-   "start": "2026-08-16",
-   "end": "2027-03-28",
-   "venue": "Off Latina",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fa801-c73c-7032-8cd2-b42754226b98%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
+   "start": "2026-07-30",
+   "end": "2026-12-27",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18f4-790a-70ed-a3bd-d3c3a5fed90f%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-27T12:38:11.554872+00:00",
    "rating": {
-    "score": 6.0,
-    "count": 6,
-    "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
+    "score": 1.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
    },
    "ratings": [
     {
      "source": "Atrápalo",
-     "score": 6.0,
-     "count": 6,
-     "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
+     "score": 1.0,
+     "count": 8,
+     "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
     }
    ]
   },
@@ -1564,6 +1477,55 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
+   "days": [
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
+   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
+   "title": "CÓMICOS CENSURADOS",
+   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "Collage Burlesque",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 6.0,
+     "count": 6,
+     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway": {
    "days": [
@@ -1816,6 +1778,44 @@
    "first_seen": "2026-12-22T16:19:37.510483+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#no-dispares-que-te-cuento-off-latina": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#no-dispares-que-te-cuento-off-latina",
+   "url": "https://www.abonoteatro.com/evento/019fa801-cc7d-710b-884f-a187ed28db40",
+   "title": "NO DISPARES QUE TE CUENTO",
+   "text": "NO DISPARES QUE TE CUENTO Off Latina Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-08-16",
+   "end": "2027-03-28",
+   "venue": "Off Latina",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fa801-c73c-7032-8cd2-b42754226b98%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 6.0,
+     "count": 6,
+     "url": "https://www.atrapalo.com/entradas/no-dispares-que-te-cuento-_e4951536/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
    "days": [
@@ -3476,49 +3476,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-138f-7365-9b2c-38ce4436d40c",
-   "title": "Vespera, Cabaret Erótico",
-   "text": "Vespera, Cabaret Erótico Axel Hotel Madrid Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2025-05-15",
-   "end": "2027-01-24",
-   "venue": "Axel Hotel Madrid",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5fa-b8bc-73dc-b61a-bb8331be5415%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 71,
-    "url": "https://feverup.com/m/631963"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 71,
-     "url": "https://feverup.com/m/631963",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
    "days": [
     "2026-12-27"
@@ -3686,6 +3643,49 @@
      "score": 9.2,
      "count": 17,
      "url": "https://feverup.com/m/631965",
+     "approx": true
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-138f-7365-9b2c-38ce4436d40c",
+   "title": "Vespera, Cabaret Erótico",
+   "text": "Vespera, Cabaret Erótico Axel Hotel Madrid Circo / Cabaret",
+   "category": "Circo / Cabaret",
+   "categories": [
+    "Circo / Cabaret"
+   ],
+   "province": "Madrid",
+   "start": "2025-05-15",
+   "end": "2027-01-24",
+   "venue": "Axel Hotel Madrid",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5fa-b8bc-73dc-b61a-bb8331be5415%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 71,
+    "url": "https://feverup.com/m/631963"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 71,
+     "url": "https://feverup.com/m/631963",
      "approx": true
     }
    ]
@@ -3965,6 +3965,87 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
+   "title": "Sweet Space Museum – Diciembre",
+   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-02",
+   "end": "2026-12-31",
+   "venue": "Sweet Space Museum",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
+   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
+   "title": "Mágicas Navidades + Ice Festival",
+   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-14",
+   "end": "2026-12-30",
+   "venue": "Parque Mágicas Navidades",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
+   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
+   "title": "Museo de la Felicidad",
+   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-03",
+   "end": "2027-01-10",
+   "venue": "Museo de la Felicidad",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#pista-de-hielo-de-suenarganda-suenarganda-recinto-ferial-de-arganda-del-rey": {
    "days": [
     "2026-12-27",
@@ -4045,87 +4126,6 @@
    "end": "2027-01-31",
    "venue": "Palacio De Gaviria",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23755-fa47-7117-b216-300d719bab59%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-de34-7383-ae8d-4fe5fddb6d35",
-   "title": "Sweet Space Museum – Diciembre",
-   "text": "Sweet Space Museum – Diciembre Sweet Space Museum Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-02",
-   "end": "2026-12-31",
-   "venue": "Sweet Space Museum",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1333-e9dc-7375-ada4-37b424d26d9e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
-   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
-   "title": "Mágicas Navidades + Ice Festival",
-   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-14",
-   "end": "2026-12-30",
-   "venue": "Parque Mágicas Navidades",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#museo-de-la-felicidad-museo-de-la-felicidad",
-   "url": "https://www.abonoteatro.com/evento/019f225a-d683-723c-acfd-ad81d511253d",
-   "title": "Museo de la Felicidad",
-   "text": "Museo de la Felicidad Museo de la Felicidad Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-03",
-   "end": "2027-01-10",
-   "venue": "Museo de la Felicidad",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f225a-d21f-726f-a52c-7eecfbfc9a8e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4846,42 +4846,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#escuchamos-y-juzgamos-espacio-gran-via": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#escuchamos-y-juzgamos-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/01a032ff-94cb-728c-abdb-3a60d46c24e1",
-   "title": "ESCUCHAMOS Y JUZGAMOS",
-   "text": "ESCUCHAMOS Y JUZGAMOS Espacio Gran Vía Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-17",
-   "end": "2027-01-24",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1c4eb-3a21-7070-bbd2-02a2b8afc6be%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.6,
-    "count": 11,
-    "url": "https://feverup.com/m/471114"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8.6,
-     "count": 11,
-     "url": "https://feverup.com/m/471114"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#comedia-a-las-6-la-parroquia-del-humor": {
    "days": [
@@ -6098,6 +6062,42 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#escuchamos-y-juzgamos-espacio-gran-via": {
+   "days": [
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#escuchamos-y-juzgamos-espacio-gran-via",
+   "url": "https://www.abonoteatro.com/evento/01a032ff-94cb-728c-abdb-3a60d46c24e1",
+   "title": "ESCUCHAMOS Y JUZGAMOS",
+   "text": "ESCUCHAMOS Y JUZGAMOS Espacio Gran Vía Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-17",
+   "end": "2027-01-24",
+   "venue": "Espacio Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1c4eb-3a21-7070-bbd2-02a2b8afc6be%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.6,
+    "count": 11,
+    "url": "https://feverup.com/m/471114"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8.6,
+     "count": 11,
+     "url": "https://feverup.com/m/471114"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#juanete-delto-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
@@ -8332,24 +8332,35 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via": {
+  "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
    "days": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-29",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-05",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
    ],
-   "href": "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-4759-7005-9343-be298282a388",
-   "title": "Magia A Lo Loco",
-   "text": "Magia A Lo Loco Teatro Escondido Gran Vía Magia",
+   "href": "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-17bb-724e-8cfb-1e9249650826",
+   "title": "Diabluras Por David Asecas",
+   "text": "Diabluras Por David Asecas Sala Houdini Magia",
    "category": "Magia",
    "categories": [
     "Magia"
    ],
    "province": "Madrid",
-   "start": "2025-10-18",
-   "end": "2026-12-27",
-   "venue": "Teatro Escondido Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f038e-b9cf-715a-a099-1e7e61821325%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T13:32:31.061422+00:00",
+   "start": "2023-09-15",
+   "end": "2027-02-26",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65c-5de2-7318-81be-b7a68bb40f5c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -8483,38 +8494,6 @@
    "end": "2027-01-06",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65b-803d-739b-b110-e042d37c8c4e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-29",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-05",
-    "2027-01-08",
-    "2027-01-15",
-    "2027-01-22",
-    "2027-01-29",
-    "2027-02-05",
-    "2027-02-12"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-17bb-724e-8cfb-1e9249650826",
-   "title": "Diabluras Por David Asecas",
-   "text": "Diabluras Por David Asecas Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2023-09-15",
-   "end": "2027-02-26",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65c-5de2-7318-81be-b7a68bb40f5c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
