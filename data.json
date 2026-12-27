@@ -2272,43 +2272,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#el-crimen-de-la-oficina-espacio-broadway": {
-   "days": [
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#el-crimen-de-la-oficina-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019f19e0-fc29-7346-b97c-6bf9f979d379",
-   "title": "EL CRIMEN DE LA OFICINA",
-   "text": "EL CRIMEN DE LA OFICINA Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-04",
-   "end": "2027-03-27",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f19e0-c527-7233-8337-c67196fe6d77%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": {
-    "score": 9.0,
-    "count": 26,
-    "url": "https://feverup.com/m/658214"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.0,
-     "count": 26,
-     "url": "https://feverup.com/m/658214"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#servicio-de-habitaciones-axel-hotel-madrid": {
    "days": [
     "2027-01-10"
@@ -2496,6 +2459,43 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#el-crimen-de-la-oficina-espacio-broadway": {
+   "days": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-crimen-de-la-oficina-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019f19e0-fc29-7346-b97c-6bf9f979d379",
+   "title": "EL CRIMEN DE LA OFICINA",
+   "text": "EL CRIMEN DE LA OFICINA Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-04",
+   "end": "2027-03-27",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f19e0-c527-7233-8337-c67196fe6d77%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
+   "rating": {
+    "score": 9.0,
+    "count": 26,
+    "url": "https://feverup.com/m/658214"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.0,
+     "count": 26,
+     "url": "https://feverup.com/m/658214"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#todo-incluido-la-butaca-amarilla": {
    "days": [
@@ -3920,30 +3920,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
-   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
-   "title": "Mágicas Navidades + Ice Festival",
-   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-14",
-   "end": "2026-12-30",
-   "venue": "Parque Mágicas Navidades",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#sweet-space-museum-diciembre-sweet-space-museum": {
    "days": [
     "2026-12-27",
@@ -4032,6 +4008,30 @@
    "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
+   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
+   "title": "Mágicas Navidades + Ice Festival",
+   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-14",
+   "end": "2026-12-30",
+   "venue": "Parque Mágicas Navidades",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
    "rating": null,
    "ratings": []
   },
@@ -20204,5 +20204,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-27T19:30:26.163329+00:00"
+ "atra_list_try": "2026-12-27T20:25:45.334447+00:00"
 }
