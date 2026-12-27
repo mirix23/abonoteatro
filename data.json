@@ -1355,6 +1355,36 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/019f18f5-2079-736c-b34a-badd5c754e3e",
+   "title": "EL ENCUESTADOR",
+   "text": "EL ENCUESTADOR La Butaca Amarilla Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-07-30",
+   "end": "2026-12-27",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18f4-790a-70ed-a3bd-d3c3a5fed90f%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-27T15:59:29.076604+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 8,
+    "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 8,
+     "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
    "days": [
     "2026-12-27",
@@ -4217,116 +4247,31 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida": {
+  "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-27",
-    "2027-01-02",
     "2027-01-03",
-    "2027-01-08",
-    "2027-01-09",
     "2027-01-10",
-    "2027-01-15",
-    "2027-01-16",
     "2027-01-17",
-    "2027-01-22",
-    "2027-01-23",
     "2027-01-24",
-    "2027-01-29",
-    "2027-01-30",
     "2027-01-31"
    ],
-   "href": "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-cb07-73a0-9777-2dfc57976420",
-   "title": "El Tardeo De La Comedia",
-   "text": "El Tardeo De La Comedia La Otra Movida Monólogo",
+   "href": "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-8c3b-73ce-a7dd-e1e182399462",
+   "title": "Micro Abierto Recién Horneado",
+   "text": "Micro Abierto Recién Horneado Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
    "category": "Monólogo",
    "categories": [
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2026-01-10",
+   "start": "2024-12-12",
    "end": "2027-01-31",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06671-7b7f-7147-8799-ad655c16d0a0%252Fraw&w=384&q=75",
+   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9dd-dfd4-7307-aa06-401164fba45e%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#jamona-la-otra-movida": {
-   "days": [
-    "2026-12-27",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#jamona-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-46d4-70f9-992a-1e5c6a2ce28c",
-   "title": "Jamona",
-   "text": "Jamona La Otra Movida Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-01-31",
-   "end": "2027-01-23",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f4c95-1579-73e9-88fe-badc31cdb7a0%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
-   "days": [
-    "2026-12-27",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-2f54-7226-b00c-74eb9258ab1f",
-   "title": "La Otra Movida Comedy",
-   "text": "La Otra Movida Comedy La Otra Movida Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-09-11",
-   "end": "2027-01-31",
-   "venue": "La Otra Movida",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-e38d-717f-9ae8-46d4aacabb80%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.0,
-    "count": 33,
-    "url": "https://feverup.com/m/458389"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.0,
-     "count": 33,
-     "url": "https://feverup.com/m/458389"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#la-parada-comedy-club-parada-42": {
    "days": [
@@ -4380,66 +4325,6 @@
      "url": "https://feverup.com/m/261934"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-atocha-parada-42": {
-   "days": [
-    "2026-12-27",
-    "2027-01-23",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-atocha-parada-42",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-7d46-7004-8008-c7d3600528a5",
-   "title": "La Vida Me Importa Un Huevo, En Atocha",
-   "text": "La Vida Me Importa Un Huevo, En Atocha Parada 42 Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-08-02",
-   "end": "2027-01-27",
-   "venue": "Parada 42",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1dda-9c50-7282-aa78-b0a4f00115bb%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-atocha_e4932681/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-atocha_e4932681/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
-   "days": [
-    "2026-12-27",
-    "2027-01-03",
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#micro-abierto-recien-horneado-platea-teatro-rivas-vaciamadrid-nueva-direccion",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-8c3b-73ce-a7dd-e1e182399462",
-   "title": "Micro Abierto Recién Horneado",
-   "text": "Micro Abierto Recién Horneado Platea Teatro Rivas-Vaciamadrid (Nueva dirección) Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-12",
-   "end": "2027-01-31",
-   "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9dd-dfd4-7307-aa06-401164fba45e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#noche-de-comicas-en-atocha-parada-42": {
    "days": [
@@ -4522,6 +4407,60 @@
      "score": 1.0,
      "count": 0,
      "url": "https://www.atrapalo.com/entradas/hechizos-open-mic_e4955162/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida": {
+   "days": [
+    "2026-12-27",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-otra-movida-comedy-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-2f54-7226-b00c-74eb9258ab1f",
+   "title": "La Otra Movida Comedy",
+   "text": "La Otra Movida Comedy La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-09-11",
+   "end": "2027-01-31",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-e38d-717f-9ae8-46d4aacabb80%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.0,
+    "count": 33,
+    "url": "https://feverup.com/m/458389"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.0,
+     "count": 33,
+     "url": "https://feverup.com/m/458389"
     }
    ]
   },
@@ -5283,6 +5222,41 @@
    "end": "2027-01-17",
    "venue": "Parada 42",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1de2-c749-707e-9762-49a05562d512%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida": {
+   "days": [
+    "2026-12-27",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#el-tardeo-de-la-comedia-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-cb07-73a0-9777-2dfc57976420",
+   "title": "El Tardeo De La Comedia",
+   "text": "El Tardeo De La Comedia La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-01-10",
+   "end": "2027-01-31",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06671-7b7f-7147-8799-ad655c16d0a0%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -7595,6 +7569,28 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#jamona-la-otra-movida": {
+   "days": [
+    "2026-12-27",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#jamona-la-otra-movida",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-46d4-70f9-992a-1e5c6a2ce28c",
+   "title": "Jamona",
+   "text": "Jamona La Otra Movida Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-01-31",
+   "end": "2027-01-23",
+   "venue": "La Otra Movida",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f4c95-1579-73e9-88fe-badc31cdb7a0%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#marique-parada-42": {
    "days": [
     "2027-01-23"
@@ -7615,6 +7611,40 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-atocha-parada-42": {
+   "days": [
+    "2026-12-27",
+    "2027-01-23",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-en-atocha-parada-42",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-7d46-7004-8008-c7d3600528a5",
+   "title": "La Vida Me Importa Un Huevo, En Atocha",
+   "text": "La Vida Me Importa Un Huevo, En Atocha Parada 42 Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-08-02",
+   "end": "2027-01-27",
+   "venue": "Parada 42",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1dda-9c50-7282-aa78-b0a4f00115bb%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-atocha_e4932681/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/la-vida-me-importa-un-huevo-en-atocha_e4932681/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#juanka-neurona-la-butaca-amarilla": {
    "days": [
@@ -8114,6 +8144,44 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini": {
+   "days": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e3d0-71a0-beee-4e705cea69d1",
+   "title": "Magia, Humor Y Lo Que Surja",
+   "text": "Magia, Humor Y Lo Que Surja Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-02-06",
+   "end": "2027-03-27",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0aa81-e158-735e-9162-9d6ab11eb068%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 60,
+    "url": "https://feverup.com/m/184320"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 60,
+     "url": "https://feverup.com/m/184320"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini": {
    "days": [
     "2026-12-30",
@@ -8159,44 +8227,6 @@
      "count": 118,
      "url": "https://feverup.com/m/181507",
      "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini": {
-   "days": [
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e3d0-71a0-beee-4e705cea69d1",
-   "title": "Magia, Humor Y Lo Que Surja",
-   "text": "Magia, Humor Y Lo Que Surja Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-02-06",
-   "end": "2027-03-27",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0aa81-e158-735e-9162-9d6ab11eb068%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 60,
-    "url": "https://feverup.com/m/184320"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 60,
-     "url": "https://feverup.com/m/184320"
     }
    ]
   },
