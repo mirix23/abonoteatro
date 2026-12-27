@@ -1,4 +1,4 @@
-Actualizado: 2026-12-27T17:58:01.604240+00:00
+Actualizado: 2026-12-27T18:38:15.915086+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
@@ -10,7 +10,6 @@ Fichas del catálogo con 'pegados': ninguna
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-IMDb: 1 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -38,9 +37,9 @@ Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dál
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
-Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Atrápalo: «Circo Quiros - Esencia» [Circo Quirós (Junto Cc Isla Azul)]  ≈  «Circo Quirós presenta Esencia»
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
+Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «Monólogos Al Vermut» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Atrápalo: «Te quiero… pero no es lo mismo» [La Parroquia Del Humor]  ≈  «Te quiero... pero no es lo mismo, en Huertas»
