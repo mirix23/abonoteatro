@@ -1,10 +1,10 @@
-Actualizado: 2026-12-27T18:38:15.915086+00:00
+Actualizado: 2026-12-27T19:30:26.163329+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 2. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
@@ -31,7 +31,7 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (23)
+COINCIDENCIAS APROXIMADAS (24)
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
@@ -49,6 +49,7 @@ Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa u
 Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parece, en La Latina»
 Atrápalo: «Te lo digo con cariño» [La Bruja Canalla]  ≈  «Te lo digo con cariño, en La Latina»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
+Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
 Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdini»
@@ -56,7 +57,7 @@ Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor e
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 Fever: «La Magia Existe – Alexander Main» [Teatro Escondido Gran Vía]  ≈  «La Magia Existe»
 
-EVENTOS SIN NOTA (270)
+EVENTOS SIN NOTA (271)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -188,6 +189,7 @@ MARIDO DE ALQUILER [Espacio Gran Vía]
 MI ÚLTIMA NOCHE CON SARA MONTIEL [Teatro Serrano]
 Madame Blablasky [Off Latina]
 Maestrissimo - Yllana [Gran Teatro Caixabank Príncipe Pío]
+Magia A Lo Loco [Teatro Escondido Gran Vía]
 Magia De Cerca…Muy De Cerca [Sala Houdini]
 Magia en La Bruja Canalla [La Bruja Canalla]
 Magicomedia [Collage Burlesque]
@@ -328,5 +330,6 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (2)
+El Rey De Trebol - Magia De Cerca [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 SIN PREJUICIO [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras

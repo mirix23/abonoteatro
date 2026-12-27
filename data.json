@@ -1323,68 +1323,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla": {
-   "days": [],
-   "href": "https://www.abonoteatro.com/programacion#el-encuestador-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/019f18f5-2079-736c-b34a-badd5c754e3e",
-   "title": "EL ENCUESTADOR",
-   "text": "EL ENCUESTADOR La Butaca Amarilla Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-07-30",
-   "end": "2026-12-27",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f18f4-790a-70ed-a3bd-d3c3a5fed90f%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-27T15:59:29.076604+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 8,
-    "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 8,
-     "url": "https://www.atrapalo.com/entradas/el-encuestador_e4949579/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-10",
-    "2027-01-14",
-    "2027-01-21",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque",
-   "url": "https://www.abonoteatro.com/evento/01a15381-1aed-7051-8504-7639c5c446a4",
-   "title": "FIN DE IMPRO",
-   "text": "FIN DE IMPRO Collage Burlesque Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-22",
-   "end": "2027-01-28",
-   "venue": "Collage Burlesque",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a183da-73ad-7147-884e-440840bef6c4%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#una-noche-con-federico-teatro-de-las-aguas": {
    "days": [
     "2026-12-29",
@@ -1859,6 +1797,38 @@
      "url": "https://www.atrapalo.com/entradas/miente-mas-que-pinocho_e4957325/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-10",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque",
+   "url": "https://www.abonoteatro.com/evento/01a15381-1aed-7051-8504-7639c5c446a4",
+   "title": "FIN DE IMPRO",
+   "text": "FIN DE IMPRO Collage Burlesque Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-22",
+   "end": "2027-01-28",
+   "venue": "Collage Burlesque",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a183da-73ad-7147-884e-440840bef6c4%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
    "days": [
@@ -4831,6 +4801,28 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#super-duper-la-bruja-canalla": {
+   "days": [
+    "2027-01-13",
+    "2027-01-22"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#super-duper-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a11196-6064-72c0-9c97-2ed591b63545",
+   "title": "Super Duper",
+   "text": "Super Duper La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-11",
+   "end": "2027-01-22",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11196-0579-721b-84ae-8051755e7b3d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#huertas-comedy-show-la-parroquia-del-humor": {
    "days": [
     "2027-01-02",
@@ -5887,6 +5879,29 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-la-bruja-canalla": {
+   "days": [
+    "2027-01-07",
+    "2027-01-10",
+    "2027-01-23"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c842-fe3a-71d9-8040-20ed8bedf524",
+   "title": "Tampoco es para tanto",
+   "text": "Tampoco es para tanto La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-23",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c842-6b0b-7077-9b19-76e7f6c6ea95%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#juanete-delto-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2027-01-06"
@@ -5905,6 +5920,28 @@
    "venue": "Platea Teatro Rivas-Vaciamadrid (Nueva dirección)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019efe4e-85e0-7168-823f-6ac7a49fb9b1%252Fraw&w=384&q=75",
    "first_seen": "2026-12-23T09:38:37.667334+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla": {
+   "days": [
+    "2027-01-17",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c8fc-fe8c-71b5-b274-22f6c0e9cb8b",
+   "title": "La vida me importa un huevo",
+   "text": "La vida me importa un huevo La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-02",
+   "end": "2027-01-30",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8fc-8efb-7296-b3b1-29642b271af7%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
   },
@@ -5972,29 +6009,6 @@
    "end": "2027-01-22",
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a182b8-414e-72bc-8043-1767e7bdc707%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-la-bruja-canalla": {
-   "days": [
-    "2027-01-07",
-    "2027-01-10",
-    "2027-01-23"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tampoco-es-para-tanto-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c842-fe3a-71d9-8040-20ed8bedf524",
-   "title": "Tampoco es para tanto",
-   "text": "Tampoco es para tanto La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-23",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c842-6b0b-7077-9b19-76e7f6c6ea95%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -6808,28 +6822,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#super-duper-la-bruja-canalla": {
-   "days": [
-    "2027-01-13",
-    "2027-01-22"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#super-duper-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a11196-6064-72c0-9c97-2ed591b63545",
-   "title": "Super Duper",
-   "text": "Super Duper La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-11",
-   "end": "2027-01-22",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11196-0579-721b-84ae-8051755e7b3d%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#surfeando-marrones-parada-42": {
    "days": [
     "2027-01-13",
@@ -7323,28 +7315,6 @@
    "end": "2027-01-17",
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2405f-a7e6-70e5-a35a-0a75abf5b46b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla": {
-   "days": [
-    "2027-01-17",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-vida-me-importa-un-huevo-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c8fc-fe8c-71b5-b274-22f6c0e9cb8b",
-   "title": "La vida me importa un huevo",
-   "text": "La vida me importa un huevo La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-02",
-   "end": "2027-01-30",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c8fc-8efb-7296-b3b1-29642b271af7%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8343,6 +8313,37 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#el-rey-de-trebol-magia-de-cerca-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-b0d0-706a-b8f7-4eeb0f600d2f",
+   "title": "El Rey De Trebol - Magia De Cerca",
+   "text": "El Rey De Trebol - Magia De Cerca Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-03-22",
+   "end": "2026-12-29",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed654-8436-712e-873c-b73b6769a3c5%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-27T19:30:26.163329+00:00",
+   "rating": {
+    "score": 10.0,
+    "count": 213,
+    "url": "https://feverup.com/m/184221"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 10,
+     "count": 213,
+     "url": "https://feverup.com/m/184221",
+     "approx": true
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
    "days": [
     "2026-12-28",
@@ -8597,6 +8598,25 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-4759-7005-9343-be298282a388",
+   "title": "Magia A Lo Loco",
+   "text": "Magia A Lo Loco Teatro Escondido Gran Vía Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2025-10-18",
+   "end": "2027-03-07",
+   "venue": "Teatro Escondido Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f038e-b9cf-715a-a099-1e7e61821325%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-27T19:30:26.163329+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#ardo-en-magia-la-bruja-canalla": {
    "days": [
@@ -20184,5 +20204,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-27T18:38:15.915086+00:00"
+ "atra_list_try": "2026-12-27T19:30:26.163329+00:00"
 }
