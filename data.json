@@ -3444,27 +3444,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria": {
-   "days": [
-    "2026-12-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria",
-   "url": "https://www.abonoteatro.com/evento/01a1e4ca-1f00-72fd-b0e7-30385c15f678",
-   "title": "Cabaret Infernal",
-   "text": "Cabaret Infernal Sala La Imaginaria Circo / Cabaret",
-   "category": "Circo / Cabaret",
-   "categories": [
-    "Circo / Cabaret"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-20",
-   "end": "2026-12-27",
-   "venue": "Sala La Imaginaria",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1e4c8-f134-711e-aafe-656c0193e5de%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
    "days": [
     "2026-12-30",
@@ -4227,177 +4206,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-27",
-    "2027-01-09",
-    "2027-01-16"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/01a11573-16c1-711f-805a-0dce051c99e5",
-   "title": "3 patas pa un banco",
-   "text": "3 patas pa un banco La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-17",
-   "end": "2027-01-16",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11572-bb8d-7009-ace4-4b17d6cb7431%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 3.0,
-    "count": 3,
-    "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 3.0,
-     "count": 3,
-     "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/",
-     "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
-   "title": "Los Monólogos De Huertas",
-   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-27",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 9,
-    "url": "https://feverup.com/m/362313"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8,
-     "count": 9,
-     "url": "https://feverup.com/m/362313",
-     "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c3af-5556-709f-bfb7-434820874db4",
-   "title": "Monólogos en La Bruja Canalla",
-   "text": "Monólogos en La Bruja Canalla La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2027-01-31",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
-   "days": [
-    "2026-12-27",
-    "2027-01-04",
-    "2027-01-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a158ff-880d-705a-aa70-d54eaff57b08",
-   "title": "Valiente Hijo",
-   "text": "Valiente Hijo La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-25",
-   "end": "2027-01-29",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a158fe-dc1d-700b-85ed-af1051d0c750%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#bingo-risa-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2026-12-27",
@@ -4732,64 +4540,58 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
+  "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla": {
    "days": [
     "2026-12-27",
     "2026-12-28",
+    "2026-12-29",
     "2026-12-30",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
+    "2027-01-05",
     "2027-01-07",
     "2027-01-08",
     "2027-01-09",
     "2027-01-10",
     "2027-01-11",
+    "2027-01-12",
     "2027-01-13",
     "2027-01-14",
     "2027-01-15",
     "2027-01-16",
     "2027-01-17",
     "2027-01-18",
+    "2027-01-19",
     "2027-01-20",
     "2027-01-21",
     "2027-01-22",
     "2027-01-23",
     "2027-01-24",
     "2027-01-25",
+    "2027-01-26",
     "2027-01-27",
     "2027-01-28",
     "2027-01-29",
     "2027-01-30",
     "2027-01-31"
    ],
-   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
-   "title": "Huertas Comedy Open Mic",
-   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
+   "href": "https://www.abonoteatro.com/programacion#monologos-en-la-bruja-canalla-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c3af-5556-709f-bfb7-434820874db4",
+   "title": "Monólogos en La Bruja Canalla",
+   "text": "Monólogos en La Bruja Canalla La Bruja Canalla Monólogo",
    "category": "Monólogo",
    "categories": [
     "Monólogo"
    ],
    "province": "Madrid",
-   "start": "2025-06-02",
+   "start": "2026-09-25",
    "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#un-argentino-en-madrid-la-otra-movida": {
    "days": [
@@ -4847,6 +4649,66 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
+   "title": "Los Monólogos De Huertas",
+   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-27",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 9,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8,
+     "count": 9,
+     "url": "https://feverup.com/m/362313",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#zanahoria-la-parroquia-del-humor": {
    "days": [
@@ -4950,6 +4812,65 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
+   "title": "Huertas Comedy Open Mic",
+   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-02",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via": {
    "days": [
@@ -6067,6 +5988,29 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla": {
+   "days": [
+    "2026-12-27",
+    "2027-01-04",
+    "2027-01-29"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#valiente-hijo-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a158ff-880d-705a-aa70-d54eaff57b08",
+   "title": "Valiente Hijo",
+   "text": "Valiente Hijo La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-25",
+   "end": "2027-01-29",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a158fe-dc1d-700b-85ed-af1051d0c750%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#juanete-delto-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2027-01-06"
@@ -6476,6 +6420,41 @@
      "score": 8.0,
      "count": 8,
      "url": "https://www.atrapalo.com/entradas/buitrago-en-platea_e4903340/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-27",
+    "2027-01-09",
+    "2027-01-16"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/01a11573-16c1-711f-805a-0dce051c99e5",
+   "title": "3 patas pa un banco",
+   "text": "3 patas pa un banco La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-17",
+   "end": "2027-01-16",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a11572-bb8d-7009-ace4-4b17d6cb7431%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/3-patas-pa-un-banco-en-huertas_e4955781/",
+     "approx": true
     }
    ]
   },
@@ -8274,32 +8253,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
-   "days": [
-    "2026-12-27",
-    "2027-01-14",
-    "2027-01-21",
-    "2027-01-23",
-    "2027-01-28",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla",
-   "url": "https://www.abonoteatro.com/evento/01a264a3-072d-7072-a6ce-abb0b6998f3c",
-   "title": "Disfruta: Magia mental",
-   "text": "Disfruta: Magia mental La Butaca Amarilla Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-12",
-   "end": "2027-01-30",
-   "venue": "La Butaca Amarilla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a264a2-8c56-735f-880a-4035ca7ac0f9%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini": {
    "days": [
     "2026-12-27",
@@ -8331,41 +8284,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.8,
-    "count": 2118,
-    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 9.8,
-     "count": 2118,
-     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini": {
    "days": [
@@ -8419,6 +8337,75 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.8,
+    "count": 2118,
+    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 9.8,
+     "count": 2118,
+     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
+   "days": [
+    "2027-01-04",
+    "2027-01-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-dcd8-72ab-b743-8c9da7192923",
+   "title": "Jaque A Lo Imposible",
+   "text": "Jaque A Lo Imposible Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2021-11-25",
+   "end": "2027-01-07",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed658-b480-7237-b9d3-c76cdaf02484%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 70,
+    "url": "https://feverup.com/m/182701"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 70,
+     "url": "https://feverup.com/m/182701",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
    "days": [
@@ -8629,40 +8616,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
-   "days": [
-    "2027-01-04",
-    "2027-01-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-dcd8-72ab-b743-8c9da7192923",
-   "title": "Jaque A Lo Imposible",
-   "text": "Jaque A Lo Imposible Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2021-11-25",
-   "end": "2027-01-07",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed658-b480-7237-b9d3-c76cdaf02484%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 70,
-    "url": "https://feverup.com/m/182701"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 70,
-     "url": "https://feverup.com/m/182701",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#madame-blablasky-off-latina": {
    "days": [
     "2027-01-08",
@@ -8867,6 +8820,32 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0c7-cf1b-706a-be66-a03ca9dce520%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla": {
+   "days": [
+    "2026-12-27",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-23",
+    "2027-01-28",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#disfruta-magia-mental-la-butaca-amarilla",
+   "url": "https://www.abonoteatro.com/evento/01a264a3-072d-7072-a6ce-abb0b6998f3c",
+   "title": "Disfruta: Magia mental",
+   "text": "Disfruta: Magia mental La Butaca Amarilla Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-12",
+   "end": "2027-01-30",
+   "venue": "La Butaca Amarilla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a264a2-8c56-735f-880a-4035ca7ac0f9%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
