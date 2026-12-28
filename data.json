@@ -1530,54 +1530,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
-   "days": [
-    "2026-12-30",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
-   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
-   "title": "CÓMICOS CENSURADOS",
-   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "Collage Burlesque",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.0,
-    "count": 6,
-    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 6.0,
-     "count": 6,
-     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#la-leyenda-del-unicornio-teatro-jana": {
    "days": [
     "2026-12-30",
@@ -1688,6 +1640,54 @@
    "first_seen": "2026-12-26T14:26:50.996790+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
+   "days": [
+    "2026-12-30",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
+   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
+   "title": "CÓMICOS CENSURADOS",
+   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "Collage Burlesque",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 6.0,
+     "count": 6,
+     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
    "days": [
@@ -4099,40 +4099,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-la-navidad-teatro-escondido-gran-via": {
-   "days": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-la-navidad-teatro-escondido-gran-via",
-   "url": "https://www.abonoteatro.com/evento/01a1eef6-6ce0-72c5-b8b3-975428de334f",
-   "title": "Chap Magic - La magia de la navidad",
-   "text": "Chap Magic - La magia de la navidad Teatro Escondido Gran Vía Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia",
-    "Infantil / Familiar"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-21",
-   "end": "2027-01-02",
-   "venue": "Teatro Escondido Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1eef6-682f-7345-8177-81c1a0cc6c4c%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-24T17:34:32.404565+00:00",
-   "rating": {
-    "score": 4.0,
-    "count": 4,
-    "url": "https://www.atrapalo.com/entradas/chap-magic-la-magia-de-la-navidad_e4955854/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 4.0,
-     "count": 4,
-     "url": "https://www.atrapalo.com/entradas/chap-magic-la-magia-de-la-navidad_e4955854/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#chuly-fermagic-magia-para-todos-teatro-escondido-gran-via": {
    "days": [
@@ -8807,39 +8773,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
-   "days": [
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
-   "title": "Alucinante",
-   "text": "Alucinante Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-01-07",
-   "end": "2026-12-30",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.8,
-    "count": 2122,
-    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 9.8,
-     "count": 2122,
-     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
    "days": [],
    "href": "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini",
@@ -9003,6 +8936,39 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
+   "days": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#alucinante-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-e02b-7189-abfc-d7f9c4fbaca7",
+   "title": "Alucinante",
+   "text": "Alucinante Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-01-07",
+   "end": "2026-12-30",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06678-6d94-716a-b69a-b662d9710847%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.8,
+    "count": 2122,
+    "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 9.8,
+     "count": 2122,
+     "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#joe-monty-magia-y-humor-muy-de-cerca-sala-houdini": {
    "days": [
@@ -10783,63 +10749,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a1d760-3aac-73c2-918b-07d6408fbb23",
-   "title": "La Bola Negra",
-   "text": "La Bola Negra Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-16",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d760-3a95-7088-9d61-0f315306badf%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.0,
-    "count": 26416,
-    "url": "https://www.imdb.com/title/tt35511966/"
-   },
-   "ratings": [
-    {
-     "source": "IMDb",
-     "score": 8.0,
-     "count": 26416,
-     "url": "https://www.imdb.com/title/tt35511966/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
-   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
-   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "venue": "Mk2 Palacio De Hielo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#el-gato-con-sombrero-mk2-palacio-de-hielo": {
    "days": [
     "2026-12-29",
@@ -10950,6 +10859,63 @@
    "end": "2026-12-30",
    "venue": "Mk2 Palacio De Hielo",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-2dcd-73d4-a087-47dc9e9ad440%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-bola-negra-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a1d760-3aac-73c2-918b-07d6408fbb23",
+   "title": "La Bola Negra",
+   "text": "La Bola Negra Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-16",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1d760-3a95-7088-9d61-0f315306badf%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.0,
+    "count": 26416,
+    "url": "https://www.imdb.com/title/tt35511966/"
+   },
+   "ratings": [
+    {
+     "source": "IMDb",
+     "score": 8.0,
+     "count": 26416,
+     "url": "https://www.imdb.com/title/tt35511966/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-juegos-del-hambre-amanecer-en-la-cosecha-mk2-palacio-de-hielo",
+   "url": "https://www.abonoteatro.com/evento/01a298ed-3c95-70bc-bca8-a0fe15152fa2",
+   "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+   "text": "Los Juegos Del Hambre: Amanecer En La Cosecha Mk2 Palacio De Hielo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-21",
+   "end": "2026-12-30",
+   "venue": "Mk2 Palacio De Hielo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a298ed-3c7c-71ea-8982-04b7cbc8d392%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
