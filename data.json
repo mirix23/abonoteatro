@@ -1146,7 +1146,7 @@
    ],
    "province": "Madrid",
    "start": "2027-02-01",
-   "end": "2027-02-15",
+   "end": "2027-03-29",
    "venue": "Teatro Arlequín Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a23273-0f03-7318-9d62-060fb75ef7f4%252Fraw&w=384&q=75",
    "first_seen": "2026-12-28T10:46:17.796863+00:00",
@@ -1716,28 +1716,6 @@
    "end": "2027-01-20",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1ef64-56c5-729e-bf0d-78a476ebdf5a%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
-   "days": [
-    "2027-01-02",
-    "2027-01-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
-   "title": "Protocolo",
-   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-03-07",
-   "end": "2027-01-30",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -2495,7 +2473,7 @@
    ],
    "province": "Madrid",
    "start": "2024-06-16",
-   "end": "2027-01-23",
+   "end": "2027-01-09",
    "venue": "Sojo Laboratorio Teatral",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed40c-157a-7360-ae1c-d0eceaafddb7%252Fraw&w=384&q=75",
    "first_seen": "2026-12-28T11:41:29.046574+00:00",
@@ -2963,6 +2941,28 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas": {
+   "days": [
+    "2027-01-02",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#protocolo-teatro-de-las-aguas",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-5cd6-7016-a830-cf0ebc14fe17",
+   "title": "Protocolo",
+   "text": "Protocolo Teatro De Las Aguas Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-03-07",
+   "end": "2027-01-30",
+   "venue": "Teatro De Las Aguas",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01e82-42b3-734b-8b4c-b30ac2a4017c%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#palabra-alada-sala-de-teatro-bululu2120": {
    "days": [
     "2027-01-30"
@@ -3170,38 +3170,6 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#yo-queria-homenaje-a-cristian-castro-espacio-gran-via": {
-   "days": [
-    "2026-12-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#yo-queria-homenaje-a-cristian-castro-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-a596-7202-8ac0-1d0b9c4936f7",
-   "title": "Yo Quería. Homenaje A Cristian Castro",
-   "text": "Yo Quería. Homenaje A Cristian Castro Espacio Gran Vía Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-06-03",
-   "end": "2026-12-28",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5dc-cefc-73ce-be43-82abe6a06435%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-28T14:50:16.346714+00:00",
-   "rating": {
-    "score": 3.0,
-    "count": 3,
-    "url": "https://www.atrapalo.com/entradas/yo-queria-homenaje-a-cristian-castro_e4948660/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 3.0,
-     "count": 3,
-     "url": "https://www.atrapalo.com/entradas/yo-queria-homenaje-a-cristian-castro_e4948660/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
    "days": [
@@ -8738,27 +8706,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
-   "days": [
-    "2026-12-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-19d3-72c1-b723-8db5308e005e",
-   "title": "Manuel Alcalde - Close Fiction (un show de magia de cerca)",
-   "text": "Manuel Alcalde - Close Fiction (un show de magia de cerca) Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2023-07-01",
-   "end": "2026-12-28",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e10-710e-716b-a862-8ab08543f4b0%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
    "days": [
     "2026-12-28",
@@ -10336,45 +10283,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-18",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-25",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
-   "title": "En Toledo: Cinesur Luz Del Tajo",
-   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
-   "category": "Cine",
-   "categories": [
-    "Cine"
-   ],
-   "province": "Toledo",
-   "start": "2019-04-22",
-   "end": "2027-02-25",
-   "venue": "Centro Comercial Luz Del Tajo",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#en-fuengirola-mk2-cinesur-miramar-mk2-cinesur-miramar-fuengirola": {
    "days": [
     "2026-12-29",
@@ -10447,6 +10355,45 @@
    "end": "2027-02-25",
    "venue": "Mk2 Cinesur El Ingenio",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed79a-5d5d-7122-a123-4ee258a234dc%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-18",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
+   "title": "En Toledo: Cinesur Luz Del Tajo",
+   "text": "En Toledo: Cinesur Luz Del Tajo Centro Comercial Luz Del Tajo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "Toledo",
+   "start": "2019-04-22",
+   "end": "2027-02-25",
+   "venue": "Centro Comercial Luz Del Tajo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed6f3-bd25-7011-bf89-b280fd45a57b%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
