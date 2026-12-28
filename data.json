@@ -39,6 +39,7 @@
   "https://www.abonoteatro.com/programacion#bingo-la-noche-de-nicole-axel-hotel-madrid",
   "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway",
   "https://www.abonoteatro.com/programacion#bingo-risa-platea-teatro-rivas-vaciamadrid-nueva-direccion",
+  "https://www.abonoteatro.com/programacion#buenazo-bleco-club",
   "https://www.abonoteatro.com/programacion#buitrago-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion",
   "https://www.abonoteatro.com/programacion#caballo-azul-sala-de-teatro-bululu2120",
   "https://www.abonoteatro.com/programacion#cabaret-infernal-sala-la-imaginaria",
@@ -62,6 +63,7 @@
   "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul",
   "https://www.abonoteatro.com/programacion#clasicos-disney-concierto-sala-galileo-galilei",
   "https://www.abonoteatro.com/programacion#comedia-a-las-6-la-parroquia-del-humor",
+  "https://www.abonoteatro.com/programacion#comedia-en-chamberi-bleco-club",
   "https://www.abonoteatro.com/programacion#comedia-en-madriz-la-terraza-de-madriz",
   "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
   "https://www.abonoteatro.com/programacion#como-manejar-la-ansiedad-adios-ansiedad-hola-calma-centro-de-bienestar-vidaes",
@@ -253,6 +255,7 @@
   "https://www.abonoteatro.com/programacion#magilocuras-3-0-sala-houdini",
   "https://www.abonoteatro.com/programacion#mago-kreston-platea-teatro-rivas-vaciamadrid-nueva-direccion",
   "https://www.abonoteatro.com/programacion#malasana-comedy-show-la-parroquia-del-humor",
+  "https://www.abonoteatro.com/programacion#mama-ya-no-paga-el-alquiler-bleco-club",
   "https://www.abonoteatro.com/programacion#mama-ya-no-paga-el-alquiler-en-parroquia-del-humor-la-parroquia-del-humor",
   "https://www.abonoteatro.com/programacion#mama-ya-no-paga-el-alquiler-la-terraza-de-madriz",
   "https://www.abonoteatro.com/programacion#manu-el-gamba-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion",
@@ -318,6 +321,7 @@
   "https://www.abonoteatro.com/programacion#palabra-alada-sala-de-teatro-bululu2120",
   "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida",
   "https://www.abonoteatro.com/programacion#paradiso-la-parroquia-del-humor",
+  "https://www.abonoteatro.com/programacion#paseo-meditacion-madrid-rio-metro-marques-de-vadillo",
   "https://www.abonoteatro.com/programacion#patricia-donn-a-cuerda-y-tacon-gran-teatro-pavon",
   "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon",
   "https://www.abonoteatro.com/programacion#piensa-en-wilbur-teatro-serrano",
@@ -572,7 +576,8 @@
   "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano": {
    "days": [
     "2027-01-02",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano",
    "url": "https://www.abonoteatro.com/evento/019ed40d-01b2-7113-a0bb-978530526e55",
@@ -642,7 +647,8 @@
     "2027-01-17",
     "2027-01-24",
     "2027-01-31",
-    "2027-02-01"
+    "2027-02-01",
+    "2027-02-07"
    ],
    "href": "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon",
    "url": "https://www.abonoteatro.com/evento/019f89bf-694c-7060-9b07-2a9eaea935c0",
@@ -673,16 +679,38 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#hola-raffaella-teatro-arlequin-gran-via": {
+   "days": [
+    "2027-01-03"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#hola-raffaella-teatro-arlequin-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-5af4-720c-b818-2d85e303259d",
+   "title": "Hola Raffaella",
+   "text": "Hola Raffaella Teatro Arlequín Gran Vía Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2025-04-17",
+   "end": "2027-01-03",
+   "venue": "Teatro Arlequín Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eef1f-3ada-7107-aff7-1ab6d58127fd%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T12:47:39.219292+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#101-dalmatas-gran-teatro-caixabank-principe-pio": {
    "days": [
-    "2027-01-03",
     "2027-01-06",
     "2027-01-08",
     "2027-01-10",
     "2027-01-17",
     "2027-01-22",
     "2027-01-24",
-    "2027-01-29"
+    "2027-01-29",
+    "2027-02-07",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#101-dalmatas-gran-teatro-caixabank-principe-pio",
    "url": "https://www.abonoteatro.com/evento/019ed40e-cea4-71ab-8dd8-da4d392a2678",
@@ -712,27 +740,6 @@
      "approx": true
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#hola-raffaella-teatro-arlequin-gran-via": {
-   "days": [
-    "2027-01-03"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#hola-raffaella-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-5af4-720c-b818-2d85e303259d",
-   "title": "Hola Raffaella",
-   "text": "Hola Raffaella Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2025-04-17",
-   "end": "2027-01-03",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eef1f-3ada-7107-aff7-1ab6d58127fd%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-28T12:47:39.219292+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#el-ultimo-ensayo-de-lisistrata-teatro-serrano": {
    "days": [
@@ -769,7 +776,10 @@
     "2027-01-24",
     "2027-01-29",
     "2027-01-30",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#we-will-rock-you-el-musical-gran-teatro-caixabank-principe-pio",
    "url": "https://www.abonoteatro.com/evento/019ed40c-cde2-7297-8dcd-b93bab1a9284",
@@ -808,7 +818,8 @@
   },
   "https://www.abonoteatro.com/programacion#la-regenta-teatro-serrano": {
    "days": [
-    "2027-01-09"
+    "2027-01-09",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#la-regenta-teatro-serrano",
    "url": "https://www.abonoteatro.com/evento/019ed40e-17c6-715f-8e0c-1a6d53988f66",
@@ -870,7 +881,8 @@
   "https://www.abonoteatro.com/programacion#whitney-houston-hologram-tour-gran-teatro-caixabank-principe-pio": {
    "days": [
     "2027-01-10",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#whitney-houston-hologram-tour-gran-teatro-caixabank-principe-pio",
    "url": "https://www.abonoteatro.com/evento/019ed40b-c1d0-7367-aff3-d77240e4c3ab",
@@ -1105,7 +1117,8 @@
   },
   "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via": {
    "days": [
-    "2027-01-25"
+    "2027-01-25",
+    "2027-02-08"
    ],
    "href": "https://www.abonoteatro.com/programacion#semen-teatro-arlequin-gran-via",
    "url": "https://www.abonoteatro.com/evento/019ed40d-c44e-717e-96f3-3d8e3dcc475d",
@@ -1126,7 +1139,8 @@
   },
   "https://www.abonoteatro.com/programacion#villanas-teatro-arlequin-gran-via": {
    "days": [
-    "2027-01-26"
+    "2027-01-26",
+    "2027-02-09"
    ],
    "href": "https://www.abonoteatro.com/programacion#villanas-teatro-arlequin-gran-via",
    "url": "https://www.abonoteatro.com/evento/019f8475-a1c6-7318-9deb-30769718b415",
@@ -1201,7 +1215,8 @@
   },
   "https://www.abonoteatro.com/programacion#el-imitador-gran-teatro-pavon": {
    "days": [
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-09"
    ],
    "href": "https://www.abonoteatro.com/programacion#el-imitador-gran-teatro-pavon",
    "url": "https://www.abonoteatro.com/evento/019ed40d-dff3-72b4-a2e7-5a78238e6607",
@@ -1221,7 +1236,9 @@
    "ratings": []
   },
   "https://www.abonoteatro.com/programacion#the-royal-gag-orchestra-yllana-gran-teatro-caixabank-principe-pio": {
-   "days": [],
+   "days": [
+    "2027-02-08"
+   ],
    "href": "https://www.abonoteatro.com/programacion#the-royal-gag-orchestra-yllana-gran-teatro-caixabank-principe-pio",
    "url": "https://www.abonoteatro.com/evento/019f6f71-53e8-707d-a834-cf694aebebbf",
    "title": "THE ROYAL GAG ORCHESTRA – YLLANA",
@@ -1258,7 +1275,9 @@
    ]
   },
   "https://www.abonoteatro.com/programacion#magallanes-elcano-teatro-serrano": {
-   "days": [],
+   "days": [
+    "2027-02-12"
+   ],
    "href": "https://www.abonoteatro.com/programacion#magallanes-elcano-teatro-serrano",
    "url": "https://www.abonoteatro.com/evento/01a090c5-2e66-7082-8bec-afac79bffcd3",
    "title": "MAGALLANES ELCANO",
@@ -1473,6 +1492,44 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
+   "days": [
+    "2026-12-29",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019fff79-10ed-71b6-bfc0-aaad87db3c5e",
+   "title": "DESQUICIADAS",
+   "text": "DESQUICIADAS Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-15",
+   "end": "2027-03-30",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff78-7efd-7288-b0b2-453130d7c275%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 3.0,
+    "count": 3,
+    "url": "https://www.atrapalo.com/entradas/desquiciadas_e4952192/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 3.0,
+     "count": 3,
+     "url": "https://www.atrapalo.com/entradas/desquiciadas_e4952192/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#la-leyenda-del-unicornio-teatro-jana": {
    "days": [
     "2026-12-30",
@@ -1503,7 +1560,8 @@
     "2027-01-13",
     "2027-01-20",
     "2027-01-27",
-    "2027-02-03"
+    "2027-02-03",
+    "2027-02-10"
    ],
    "href": "https://www.abonoteatro.com/programacion#rompe-bodas-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019fff9d-a35c-71c1-bd47-8f73462f6462",
@@ -1535,7 +1593,8 @@
   },
   "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
    "days": [
-    "2026-12-30"
+    "2026-12-30",
+    "2027-02-10"
    ],
    "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019febf0-e203-7282-af6b-32d478797490",
@@ -1743,7 +1802,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#y-si-funciona-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019f190c-e620-737d-bfd7-2c2fb24ac690",
@@ -1780,7 +1840,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#las-gayshas-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40d-9319-71d0-b6fb-50290d460518",
@@ -1826,7 +1887,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#quien-teme-al-lobo-feroz-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40e-29dc-73f5-9e6f-390342f2352b",
@@ -1872,7 +1934,8 @@
     "2027-01-10",
     "2027-01-17",
     "2027-01-24",
-    "2027-01-31"
+    "2027-01-31",
+    "2027-02-07"
    ],
    "href": "https://www.abonoteatro.com/programacion#loca-yo-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019fff51-717d-71e9-832b-88f8a72c1866",
@@ -1937,7 +2000,8 @@
     "2027-01-10",
     "2027-01-17",
     "2027-01-24",
-    "2027-01-31"
+    "2027-01-31",
+    "2027-02-07"
    ],
    "href": "https://www.abonoteatro.com/programacion#no-mires-atras-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019febed-aec7-7251-88f0-77e8f7d2e9b5",
@@ -1987,7 +2051,8 @@
     "2027-01-10",
     "2027-01-17",
     "2027-01-24",
-    "2027-01-31"
+    "2027-01-31",
+    "2027-02-07"
    ],
    "href": "https://www.abonoteatro.com/programacion#no-dispares-que-te-cuento-off-latina",
    "url": "https://www.abonoteatro.com/evento/019fa801-cc7d-710b-884f-a187ed28db40",
@@ -2049,42 +2114,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway": {
-   "days": [
-    "2027-01-05",
-    "2027-01-12",
-    "2027-01-19",
-    "2027-01-26",
-    "2027-02-02"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#desquiciadas-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019fff79-10ed-71b6-bfc0-aaad87db3c5e",
-   "title": "DESQUICIADAS",
-   "text": "DESQUICIADAS Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-15",
-   "end": "2027-03-30",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fff78-7efd-7288-b0b2-453130d7c275%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 3.0,
-    "count": 3,
-    "url": "https://www.atrapalo.com/entradas/desquiciadas_e4952192/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 3.0,
-     "count": 3,
-     "url": "https://www.atrapalo.com/entradas/desquiciadas_e4952192/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#lorca-en-la-habana-teatro-de-las-aguas": {
    "days": [
     "2027-01-05",
@@ -2138,7 +2167,8 @@
     "2027-01-14",
     "2027-01-21",
     "2027-01-28",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-11"
    ],
    "href": "https://www.abonoteatro.com/programacion#se-busca-compi-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019fff6b-71ee-70bf-9d33-68f15689e0b0",
@@ -2198,7 +2228,8 @@
     "2027-01-14",
     "2027-01-21",
     "2027-01-28",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-11"
    ],
    "href": "https://www.abonoteatro.com/programacion#otra-ola-distopica-off-latina",
    "url": "https://www.abonoteatro.com/evento/01a25518-e8d0-73c8-95c6-90cd34409091",
@@ -2349,7 +2380,8 @@
     "2027-01-15",
     "2027-01-22",
     "2027-01-29",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#la-tarotista-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40e-236e-7211-9890-c099a974c57c",
@@ -2412,7 +2444,8 @@
     "2027-01-27",
     "2027-01-29",
     "2027-02-03",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#toc-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019fd69d-7fd4-707f-ba8c-0d6f6d30293a",
@@ -2437,7 +2470,8 @@
     "2027-01-15",
     "2027-01-22",
     "2027-01-29",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#las-kellys-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40e-06fd-7341-b04e-f4aeefe26e92",
@@ -2485,7 +2519,8 @@
     "2027-01-15",
     "2027-01-22",
     "2027-01-29",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#ya-veras-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40d-3a88-71b7-b261-115999767b6b",
@@ -2685,7 +2720,8 @@
    "days": [
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#el-crimen-de-la-oficina-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019f19e0-fc29-7346-b97c-6bf9f979d379",
@@ -2935,7 +2971,8 @@
   "https://www.abonoteatro.com/programacion#ellas-espacio-broadway": {
    "days": [
     "2027-01-28",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-11"
    ],
    "href": "https://www.abonoteatro.com/programacion#ellas-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019fff90-3337-7188-a9f7-c7cd2fea4524",
@@ -3148,7 +3185,9 @@
    "ratings": []
   },
   "https://www.abonoteatro.com/programacion#pablo-navarro-the-brass-band-gran-teatro-caixabank-principe-pio": {
-   "days": [],
+   "days": [
+    "2027-02-10"
+   ],
    "href": "https://www.abonoteatro.com/programacion#pablo-navarro-the-brass-band-gran-teatro-caixabank-principe-pio",
    "url": "https://www.abonoteatro.com/evento/019ed40c-4221-733a-8c78-e018c35ca64a",
    "title": "Pablo Navarro & The Brass Band",
@@ -3217,7 +3256,6 @@
   },
   "https://www.abonoteatro.com/programacion#tablao-flamenco-vallekas-flamenka-taberna-flamenca-el-cortijo": {
    "days": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30"
    ],
@@ -3391,7 +3429,8 @@
     "2027-01-12",
     "2027-01-19",
     "2027-01-26",
-    "2027-02-02"
+    "2027-02-02",
+    "2027-02-09"
    ],
    "href": "https://www.abonoteatro.com/programacion#bingo-musical-dalpao-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019f19cd-c5f6-736a-8173-53e4cf2646b8",
@@ -3494,7 +3533,8 @@
     "2027-01-15",
     "2027-01-22",
     "2027-01-29",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#a-todo-ritmo-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019ed40c-4401-706e-be42-7f55accf58df",
@@ -3717,7 +3757,9 @@
    ]
   },
   "https://www.abonoteatro.com/programacion#the-all-night-long-big-band-sala-galileo-galilei": {
-   "days": [],
+   "days": [
+    "2027-02-08"
+   ],
    "href": "https://www.abonoteatro.com/programacion#the-all-night-long-big-band-sala-galileo-galilei",
    "url": "https://www.abonoteatro.com/evento/01a29dd2-9e84-71bc-942d-b6a51666daab",
    "title": "THE ALL NIGHT LONG BIG BAND",
@@ -3778,7 +3820,8 @@
     "2027-01-24",
     "2027-01-29",
     "2027-01-31",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-07"
    ],
    "href": "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul",
    "url": "https://www.abonoteatro.com/evento/01a1a0a1-c232-724d-94a0-23a9cc5af85d",
@@ -3825,7 +3868,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#noche-de-conos-espacio-broadway",
    "url": "https://www.abonoteatro.com/evento/019ed40c-2e9e-7159-b662-e14d3d514377",
@@ -3876,20 +3920,8 @@
    "venue": "Axel Hotel Madrid",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5e6-1165-72b2-bb10-a155b7d9fb42%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.2,
-    "count": 17,
-    "url": "https://feverup.com/m/631965"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.2,
-     "count": 17,
-     "url": "https://feverup.com/m/631965",
-     "approx": true
-    }
-   ]
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#vespera-cabaret-erotico-axel-hotel-madrid": {
    "days": [
@@ -3998,8 +4030,8 @@
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5f8-42ba-732d-9293-f6553c2cdabe%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": {
-    "score": 8.1,
-    "count": 24,
+    "score": 6.0,
+    "count": 6,
     "url": "https://www.atrapalo.com/entradas/bingo-la-noche-de-nicole_e4930270/"
    },
    "ratings": [
@@ -4008,12 +4040,6 @@
      "score": 6.0,
      "count": 6,
      "url": "https://www.atrapalo.com/entradas/bingo-la-noche-de-nicole_e4930270/"
-    },
-    {
-     "source": "Fever",
-     "score": 8.8,
-     "count": 18,
-     "url": "https://feverup.com/m/631964"
     }
    ]
   },
@@ -4166,7 +4192,8 @@
    "days": [
     "2027-01-02",
     "2027-01-05",
-    "2027-01-23"
+    "2027-01-23",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#patricia-donn-a-cuerda-y-tacon-gran-teatro-pavon",
    "url": "https://www.abonoteatro.com/evento/019f6b52-2c58-7049-b0e7-f73c1bffcea6",
@@ -4614,41 +4641,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via": {
-   "days": [
-    "2026-12-28",
-    "2027-01-04",
-    "2027-01-11",
-    "2027-01-18"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-03f5-71e8-b3db-e0668b3ba19f",
-   "title": "P*Tos Lunes",
-   "text": "P*Tos Lunes Espacio Gran Vía Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-05-04",
-   "end": "2027-01-18",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed620-f9fd-7308-8c39-453c790feba5%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 12,
-    "url": "https://feverup.com/m/637082"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 12,
-     "url": "https://feverup.com/m/637082"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
    "days": [
     "2026-12-28",
@@ -4751,61 +4743,6 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#la-pocima-de-la-risa-la-bruja-canalla": {
-   "days": [
-    "2026-12-29",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-07",
-    "2027-01-09",
-    "2027-01-11",
-    "2027-01-12",
-    "2027-01-13",
-    "2027-01-16",
-    "2027-01-18",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#la-pocima-de-la-risa-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0d3bd-37c2-7166-b262-690e8ba7e70b",
-   "title": "La Pócima de la Risa",
-   "text": "La Pócima de la Risa La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-17",
-   "end": "2027-01-27",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0d3bc-adeb-7342-9ead-59b8274367e5%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-bruja-canalla": {
-   "days": [
-    "2026-12-29",
-    "2027-01-08",
-    "2027-01-15",
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c901-33c4-7061-8f1b-745887fb6ccf",
-   "title": "Sin secuelas aparentes",
-   "text": "Sin secuelas aparentes La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-04",
-   "end": "2027-01-27",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c900-f99e-7326-bc66-5f28d5481ab6%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -5173,6 +5110,36 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c85c-055e-72b2-8c3c-fe298df5480f%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#la-pocima-de-la-risa-la-bruja-canalla": {
+   "days": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-07",
+    "2027-01-09",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-16",
+    "2027-01-18",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#la-pocima-de-la-risa-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0d3bd-37c2-7166-b262-690e8ba7e70b",
+   "title": "La Pócima de la Risa",
+   "text": "La Pócima de la Risa La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-17",
+   "end": "2027-01-27",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0d3bc-adeb-7342-9ead-59b8274367e5%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -6149,6 +6116,40 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via": {
+   "days": [
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#p-tos-lunes-espacio-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-03f5-71e8-b3db-e0668b3ba19f",
+   "title": "P*Tos Lunes",
+   "text": "P*Tos Lunes Espacio Gran Vía Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-05-04",
+   "end": "2027-01-18",
+   "venue": "Espacio Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed620-f9fd-7308-8c39-453c790feba5%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 12,
+    "url": "https://feverup.com/m/637082"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 12,
+     "url": "https://feverup.com/m/637082"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#jorge-el-mullallo-en-platea-platea-teatro-rivas-vaciamadrid-nueva-direccion": {
    "days": [
     "2027-01-05"
@@ -6726,6 +6727,29 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-bruja-canalla": {
+   "days": [
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-27"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#sin-secuelas-aparentes-la-bruja-canalla",
+   "url": "https://www.abonoteatro.com/evento/01a0c901-33c4-7061-8f1b-745887fb6ccf",
+   "title": "Sin secuelas aparentes",
+   "text": "Sin secuelas aparentes La Bruja Canalla Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-04",
+   "end": "2027-01-27",
+   "venue": "La Bruja Canalla",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c900-f99e-7326-bc66-5f28d5481ab6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#soltero-y-entero-teatro-de-las-aguas": {
    "days": [
     "2027-01-08",
@@ -6862,6 +6886,54 @@
      "url": "https://www.atrapalo.com/entradas/buitrago-en-platea_e4903340/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#comedia-en-chamberi-bleco-club": {
+   "days": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#comedia-en-chamberi-bleco-club",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-64a2-70af-a552-c36af7119b20",
+   "title": "Comedia En Chamberí",
+   "text": "Comedia En Chamberí Bleco Club Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-04-11",
+   "end": "2027-01-30",
+   "venue": "Bleco Club",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9dc-c71e-729b-a36e-8ee782504ae6%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T18:40:04.733222+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#mama-ya-no-paga-el-alquiler-bleco-club": {
+   "days": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#mama-ya-no-paga-el-alquiler-bleco-club",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-3224-7210-8eb7-888989d8a978",
+   "title": "Mamá Ya No Paga El Alquiler",
+   "text": "Mamá Ya No Paga El Alquiler Bleco Club Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-04-11",
+   "end": "2027-01-30",
+   "venue": "Bleco Club",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f08cd-7c41-7365-93e7-93089cee6627%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T18:40:04.733222+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#3-patas-pa-un-banco-la-parroquia-del-humor": {
    "days": [
@@ -7016,6 +7088,30 @@
    "venue": "La Otra Movida",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a06670-813b-7069-a4e2-34a4a6d2e41d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#buenazo-bleco-club": {
+   "days": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#buenazo-bleco-club",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-1012-7086-8577-56843a95de67",
+   "title": "Buenazo",
+   "text": "Buenazo Bleco Club Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-04-11",
+   "end": "2027-01-30",
+   "venue": "Bleco Club",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed9c3-bd3e-70f6-9fff-1ab830e100a7%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T18:40:04.733222+00:00",
    "rating": null,
    "ratings": []
   },
@@ -8629,7 +8725,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#magia-humor-y-lo-que-surja-sala-houdini",
    "url": "https://www.abonoteatro.com/evento/019ed40b-e3d0-71a0-beee-4e705cea69d1",
@@ -8666,7 +8763,9 @@
     "2027-01-20",
     "2027-01-27",
     "2027-02-03",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-10",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#si-no-lo-veo-no-lo-creo-sala-houdini",
    "url": "https://www.abonoteatro.com/evento/019ed40e-7c59-721b-a2ee-f11a4c9cc00f",
@@ -8727,7 +8826,11 @@
     "2027-01-30",
     "2027-01-31",
     "2027-02-03",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-10",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#magilocuras-3-0-sala-houdini",
    "url": "https://www.abonoteatro.com/evento/019ed40c-a590-70da-b165-0d7b0d92d440",
@@ -8905,7 +9008,8 @@
     "2027-01-15",
     "2027-01-22",
     "2027-01-29",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#diabluras-por-david-asecas-sala-houdini",
    "url": "https://www.abonoteatro.com/evento/019ed40e-17bb-724e-8cfb-1e9249650826",
@@ -8966,7 +9070,8 @@
     "2027-01-15",
     "2027-01-22",
     "2027-01-29",
-    "2027-02-05"
+    "2027-02-05",
+    "2027-02-12"
    ],
    "href": "https://www.abonoteatro.com/programacion#joe-monty-magia-y-humor-muy-de-cerca-sala-houdini",
    "url": "https://www.abonoteatro.com/evento/019ed40d-c83c-70a4-9b34-2c0ef3c33013",
@@ -8993,7 +9098,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#con-monty-y-a-lo-loco-sala-houdini",
    "url": "https://www.abonoteatro.com/evento/019ed40c-8004-70a3-90ad-98d27f25dda6",
@@ -9040,7 +9146,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#visto-y-no-visto-magia-con-alvaro-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40e-551d-7056-834f-f8fb6ea9ddeb",
@@ -9100,7 +9207,8 @@
     "2027-01-10",
     "2027-01-17",
     "2027-01-24",
-    "2027-01-31"
+    "2027-01-31",
+    "2027-02-07"
    ],
    "href": "https://www.abonoteatro.com/programacion#magia-a-lo-loco-teatro-escondido-gran-via",
    "url": "https://www.abonoteatro.com/evento/019ed40e-4759-7005-9343-be298282a388",
@@ -9232,7 +9340,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#laberinto-de-ilusion-off-latina",
    "url": "https://www.abonoteatro.com/evento/01a03d1d-19d1-738a-bbe2-31dc6b3395c9",
@@ -9256,7 +9365,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#fugaz-por-javier-luxor-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40b-f395-71da-aacf-7f179d0307b6",
@@ -9292,7 +9402,8 @@
     "2027-01-09",
     "2027-01-16",
     "2027-01-23",
-    "2027-01-30"
+    "2027-01-30",
+    "2027-02-06"
    ],
    "href": "https://www.abonoteatro.com/programacion#imposible-javier-luxor-off-latina",
    "url": "https://www.abonoteatro.com/evento/019ed40b-f33b-7320-a7fd-fdd92d712f38",
@@ -9328,7 +9439,8 @@
     "2027-01-10",
     "2027-01-17",
     "2027-01-24",
-    "2027-01-31"
+    "2027-01-31",
+    "2027-02-07"
    ],
    "href": "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini",
    "url": "https://www.abonoteatro.com/evento/019ed40e-1b58-71f4-ac6b-dbb5a9155263",
@@ -10226,8 +10338,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#paseo-meditacion-madrid-rio-metro-marques-de-vadillo": {
+   "days": [
+    "2027-02-06"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#paseo-meditacion-madrid-rio-metro-marques-de-vadillo",
+   "url": "https://www.abonoteatro.com/evento/01a2bdbe-194d-727e-8e64-40cb097d6555",
+   "title": "Paseo + Meditación Madrid Rio",
+   "text": "Paseo + Meditación Madrid Rio Metro Marqués De Vadillo Visitas Guiadas / Talleres",
+   "category": "Visitas Guiadas / Talleres",
+   "categories": [
+    "Visitas Guiadas / Talleres"
+   ],
+   "province": "Madrid",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "venue": "Metro Marqués De Vadillo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2bdbd-6fd6-706d-8d37-44db9977bcce%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T18:40:04.733222+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#ruta-de-senderismo-interpretativo-valle-de-cuelgamuros-plaza-ayuntamiento-de-peguerinos": {
-   "days": [],
+   "days": [
+    "2027-02-06"
+   ],
    "href": "https://www.abonoteatro.com/programacion#ruta-de-senderismo-interpretativo-valle-de-cuelgamuros-plaza-ayuntamiento-de-peguerinos",
    "url": "https://www.abonoteatro.com/evento/019ed40d-674a-7394-b421-23e620b11ac8",
    "title": "Ruta De Senderismo Interpretativo: Valle De Cuelgamuros",
@@ -10246,7 +10381,9 @@
    "ratings": []
   },
   "https://www.abonoteatro.com/programacion#astrologia-y-los-4-elementos-centro-de-bienestar-vidaes": {
-   "days": [],
+   "days": [
+    "2027-02-06"
+   ],
    "href": "https://www.abonoteatro.com/programacion#astrologia-y-los-4-elementos-centro-de-bienestar-vidaes",
    "url": "https://www.abonoteatro.com/evento/019ed40d-af5f-712c-a56e-d3c6d3ead740",
    "title": "Astrología Y Los 4 Elementos",
@@ -10265,7 +10402,9 @@
    "ratings": []
   },
   "https://www.abonoteatro.com/programacion#astrologia-aplicada-centro-de-bienestar-vidaes": {
-   "days": [],
+   "days": [
+    "2027-02-06"
+   ],
    "href": "https://www.abonoteatro.com/programacion#astrologia-aplicada-centro-de-bienestar-vidaes",
    "url": "https://www.abonoteatro.com/evento/019ed40e-51bb-72d0-aae4-9faf25201d47",
    "title": "Astrología Aplicada",
@@ -10439,7 +10578,11 @@
     "2027-02-01",
     "2027-02-02",
     "2027-02-03",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11"
    ],
    "href": "https://www.abonoteatro.com/programacion#en-fuengirola-mk2-cinesur-miramar-mk2-cinesur-miramar-fuengirola",
    "url": "https://www.abonoteatro.com/evento/019ed40e-6460-7071-8024-42781b2100b4",
@@ -10481,7 +10624,11 @@
     "2027-02-01",
     "2027-02-02",
     "2027-02-03",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11"
    ],
    "href": "https://www.abonoteatro.com/programacion#en-velez-malaga-mk2-cinesur-el-ingenio-mk2-cinesur-el-ingenio",
    "url": "https://www.abonoteatro.com/evento/019ed40c-8295-719d-8d58-806974a4ca54",
@@ -10523,7 +10670,11 @@
     "2027-02-01",
     "2027-02-02",
     "2027-02-03",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11"
    ],
    "href": "https://www.abonoteatro.com/programacion#en-toledo-cinesur-luz-del-tajo-centro-comercial-luz-del-tajo",
    "url": "https://www.abonoteatro.com/evento/019ed40b-a907-7250-956f-023f4c7395d0",
@@ -10559,7 +10710,10 @@
     "2027-01-28",
     "2027-02-01",
     "2027-02-03",
-    "2027-02-04"
+    "2027-02-04",
+    "2027-02-08",
+    "2027-02-10",
+    "2027-02-11"
    ],
    "href": "https://www.abonoteatro.com/programacion#mk2-cine-paz-mk2-cine-paz",
    "url": "https://www.abonoteatro.com/evento/019ed40e-cb02-73d3-8bd7-826b7805642a",
@@ -10898,7 +11052,7 @@
   {
    "title": "La madre que me parió",
    "score": 8.9,
-   "count": 2506,
+   "count": 2507,
    "url": "https://www.atrapalo.com/entradas/la-madre-que-me-pario_e4917324/",
    "n": "madre que me pario"
   },
@@ -10926,7 +11080,7 @@
   {
    "title": "Primera cita - 5ª Temporada",
    "score": 9.2,
-   "count": 2028,
+   "count": 2029,
    "url": "https://www.atrapalo.com/entradas/primera-cita-5-temporada_e4877817/",
    "n": "primera cita 5a"
   },
@@ -10954,14 +11108,14 @@
   {
    "title": "Corta el Cable Rojo, en Madrid",
    "score": 9.6,
-   "count": 11418,
+   "count": 11419,
    "url": "https://www.atrapalo.com/entradas/corta-el-cable-rojo-en-madrid_e4951266/",
    "n": "corta cable rojo"
   },
   {
    "title": "La función que sale mal",
    "score": 8.7,
-   "count": 2299,
+   "count": 2300,
    "url": "https://www.atrapalo.com/entradas/la-funcion-que-sale-mal_e4894786/",
    "n": "funcion que sale mal"
   },
@@ -11009,8 +11163,8 @@
   },
   {
    "title": "Un Dios Salvaje",
-   "score": 7.9,
-   "count": 243,
+   "score": 8,
+   "count": 244,
    "url": "https://www.atrapalo.com/entradas/un-dios-salvaje_e4943359/",
    "n": "dios salvaje"
   },
@@ -11141,7 +11295,7 @@
    "n": "club comedia soho monologos plaza espana"
   }
  ],
- "atrapalo_at": "2026-12-28T17:39:36.514529+00:00",
+ "atrapalo_at": "2026-12-28T18:40:04.733222+00:00",
  "tm": {
   "101-dalmatas": {
    "score": null,
@@ -12396,51 +12550,26 @@
    "count": 0,
    "url": "https://teatromadrid.com/espectaculo/su-consultorio-su-confidente-su-amiga",
    "at": "2026-12-28T16:43:01.739207+00:00"
+  },
+  "comedia-en-chamberi": {
+   "score": null,
+   "count": 0,
+   "url": "https://teatromadrid.com/espectaculo/comedia-en-chamberi",
+   "at": "2026-12-28T18:40:04.733222+00:00"
   }
  },
  "event_tpl": "https://www.abonoteatro.com/evento/{id}",
  "days": {
-  "019ed40e-03f5-71e8-b3db-e0668b3ba19f": [
-   "2026-12-28",
-   "2027-01-04",
-   "2027-01-11",
-   "2027-01-18"
-  ],
   "019ed40b-aeda-736f-8b44-7d4fb4e00e95": [
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
    "2027-01-02"
   ],
-  "01a0c852-6ed0-72fe-9bf8-697cbc38e33d": [
+  "01a17c91-e28f-7129-8963-6fbb1e74ba1f": [
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30",
-   "2027-01-03",
-   "2027-01-04",
-   "2027-01-07",
-   "2027-01-10",
-   "2027-01-11",
-   "2027-01-12",
-   "2027-01-13",
-   "2027-01-14",
-   "2027-01-17",
-   "2027-01-18",
-   "2027-01-19",
-   "2027-01-20",
-   "2027-01-21",
-   "2027-01-24",
-   "2027-01-25",
-   "2027-01-26",
-   "2027-01-27",
-   "2027-01-28",
-   "2027-01-31"
-  ],
-  "019ed40b-dcd8-72ab-b743-8c9da7192923": [
-   "2026-12-28",
-   "2026-12-29",
-   "2027-01-04",
-   "2027-01-07"
+   "2026-12-30"
   ],
   "019ed40e-acdd-7004-a2b7-a784ed8cef89": [
    "2026-12-28",
@@ -12471,49 +12600,39 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "019ed40e-a039-7102-a30b-9692ad235e07": [
-   "2026-12-28",
-   "2026-12-29",
-   "2026-12-30"
-  ],
-  "019ed40c-a297-7293-906b-6df6b7108097": [
-   "2026-12-28",
-   "2026-12-30",
-   "2027-01-02",
-   "2027-01-03",
-   "2027-01-04",
-   "2027-01-07",
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-10",
-   "2027-01-11",
-   "2027-01-13",
-   "2027-01-14",
-   "2027-01-15",
-   "2027-01-16",
-   "2027-01-17",
-   "2027-01-18",
-   "2027-01-20",
-   "2027-01-21",
-   "2027-01-22",
-   "2027-01-23",
-   "2027-01-24",
-   "2027-01-25",
-   "2027-01-27",
-   "2027-01-28",
-   "2027-01-29",
-   "2027-01-30",
-   "2027-01-31"
-  ],
-  "019ed40b-dedc-709c-9288-b8708f96a6c7": [
-   "2026-12-28",
-   "2027-01-01",
-   "2027-01-07"
-  ],
   "01a1d760-3aac-73c2-918b-07d6408fbb23": [
    "2026-12-28",
    "2026-12-29",
    "2026-12-30"
+  ],
+  "01a298ed-3c95-70bc-bca8-a0fe15152fa2": [
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30"
+  ],
+  "01a0c852-6ed0-72fe-9bf8-697cbc38e33d": [
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2027-01-03",
+   "2027-01-04",
+   "2027-01-07",
+   "2027-01-10",
+   "2027-01-11",
+   "2027-01-12",
+   "2027-01-13",
+   "2027-01-14",
+   "2027-01-17",
+   "2027-01-18",
+   "2027-01-19",
+   "2027-01-20",
+   "2027-01-21",
+   "2027-01-24",
+   "2027-01-25",
+   "2027-01-26",
+   "2027-01-27",
+   "2027-01-28",
+   "2027-01-31"
   ],
   "01a0c3af-5556-709f-bfb7-434820874db4": [
    "2026-12-28",
@@ -12550,66 +12669,88 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "01a298ed-3c95-70bc-bca8-a0fe15152fa2": [
+  "019ed40b-dedc-709c-9288-b8708f96a6c7": [
+   "2026-12-28",
+   "2027-01-01",
+   "2027-01-07"
+  ],
+  "019ed40b-dcd8-72ab-b743-8c9da7192923": [
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
-  ],
-  "01a17c91-e28f-7129-8963-6fbb1e74ba1f": [
-   "2026-12-28",
-   "2026-12-29",
-   "2026-12-30"
-  ],
-  "019ed40c-8295-719d-8d58-806974a4ca54": [
-   "2026-12-29",
-   "2026-12-30",
-   "2026-12-31",
    "2027-01-04",
-   "2027-01-05",
-   "2027-01-07",
-   "2027-01-11",
-   "2027-01-12",
-   "2027-01-13",
-   "2027-01-14",
-   "2027-01-18",
-   "2027-01-19",
-   "2027-01-20",
-   "2027-01-21",
-   "2027-01-25",
-   "2027-01-26",
-   "2027-01-27",
-   "2027-01-28",
-   "2027-02-01",
-   "2027-02-02",
-   "2027-02-03",
-   "2027-02-04"
+   "2027-01-07"
   ],
-  "019f225a-d683-723c-acfd-ad81d511253d": [
-   "2026-12-29",
+  "019ed40c-a297-7293-906b-6df6b7108097": [
+   "2026-12-28",
    "2026-12-30",
    "2027-01-02",
    "2027-01-03",
    "2027-01-04",
-   "2027-01-05",
-   "2027-01-06",
    "2027-01-07",
    "2027-01-08",
    "2027-01-09",
-   "2027-01-10"
-  ],
-  "01a0c901-33c4-7061-8f1b-745887fb6ccf": [
-   "2026-12-29",
-   "2027-01-08",
+   "2027-01-10",
+   "2027-01-11",
+   "2027-01-13",
+   "2027-01-14",
    "2027-01-15",
-   "2027-01-27"
+   "2027-01-16",
+   "2027-01-17",
+   "2027-01-18",
+   "2027-01-20",
+   "2027-01-21",
+   "2027-01-22",
+   "2027-01-23",
+   "2027-01-24",
+   "2027-01-25",
+   "2027-01-27",
+   "2027-01-28",
+   "2027-01-29",
+   "2027-01-30",
+   "2027-01-31"
   ],
-  "019ed40c-b0d0-706a-b8f7-4eeb0f600d2f": [
-   "2026-12-29"
+  "019ed40b-e02b-7189-abfc-d7f9c4fbaca7": [
+   "2026-12-29",
+   "2026-12-30"
+  ],
+  "01a1d760-2d87-723a-9732-68edabf6df42": [
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31"
   ],
   "01a298ed-4e4a-71eb-af63-1261110d7f1e": [
    "2026-12-29",
    "2026-12-30",
    "2026-12-31"
+  ],
+  "019ed40e-a039-7102-a30b-9692ad235e07": [
+   "2026-12-29",
+   "2026-12-30"
+  ],
+  "01a2bcc5-3b2c-71d0-a6ec-7e817456f14d": [
+   "2026-12-29",
+   "2026-12-30",
+   "2027-01-04",
+   "2027-01-05",
+   "2027-01-06",
+   "2027-01-07",
+   "2027-01-08"
+  ],
+  "019ed40b-9da0-704a-8903-b297ea344979": [
+   "2026-12-29",
+   "2026-12-30"
+  ],
+  "019ed40e-17bb-724e-8cfb-1e9249650826": [
+   "2026-12-29",
+   "2027-01-01",
+   "2027-01-02",
+   "2027-01-05",
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29",
+   "2027-02-05",
+   "2027-02-12"
   ],
   "01a23757-d4df-7000-8ecd-2f123281197c": [
    "2026-12-29",
@@ -12641,35 +12782,14 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "01a0d3bd-37c2-7166-b262-690e8ba7e70b": [
-   "2026-12-29",
-   "2027-01-02",
-   "2027-01-03",
-   "2027-01-07",
-   "2027-01-09",
-   "2027-01-11",
-   "2027-01-12",
-   "2027-01-13",
-   "2027-01-16",
-   "2027-01-18",
-   "2027-01-27"
+  "019ed40c-b0d0-706a-b8f7-4eeb0f600d2f": [
+   "2026-12-29"
   ],
-  "019ed40d-3014-72f6-bcc4-f584785a2164": [
+  "01a298ed-2ddb-70ef-abc9-deb802d25552": [
    "2026-12-29",
-   "2026-12-30",
-   "2026-12-31"
+   "2026-12-30"
   ],
-  "019ed40c-de34-7383-ae8d-4fe5fddb6d35": [
-   "2026-12-29",
-   "2026-12-30",
-   "2026-12-31"
-  ],
-  "019ed40b-ece2-703a-bb34-880e770a69a0": [
-   "2026-12-29",
-   "2026-12-30",
-   "2027-01-06"
-  ],
-  "01a1d760-2d87-723a-9732-68edabf6df42": [
+  "01a1fb6c-b46d-727d-9722-a1fff4fbfc9a": [
    "2026-12-29",
    "2026-12-30",
    "2026-12-31"
@@ -12689,24 +12809,10 @@
    "2027-01-09",
    "2027-01-10"
   ],
-  "019ed40b-9da0-704a-8903-b297ea344979": [
+  "01a298ed-29d3-720e-8ff3-34502c047230": [
    "2026-12-29",
-   "2026-12-30"
-  ],
-  "019ed40e-17bb-724e-8cfb-1e9249650826": [
-   "2026-12-29",
-   "2027-01-01",
-   "2027-01-02",
-   "2027-01-05",
-   "2027-01-08",
-   "2027-01-15",
-   "2027-01-22",
-   "2027-01-29",
-   "2027-02-05"
-  ],
-  "019ed40b-e02b-7189-abfc-d7f9c4fbaca7": [
-   "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "019ed40e-6460-7071-8024-42781b2100b4": [
    "2026-12-29",
@@ -12730,7 +12836,16 @@
    "2027-02-01",
    "2027-02-02",
    "2027-02-03",
-   "2027-02-04"
+   "2027-02-04",
+   "2027-02-08",
+   "2027-02-09",
+   "2027-02-10",
+   "2027-02-11"
+  ],
+  "019ed40c-de34-7383-ae8d-4fe5fddb6d35": [
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31"
   ],
   "019ed40b-a907-7250-956f-023f4c7395d0": [
    "2026-12-29",
@@ -12754,72 +12869,110 @@
    "2027-02-01",
    "2027-02-02",
    "2027-02-03",
-   "2027-02-04"
+   "2027-02-04",
+   "2027-02-08",
+   "2027-02-09",
+   "2027-02-10",
+   "2027-02-11"
   ],
-  "01a298ed-29d3-720e-8ff3-34502c047230": [
+  "019ed40c-8295-719d-8d58-806974a4ca54": [
    "2026-12-29",
    "2026-12-30",
-   "2026-12-31"
-  ],
-  "01a2bcc5-3b2c-71d0-a6ec-7e817456f14d": [
-   "2026-12-29",
-   "2026-12-30",
+   "2026-12-31",
    "2027-01-04",
    "2027-01-05",
-   "2027-01-06",
    "2027-01-07",
-   "2027-01-08"
-  ],
-  "01a1fb6c-b46d-727d-9722-a1fff4fbfc9a": [
-   "2026-12-29",
-   "2026-12-30",
-   "2026-12-31"
+   "2027-01-11",
+   "2027-01-12",
+   "2027-01-13",
+   "2027-01-14",
+   "2027-01-18",
+   "2027-01-19",
+   "2027-01-20",
+   "2027-01-21",
+   "2027-01-25",
+   "2027-01-26",
+   "2027-01-27",
+   "2027-01-28",
+   "2027-02-01",
+   "2027-02-02",
+   "2027-02-03",
+   "2027-02-04",
+   "2027-02-08",
+   "2027-02-09",
+   "2027-02-10",
+   "2027-02-11"
   ],
   "019ed40e-566a-7278-bd5a-72fc8241e820": [
    "2026-12-29",
    "2027-01-03",
    "2027-01-08"
   ],
-  "01a298ed-2ddb-70ef-abc9-deb802d25552": [
+  "019f225a-d683-723c-acfd-ad81d511253d": [
    "2026-12-29",
-   "2026-12-30"
-  ],
-  "019ed40c-ad08-718d-8e8c-a938b6a1eb1d": [
-   "2026-12-30"
-  ],
-  "019ed40e-cb02-73d3-8bd7-826b7805642a": [
    "2026-12-30",
-   "2026-12-31",
+   "2027-01-02",
+   "2027-01-03",
    "2027-01-04",
+   "2027-01-05",
+   "2027-01-06",
    "2027-01-07",
-   "2027-01-11",
-   "2027-01-13",
-   "2027-01-14",
-   "2027-01-18",
-   "2027-01-20",
-   "2027-01-21",
-   "2027-01-25",
-   "2027-01-27",
-   "2027-01-28",
-   "2027-02-01",
-   "2027-02-03",
-   "2027-02-04"
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-10"
+  ],
+  "019fff79-10ed-71b6-bfc0-aaad87db3c5e": [
+   "2026-12-29",
+   "2027-01-05",
+   "2027-01-12",
+   "2027-01-19",
+   "2027-01-26",
+   "2027-02-02",
+   "2027-02-09"
+  ],
+  "019ed40b-ece2-703a-bb34-880e770a69a0": [
+   "2026-12-29",
+   "2026-12-30",
+   "2027-01-06"
+  ],
+  "019ed40d-3014-72f6-bcc4-f584785a2164": [
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31"
   ],
   "01a0c848-a556-7019-b0cc-69e970302fac": [
    "2026-12-30"
   ],
-  "019fff9d-a35c-71c1-bd47-8f73462f6462": [
+  "01a260db-487d-72af-8d93-b1ccc854ff24": [
    "2026-12-30",
-   "2027-01-13",
-   "2027-01-20",
-   "2027-01-27",
-   "2027-02-03"
+   "2027-01-02",
+   "2027-01-03"
   ],
-  "019ed40e-10bb-7098-bd2d-4d948758f0c1": [
+  "01a2a237-fa26-739b-b535-912e7fae0457": [
+   "2026-12-30"
+  ],
+  "019ed40e-a618-71f5-86c1-6465892feade": [
    "2026-12-30",
+   "2027-01-02",
+   "2027-01-03",
+   "2027-01-07",
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-10",
    "2027-01-13",
+   "2027-01-14",
+   "2027-01-15",
+   "2027-01-17",
    "2027-01-20",
-   "2027-01-27"
+   "2027-01-21",
+   "2027-01-22",
+   "2027-01-23",
+   "2027-01-24",
+   "2027-01-27",
+   "2027-01-28",
+   "2027-01-29",
+   "2027-01-30",
+   "2027-01-31"
   ],
   "01a0cf31-12ce-714d-9776-12b70bdfaff8": [
    "2026-12-30",
@@ -12838,6 +12991,26 @@
    "2027-01-24",
    "2027-01-30",
    "2027-01-31"
+  ],
+  "01a181e0-141b-7392-8576-a5115d19e6e7": [
+   "2026-12-30",
+   "2027-01-01",
+   "2027-01-02",
+   "2027-01-03",
+   "2027-01-04",
+   "2027-01-06",
+   "2027-01-07",
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-10"
+  ],
+  "019fff9d-a35c-71c1-bd47-8f73462f6462": [
+   "2026-12-30",
+   "2027-01-13",
+   "2027-01-20",
+   "2027-01-27",
+   "2027-02-03",
+   "2027-02-10"
   ],
   "019ed40c-2f54-7226-b00c-74eb9258ab1f": [
    "2026-12-30",
@@ -12863,46 +13036,30 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "01a208e4-8079-7294-bd59-6fc7816e755b": [
+  "019febf0-e203-7282-af6b-32d478797490": [
    "2026-12-30",
-   "2027-01-06",
-   "2027-01-13",
-   "2027-01-20"
+   "2027-02-10"
   ],
-  "019ed40e-a618-71f5-86c1-6465892feade": [
+  "019ed40e-cb02-73d3-8bd7-826b7805642a": [
    "2026-12-30",
-   "2027-01-02",
-   "2027-01-03",
+   "2026-12-31",
+   "2027-01-04",
    "2027-01-07",
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-10",
+   "2027-01-11",
    "2027-01-13",
    "2027-01-14",
-   "2027-01-15",
-   "2027-01-17",
+   "2027-01-18",
    "2027-01-20",
    "2027-01-21",
-   "2027-01-22",
-   "2027-01-23",
-   "2027-01-24",
+   "2027-01-25",
    "2027-01-27",
    "2027-01-28",
-   "2027-01-29",
-   "2027-01-30",
-   "2027-01-31"
-  ],
-  "01a181e0-141b-7392-8576-a5115d19e6e7": [
-   "2026-12-30",
-   "2027-01-01",
-   "2027-01-02",
-   "2027-01-03",
-   "2027-01-04",
-   "2027-01-06",
-   "2027-01-07",
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-10"
+   "2027-02-01",
+   "2027-02-03",
+   "2027-02-04",
+   "2027-02-08",
+   "2027-02-10",
+   "2027-02-11"
   ],
   "01a05865-6c89-71f2-bb0b-c86b1bc37057": [
    "2026-12-30",
@@ -12915,24 +13072,28 @@
   "01a27a39-a78a-731f-be2b-60f3c2fead78": [
    "2026-12-30"
   ],
-  "019ed40b-b1c1-713d-84fe-caef6075778a": [
-   "2026-12-30"
+  "01a208e4-8079-7294-bd59-6fc7816e755b": [
+   "2026-12-30",
+   "2027-01-06",
+   "2027-01-13",
+   "2027-01-20"
   ],
-  "019febf0-e203-7282-af6b-32d478797490": [
-   "2026-12-30"
+  "019ed40e-10bb-7098-bd2d-4d948758f0c1": [
+   "2026-12-30",
+   "2027-01-13",
+   "2027-01-20",
+   "2027-01-27"
   ],
   "01a1c585-26e2-70a0-88cc-d20609447244": [
    "2026-12-30"
   ],
-  "01a2a237-fa26-739b-b535-912e7fae0457": [
+  "01a29d3c-9686-72a2-b40c-4adb77313ed8": [
    "2026-12-30"
   ],
-  "01a260db-487d-72af-8d93-b1ccc854ff24": [
-   "2026-12-30",
-   "2027-01-02",
-   "2027-01-03"
+  "019ed40c-ad08-718d-8e8c-a938b6a1eb1d": [
+   "2026-12-30"
   ],
-  "01a29d3c-9686-72a2-b40c-4adb77313ed8": [
+  "019ed40b-b1c1-713d-84fe-caef6075778a": [
    "2026-12-30"
   ],
   "01a1c9ff-b954-71c4-ad1d-422c12bc6880": [
@@ -12950,7 +13111,8 @@
    "2027-01-24",
    "2027-01-29",
    "2027-01-31",
-   "2027-02-05"
+   "2027-02-05",
+   "2027-02-07"
   ],
   "01a15381-1aed-7051-8504-7639c5c446a4": [
    "2027-01-01",
@@ -12964,14 +13126,6 @@
    "2027-01-21",
    "2027-01-28"
   ],
-  "01a11196-6064-72c0-9c97-2ed591b63545": [
-   "2027-01-01",
-   "2027-01-13",
-   "2027-01-22"
-  ],
-  "01a13602-3427-707a-a47a-8cf4c9801a7e": [
-   "2027-01-01"
-  ],
   "019ed40d-c83c-70a4-9b34-2c0ef3c33013": [
    "2027-01-01",
    "2027-01-02",
@@ -12980,7 +13134,8 @@
    "2027-01-15",
    "2027-01-22",
    "2027-01-29",
-   "2027-02-05"
+   "2027-02-05",
+   "2027-02-12"
   ],
   "019ed40d-8608-737b-bb50-cdaa7cd66c64": [
    "2027-01-01",
@@ -13006,119 +13161,69 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "019ed40c-6e1d-73d7-9278-97b7196a3200": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-20",
+  "01a11196-6064-72c0-9c97-2ed591b63545": [
+   "2027-01-01",
+   "2027-01-13",
    "2027-01-22"
+  ],
+  "01a13602-3427-707a-a47a-8cf4c9801a7e": [
+   "2027-01-01"
+  ],
+  "019ed40d-d38f-7101-8fd4-04fa5c9f1b04": [
+   "2027-01-02",
+   "2027-01-21"
+  ],
+  "019ed40d-6c87-73d2-846e-913a324840bb": [
+   "2027-01-02",
+   "2027-01-08",
+   "2027-01-16",
+   "2027-01-25"
   ],
   "019ed40d-6d2a-71a7-a141-58742dc75662": [
    "2027-01-02",
    "2027-01-09"
-  ],
-  "01a181c9-0c0a-725a-9adc-3f63f33686ca": [
-   "2027-01-02",
-   "2027-01-20"
-  ],
-  "019ed40c-5ab1-7269-bd35-5302b23a4a21": [
-   "2027-01-02"
-  ],
-  "019ed40c-2e9e-7159-b662-e14d3d514377": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019eef86-c472-73b8-9e41-6a512276f13e": [
-   "2027-01-02",
-   "2027-01-03"
-  ],
-  "01a2bd57-a60e-7276-b508-f344efb64ca3": [
-   "2027-01-02"
   ],
   "019ed40e-29dc-73f5-9e6f-390342f2352b": [
    "2027-01-02",
    "2027-01-09",
    "2027-01-16",
    "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40d-d38f-7101-8fd4-04fa5c9f1b04": [
-   "2027-01-02",
-   "2027-01-21"
-  ],
-  "019ed40e-10cd-70fb-9d46-65d890e03a28": [
-   "2027-01-02",
-   "2027-01-17"
-  ],
-  "019ed40d-9319-71d0-b6fb-50290d460518": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "01a0c8fa-b0a5-721a-90b8-a6c902a2c880": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-14",
-   "2027-01-16",
-   "2027-01-19"
-  ],
-  "019ed40e-551d-7056-834f-f8fb6ea9ddeb": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40c-38b5-72ce-a874-0bf719ece151": [
-   "2027-01-02",
-   "2027-01-03",
-   "2027-01-09",
-   "2027-01-10",
-   "2027-01-16",
-   "2027-01-17",
-   "2027-01-23",
-   "2027-01-24",
    "2027-01-30",
-   "2027-01-31"
-  ],
-  "019ed40c-2b18-7063-9f99-2f82cdbb7160": [
-   "2027-01-02",
-   "2027-01-08",
-   "2027-01-24"
-  ],
-  "01a0c85c-6cd4-72d0-8dd7-28002608edeb": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-10",
-   "2027-01-16",
-   "2027-01-17",
-   "2027-01-23",
-   "2027-01-24",
-   "2027-01-30",
-   "2027-01-31"
+   "2027-02-06"
   ],
   "019ed40e-315a-73f5-9368-4fa658e662e6": [
    "2027-01-02",
    "2027-01-16",
    "2027-01-29"
   ],
-  "019ed40c-8a56-711e-9874-e1a4228db596": [
+  "019ed40c-4fd4-7266-9b89-992c018284f2": [
+   "2027-01-02",
+   "2027-01-17"
+  ],
+  "019ed40e-476d-7261-8872-95e749bd36c2": [
+   "2027-01-02",
+   "2027-01-08",
+   "2027-01-16"
+  ],
+  "019ed40b-e88e-71f9-8239-80fac0a9ae0c": [
+   "2027-01-02",
+   "2027-01-30"
+  ],
+  "019ed40c-2b18-7063-9f99-2f82cdbb7160": [
+   "2027-01-02",
+   "2027-01-08",
+   "2027-01-24"
+  ],
+  "019ed40c-5ab1-7269-bd35-5302b23a4a21": [
+   "2027-01-02"
+  ],
+  "019f5af1-65a2-72f2-8bba-10a3a4a98fdd": [
    "2027-01-02",
    "2027-01-09",
    "2027-01-16",
-   "2027-01-23"
-  ],
-  "01a182c2-4f84-71b1-be2e-0b497e564376": [
-   "2027-01-02"
-  ],
-  "019ed40c-6a37-7117-9a4c-b8c606de849f": [
-   "2027-01-02",
-   "2027-01-10",
-   "2027-01-27"
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
   ],
   "019ed40c-8004-70a3-90ad-98d27f25dda6": [
    "2027-01-02",
@@ -13127,30 +13232,56 @@
    "2027-01-09",
    "2027-01-16",
    "2027-01-23",
-   "2027-01-30"
+   "2027-01-30",
+   "2027-02-06"
   ],
-  "019ed40e-cb07-73a0-9777-2dfc57976420": [
+  "019ed40d-90d6-71ef-b1ee-459742f301d1": [
+   "2027-01-02",
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23"
+  ],
+  "01a182c2-4f84-71b1-be2e-0b497e564376": [
+   "2027-01-02"
+  ],
+  "019ed40e-d031-7111-84c6-cd6185b058d6": [
    "2027-01-02",
    "2027-01-03",
-   "2027-01-08",
    "2027-01-09",
    "2027-01-10",
-   "2027-01-15",
-   "2027-01-16",
-   "2027-01-17",
-   "2027-01-22",
-   "2027-01-23",
-   "2027-01-24",
-   "2027-01-29",
-   "2027-01-30",
-   "2027-01-31"
-  ],
-  "019f190c-e620-737d-bfd7-2c2fb24ac690": [
-   "2027-01-02",
-   "2027-01-09",
    "2027-01-16",
    "2027-01-23",
    "2027-01-30"
+  ],
+  "019ed40d-5c70-734c-a411-d3d351fe7b6a": [
+   "2027-01-02",
+   "2027-01-04",
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-15",
+   "2027-01-16",
+   "2027-01-22",
+   "2027-01-23",
+   "2027-01-29",
+   "2027-01-30"
+  ],
+  "019ed40c-8a56-711e-9874-e1a4228db596": [
+   "2027-01-02",
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23"
+  ],
+  "01a0d3bd-37c2-7166-b262-690e8ba7e70b": [
+   "2027-01-02",
+   "2027-01-03",
+   "2027-01-07",
+   "2027-01-09",
+   "2027-01-11",
+   "2027-01-12",
+   "2027-01-13",
+   "2027-01-16",
+   "2027-01-18",
+   "2027-01-27"
   ],
   "019ed40b-a07f-721c-800f-a16a9b9add34": [
    "2027-01-02",
@@ -13164,28 +13295,9 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "01a1ef62-df66-72a8-8138-f01de2a034ec": [
+  "01a1eef6-6ce0-72c5-b8b3-975428de334f": [
    "2027-01-02",
-   "2027-01-20"
-  ],
-  "01a2837e-a07a-722e-8586-e057ea0901c0": [
-   "2027-01-02"
-  ],
-  "019ed40e-d031-7111-84c6-cd6185b058d6": [
-   "2027-01-02",
-   "2027-01-03",
-   "2027-01-09",
-   "2027-01-10",
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019f5af1-65a2-72f2-8bba-10a3a4a98fdd": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
+   "2027-01-03"
   ],
   "019ed40d-d2e4-7211-8710-6496ebb8412e": [
    "2027-01-02",
@@ -13214,47 +13326,71 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "019ed40b-e4d9-71d1-904f-a6c9cd65b4cf": [
+  "019ed40e-cb07-73a0-9777-2dfc57976420": [
    "2027-01-02",
-   "2027-01-16"
+   "2027-01-03",
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-10",
+   "2027-01-15",
+   "2027-01-16",
+   "2027-01-17",
+   "2027-01-22",
+   "2027-01-23",
+   "2027-01-24",
+   "2027-01-29",
+   "2027-01-30",
+   "2027-01-31"
   ],
-  "019ed40b-e88e-71f9-8239-80fac0a9ae0c": [
+  "019eef86-c472-73b8-9e41-6a512276f13e": [
    "2027-01-02",
-   "2027-01-30"
+   "2027-01-03"
   ],
-  "01a2a23e-eac5-73c1-ac27-b02ce8b3464d": [
+  "019ed40c-6a37-7117-9a4c-b8c606de849f": [
+   "2027-01-02",
+   "2027-01-10",
+   "2027-01-27"
+  ],
+  "019ed40d-9319-71d0-b6fb-50290d460518": [
    "2027-01-02",
    "2027-01-09",
-   "2027-01-22"
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
   ],
-  "019ed40d-01b2-7113-a0bb-978530526e55": [
+  "01a1ef62-df66-72a8-8138-f01de2a034ec": [
    "2027-01-02",
-   "2027-01-30"
+   "2027-01-20"
   ],
   "019ed40c-e773-728c-9677-392407a85dcc": [
    "2027-01-02",
    "2027-01-13",
    "2027-01-21"
   ],
-  "01a1eef6-6ce0-72c5-b8b3-975428de334f": [
-   "2027-01-02",
-   "2027-01-03"
+  "019ed40c-072f-70a8-beaf-13a3e82b8c17": [
+   "2027-01-02"
   ],
-  "019ed40d-6c87-73d2-846e-913a324840bb": [
+  "019ed40e-10cd-70fb-9d46-65d890e03a28": [
    "2027-01-02",
-   "2027-01-08",
-   "2027-01-16",
-   "2027-01-25"
+   "2027-01-17"
   ],
-  "01a0c8f3-aade-71fd-b925-9aa7e76d366c": [
+  "01a2a23e-eac5-73c1-ac27-b02ce8b3464d": [
    "2027-01-02",
-   "2027-01-06",
-   "2027-01-19",
-   "2027-01-31"
+   "2027-01-09",
+   "2027-01-22"
   ],
-  "019ed40e-476d-7261-8872-95e749bd36c2": [
+  "01a2bd57-a60e-7276-b508-f344efb64ca3": [
+   "2027-01-02"
+  ],
+  "019ed40c-6e1d-73d7-9278-97b7196a3200": [
    "2027-01-02",
-   "2027-01-08",
+   "2027-01-09",
+   "2027-01-20",
+   "2027-01-22"
+  ],
+  "019ed40b-e4d9-71d1-904f-a6c9cd65b4cf": [
+   "2027-01-02",
    "2027-01-16"
   ],
   "019ed40b-e3d0-71a0-beee-4e705cea69d1": [
@@ -13262,64 +13398,90 @@
    "2027-01-09",
    "2027-01-16",
    "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40c-072f-70a8-beaf-13a3e82b8c17": [
-   "2027-01-02"
-  ],
-  "019ed40d-90d6-71ef-b1ee-459742f301d1": [
-   "2027-01-02",
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-23"
-  ],
-  "019f6b52-2c58-7049-b0e7-f73c1bffcea6": [
-   "2027-01-02",
-   "2027-01-05",
-   "2027-01-23"
+   "2027-01-30",
+   "2027-02-06"
   ],
   "019ed40d-2e1f-73e6-8dc3-153ad27694c7": [
    "2027-01-02",
    "2027-01-09",
    "2027-01-16"
   ],
-  "019ed40c-4fd4-7266-9b89-992c018284f2": [
+  "019ed40d-01b2-7113-a0bb-978530526e55": [
    "2027-01-02",
-   "2027-01-17"
+   "2027-01-30",
+   "2027-02-06"
   ],
-  "019ed40d-5c70-734c-a411-d3d351fe7b6a": [
+  "01a181c9-0c0a-725a-9adc-3f63f33686ca": [
    "2027-01-02",
-   "2027-01-04",
-   "2027-01-08",
+   "2027-01-20"
+  ],
+  "019ed40c-2e9e-7159-b662-e14d3d514377": [
+   "2027-01-02",
    "2027-01-09",
-   "2027-01-15",
    "2027-01-16",
-   "2027-01-22",
    "2027-01-23",
-   "2027-01-29",
-   "2027-01-30"
+   "2027-01-30",
+   "2027-02-06"
   ],
-  "019ed40c-919c-73e4-b9ce-e768624a270f": [
-   "2027-01-03",
-   "2027-01-17",
-   "2027-01-24"
+  "019f6b52-2c58-7049-b0e7-f73c1bffcea6": [
+   "2027-01-02",
+   "2027-01-05",
+   "2027-01-23",
+   "2027-02-06"
   ],
-  "019ed40d-1040-71ff-ba46-d7734c146b5a": [
-   "2027-01-03",
+  "019f190c-e620-737d-bfd7-2c2fb24ac690": [
+   "2027-01-02",
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
+  ],
+  "019ed40e-551d-7056-834f-f8fb6ea9ddeb": [
+   "2027-01-02",
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
+  ],
+  "01a0c85c-6cd4-72d0-8dd7-28002608edeb": [
+   "2027-01-02",
+   "2027-01-09",
    "2027-01-10",
+   "2027-01-16",
    "2027-01-17",
+   "2027-01-23",
    "2027-01-24",
+   "2027-01-30",
    "2027-01-31"
   ],
-  "019ed40c-8e70-71c6-8459-17d015c8f919": [
-   "2027-01-03",
-   "2027-01-30"
+  "01a2837e-a07a-722e-8586-e057ea0901c0": [
+   "2027-01-02"
   ],
-  "019fff51-717d-71e9-832b-88f8a72c1866": [
+  "01a0c8fa-b0a5-721a-90b8-a6c902a2c880": [
+   "2027-01-02",
+   "2027-01-09",
+   "2027-01-14",
+   "2027-01-16",
+   "2027-01-19"
+  ],
+  "019ed40c-38b5-72ce-a874-0bf719ece151": [
+   "2027-01-02",
    "2027-01-03",
+   "2027-01-09",
    "2027-01-10",
+   "2027-01-16",
    "2027-01-17",
+   "2027-01-23",
    "2027-01-24",
+   "2027-01-30",
+   "2027-01-31"
+  ],
+  "01a0c8f3-aade-71fd-b925-9aa7e76d366c": [
+   "2027-01-02",
+   "2027-01-06",
+   "2027-01-19",
    "2027-01-31"
   ],
   "01a25552-79f7-705c-805d-3d5bc7f3bc77": [
@@ -13328,72 +13490,7 @@
    "2027-01-05",
    "2027-01-10"
   ],
-  "01a1a2a7-fb02-7369-b903-6e50517ca46c": [
-   "2027-01-03",
-   "2027-01-10",
-   "2027-01-14",
-   "2027-01-16",
-   "2027-01-21",
-   "2027-01-23",
-   "2027-01-30",
-   "2027-01-31"
-  ],
-  "019ed40e-1fdb-719a-ba16-809f3f86b400": [
-   "2027-01-03",
-   "2027-01-07",
-   "2027-01-12",
-   "2027-01-14",
-   "2027-01-19",
-   "2027-01-21",
-   "2027-01-23",
-   "2027-01-26",
-   "2027-01-28"
-  ],
-  "019ed40e-cea4-71ab-8dd8-da4d392a2678": [
-   "2027-01-03",
-   "2027-01-06",
-   "2027-01-08",
-   "2027-01-10",
-   "2027-01-17",
-   "2027-01-22",
-   "2027-01-24",
-   "2027-01-29"
-  ],
-  "01a01f76-818a-71ce-8952-e8015ef4de0f": [
-   "2027-01-03"
-  ],
-  "01a0c8f7-2ac1-72c7-aec2-b398bcc22481": [
-   "2027-01-03",
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-18"
-  ],
-  "019ed40b-f8a1-7298-a002-fb424d8fb734": [
-   "2027-01-03"
-  ],
-  "01a2bd6b-32a4-737d-b6df-4af945c0fe96": [
-   "2027-01-03"
-  ],
-  "019ed40d-775e-7154-9742-879eced52de1": [
-   "2027-01-03",
-   "2027-01-10",
-   "2027-01-17",
-   "2027-01-24",
-   "2027-01-31"
-  ],
-  "019ed40c-3c77-70ed-b2b0-74f242c97597": [
-   "2027-01-03",
-   "2027-01-13",
-   "2027-01-16"
-  ],
-  "01a1f4b3-24c6-71ee-a3d9-618ec1afe8b6": [
-   "2027-01-03",
-   "2027-01-21"
-  ],
-  "01a27a33-08d8-73b6-924d-d407847ab795": [
-   "2027-01-03"
-  ],
-  "019febed-aec7-7251-88f0-77e8f7d2e9b5": [
+  "01a0c9ba-47eb-70e1-a155-cfe78e924645": [
    "2027-01-03",
    "2027-01-10",
    "2027-01-17",
@@ -13410,47 +13507,20 @@
    "2027-01-22",
    "2027-01-24"
   ],
-  "019ed40d-683a-722a-b4bd-3a76f5401be2": [
-   "2027-01-03",
-   "2027-01-10"
-  ],
-  "019ed40d-8c3b-73ce-a7dd-e1e182399462": [
-   "2027-01-03",
-   "2027-01-10",
-   "2027-01-17",
-   "2027-01-24",
-   "2027-01-31"
-  ],
-  "019f45de-5c65-738c-9a5b-3daecab7e54d": [
-   "2027-01-03",
-   "2027-01-21",
-   "2027-01-31"
-  ],
-  "019ed40e-b539-73a9-a716-93dce443bb87": [
-   "2027-01-03",
-   "2027-01-07"
-  ],
-  "019ed40d-4792-707a-93b2-35e94ff569dd": [
-   "2027-01-03",
-   "2027-01-04"
-  ],
-  "019f89bf-694c-7060-9b07-2a9eaea935c0": [
-   "2027-01-03",
-   "2027-01-10",
-   "2027-01-17",
-   "2027-01-24",
-   "2027-01-31",
-   "2027-02-01"
-  ],
-  "019ed40e-7c59-721b-a2ee-f11a4c9cc00f": [
+  "019ed40c-3c77-70ed-b2b0-74f242c97597": [
    "2027-01-03",
    "2027-01-13",
-   "2027-01-20",
-   "2027-01-27",
-   "2027-02-03",
-   "2027-02-05"
+   "2027-01-16"
   ],
-  "01a23b45-3332-735c-bee9-2f36d218ae9b": [
+  "019ed40c-919c-73e4-b9ce-e768624a270f": [
+   "2027-01-03",
+   "2027-01-17",
+   "2027-01-24"
+  ],
+  "019ed40c-5af4-720c-b818-2d85e303259d": [
+   "2027-01-03"
+  ],
+  "019ed40b-f8a1-7298-a002-fb424d8fb734": [
    "2027-01-03"
   ],
   "019ed40d-1df5-7264-8d70-8b9a7a5c2857": [
@@ -13461,14 +13531,87 @@
    "2027-01-23",
    "2027-01-27"
   ],
-  "019ed40d-5d46-728a-9e50-4a1b3288cfc7": [
+  "01a032ff-94cb-728c-abdb-3a60d46c24e1": [
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24"
+  ],
+  "019fa801-cc7d-710b-884f-a187ed28db40": [
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-07"
+  ],
+  "01a1f4b3-24c6-71ee-a3d9-618ec1afe8b6": [
+   "2027-01-03",
+   "2027-01-21"
+  ],
+  "019ed40d-775e-7154-9742-879eced52de1": [
    "2027-01-03",
    "2027-01-10",
    "2027-01-17",
    "2027-01-24",
    "2027-01-31"
   ],
+  "01a1a2a7-fb02-7369-b903-6e50517ca46c": [
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-14",
+   "2027-01-16",
+   "2027-01-21",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-01-31"
+  ],
+  "019ed40d-683a-722a-b4bd-3a76f5401be2": [
+   "2027-01-03",
+   "2027-01-10"
+  ],
+  "019f89bf-694c-7060-9b07-2a9eaea935c0": [
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-01",
+   "2027-02-07"
+  ],
+  "019ed40c-b87a-7081-b646-b1c842360e1a": [
+   "2027-01-03",
+   "2027-01-09",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-23",
+   "2027-01-29",
+   "2027-01-30"
+  ],
+  "01a2bd6b-32a4-737d-b6df-4af945c0fe96": [
+   "2027-01-03"
+  ],
   "01a07c9b-3034-725f-844b-8e64cbff6276": [
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-07"
+  ],
+  "019fff51-717d-71e9-832b-88f8a72c1866": [
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-07"
+  ],
+  "019ed40e-b539-73a9-a716-93dce443bb87": [
+   "2027-01-03",
+   "2027-01-07"
+  ],
+  "019ed40d-1040-71ff-ba46-d7734c146b5a": [
    "2027-01-03",
    "2027-01-10",
    "2027-01-17",
@@ -13485,25 +13628,75 @@
    "2027-01-22",
    "2027-01-24"
   ],
-  "019ed40c-b87a-7081-b646-b1c842360e1a": [
+  "019ed40c-8e70-71c6-8459-17d015c8f919": [
    "2027-01-03",
-   "2027-01-09",
-   "2027-01-15",
-   "2027-01-22",
-   "2027-01-23",
-   "2027-01-29",
    "2027-01-30"
   ],
-  "019ed40c-5af4-720c-b818-2d85e303259d": [
-   "2027-01-03"
+  "019ed40e-5eb3-71f4-8d56-f2ee9ba27935": [
+   "2027-01-03",
+   "2027-01-17"
   ],
-  "01a032ff-94cb-728c-abdb-3a60d46c24e1": [
+  "019febed-aec7-7251-88f0-77e8f7d2e9b5": [
    "2027-01-03",
    "2027-01-10",
    "2027-01-17",
-   "2027-01-24"
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-07"
   ],
-  "019ed40e-4759-7005-9343-be298282a388": [
+  "01a01f76-818a-71ce-8952-e8015ef4de0f": [
+   "2027-01-03"
+  ],
+  "019ed40e-1fdb-719a-ba16-809f3f86b400": [
+   "2027-01-03",
+   "2027-01-07",
+   "2027-01-12",
+   "2027-01-14",
+   "2027-01-19",
+   "2027-01-21",
+   "2027-01-23",
+   "2027-01-26",
+   "2027-01-28"
+  ],
+  "01a0c8f7-2ac1-72c7-aec2-b398bcc22481": [
+   "2027-01-03",
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-18"
+  ],
+  "019ed40d-4792-707a-93b2-35e94ff569dd": [
+   "2027-01-03",
+   "2027-01-04"
+  ],
+  "019ed40e-7c59-721b-a2ee-f11a4c9cc00f": [
+   "2027-01-03",
+   "2027-01-13",
+   "2027-01-20",
+   "2027-01-27",
+   "2027-02-03",
+   "2027-02-05",
+   "2027-02-10",
+   "2027-02-12"
+  ],
+  "01a23b45-3332-735c-bee9-2f36d218ae9b": [
+   "2027-01-03"
+  ],
+  "019f45de-5c65-738c-9a5b-3daecab7e54d": [
+   "2027-01-03",
+   "2027-01-21",
+   "2027-01-31"
+  ],
+  "019ed40d-8c3b-73ce-a7dd-e1e182399462": [
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-31"
+  ],
+  "01a27a33-08d8-73b6-924d-d407847ab795": [
+   "2027-01-03"
+  ],
+  "019ed40d-5d46-728a-9e50-4a1b3288cfc7": [
    "2027-01-03",
    "2027-01-10",
    "2027-01-17",
@@ -13513,35 +13706,33 @@
   "01a288cc-0165-70a7-a829-4a4cfb981edc": [
    "2027-01-03"
   ],
-  "01a0c9ba-47eb-70e1-a155-cfe78e924645": [
+  "019ed40e-4759-7005-9343-be298282a388": [
    "2027-01-03",
    "2027-01-10",
    "2027-01-17",
    "2027-01-24",
-   "2027-01-31"
+   "2027-01-31",
+   "2027-02-07"
   ],
   "01a11670-d77f-72f8-9320-19e74717311a": [
    "2027-01-03",
    "2027-01-15",
    "2027-01-25"
   ],
-  "019fa801-cc7d-710b-884f-a187ed28db40": [
-   "2027-01-03",
-   "2027-01-10",
-   "2027-01-17",
-   "2027-01-24",
-   "2027-01-31"
-  ],
-  "019ed40e-5eb3-71f4-8d56-f2ee9ba27935": [
-   "2027-01-03",
-   "2027-01-17"
-  ],
   "01a158ff-880d-705a-aa70-d54eaff57b08": [
    "2027-01-04",
    "2027-01-29"
   ],
+  "01a2bc15-19e9-737c-8031-e9f7f5042814": [
+   "2027-01-04"
+  ],
   "019ed40d-7868-707b-bba0-0a728706cfd0": [
    "2027-01-04"
+  ],
+  "019ed40e-03f5-71e8-b3db-e0668b3ba19f": [
+   "2027-01-04",
+   "2027-01-11",
+   "2027-01-18"
   ],
   "01a20d5b-5a07-7020-a676-857ac90f9cb3": [
    "2027-01-04"
@@ -13559,8 +13750,33 @@
    "2027-01-27",
    "2027-01-28"
   ],
-  "01a2bc15-19e9-737c-8031-e9f7f5042814": [
-   "2027-01-04"
+  "019ed40b-f891-7316-876c-f58a920732d8": [
+   "2027-01-05"
+  ],
+  "01a265a2-c7c1-7256-91e3-e327383447a4": [
+   "2027-01-05"
+  ],
+  "019f19cd-c5f6-736a-8173-53e4cf2646b8": [
+   "2027-01-05",
+   "2027-01-12",
+   "2027-01-19",
+   "2027-01-26",
+   "2027-02-02",
+   "2027-02-09"
+  ],
+  "01a032fd-7871-70cf-8f61-a7acc0c458b7": [
+   "2027-01-05"
+  ],
+  "01a1e39e-29cd-7290-82d3-965f4eb127cf": [
+   "2027-01-05"
+  ],
+  "019ed40e-4ca4-7225-aa1d-2c0cbdd9c0f5": [
+   "2027-01-05"
+  ],
+  "019edb33-a194-7235-b550-c87d215651a5": [
+   "2027-01-05",
+   "2027-01-13",
+   "2027-01-29"
   ],
   "019ed40c-a590-70da-b165-0d7b0d92d440": [
    "2027-01-05",
@@ -13585,41 +13801,27 @@
    "2027-01-30",
    "2027-01-31",
    "2027-02-03",
-   "2027-02-04"
+   "2027-02-04",
+   "2027-02-06",
+   "2027-02-07",
+   "2027-02-10",
+   "2027-02-12"
   ],
-  "019edb33-a194-7235-b550-c87d215651a5": [
-   "2027-01-05",
-   "2027-01-13",
-   "2027-01-29"
+  "019ed40e-cea4-71ab-8dd8-da4d392a2678": [
+   "2027-01-06",
+   "2027-01-08",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-22",
+   "2027-01-24",
+   "2027-01-29",
+   "2027-02-07",
+   "2027-02-12"
   ],
-  "019f19cd-c5f6-736a-8173-53e4cf2646b8": [
-   "2027-01-05",
-   "2027-01-12",
-   "2027-01-19",
-   "2027-01-26",
-   "2027-02-02"
-  ],
-  "019fff79-10ed-71b6-bfc0-aaad87db3c5e": [
-   "2027-01-05",
-   "2027-01-12",
-   "2027-01-19",
-   "2027-01-26",
-   "2027-02-02"
-  ],
-  "01a032fd-7871-70cf-8f61-a7acc0c458b7": [
-   "2027-01-05"
-  ],
-  "01a1e39e-29cd-7290-82d3-965f4eb127cf": [
-   "2027-01-05"
-  ],
-  "019ed40b-f891-7316-876c-f58a920732d8": [
-   "2027-01-05"
-  ],
-  "019ed40e-4ca4-7225-aa1d-2c0cbdd9c0f5": [
-   "2027-01-05"
-  ],
-  "01a265a2-c7c1-7256-91e3-e327383447a4": [
-   "2027-01-05"
+  "01a0c8fc-fe8c-71b5-b274-22f6c0e9cb8b": [
+   "2027-01-06",
+   "2027-01-17",
+   "2027-01-30"
   ],
   "01a0c842-fe3a-71d9-8040-20ed8bedf524": [
    "2027-01-06",
@@ -13630,36 +13832,11 @@
   "019ed40c-fc9f-7045-96cd-7c0808dd1ef6": [
    "2027-01-06"
   ],
-  "01a0c8fc-fe8c-71b5-b274-22f6c0e9cb8b": [
-   "2027-01-06",
-   "2027-01-17",
-   "2027-01-30"
-  ],
-  "019f131e-4ec7-703b-9659-5f4573c1a045": [
-   "2027-01-06"
-  ],
   "01a135fd-b925-70fa-86b0-b9da5b3fa8ae": [
    "2027-01-06"
   ],
-  "01a284e2-84e8-707c-be33-1b440233ab10": [
-   "2027-01-07"
-  ],
-  "019fff6b-71ee-70bf-9d33-68f15689e0b0": [
-   "2027-01-07",
-   "2027-01-14",
-   "2027-01-21",
-   "2027-01-28",
-   "2027-02-04"
-  ],
-  "01a182b8-6fae-7188-8974-75fd98548530": [
-   "2027-01-07",
-   "2027-01-22"
-  ],
-  "019ed40b-9d6d-71b8-abf1-db35ba6e1ba3": [
-   "2027-01-07",
-   "2027-01-12",
-   "2027-01-19",
-   "2027-01-26"
+  "019f131e-4ec7-703b-9659-5f4573c1a045": [
+   "2027-01-06"
   ],
   "019ed40c-5774-73a7-8194-839c8f04ff7d": [
    "2027-01-07",
@@ -13677,31 +13854,37 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "019ed40e-c203-730c-b9f5-26c7ab32aa4c": [
+  "019ed40c-1ead-71ab-8504-16679d8da335": [
    "2027-01-07",
    "2027-01-17"
-  ],
-  "019ed40d-c8f5-70e5-89ad-b88494621ff9": [
-   "2027-01-07",
-   "2027-01-14",
-   "2027-01-21",
-   "2027-01-28"
-  ],
-  "01a25518-e8d0-73c8-95c6-90cd34409091": [
-   "2027-01-07",
-   "2027-01-14",
-   "2027-01-21",
-   "2027-01-28",
-   "2027-02-04"
   ],
   "01a208e2-8da6-73c6-b93d-45a55a8c9c37": [
    "2027-01-07",
    "2027-01-14",
    "2027-01-21"
   ],
-  "01a01f73-599b-72d2-b867-cfd8d9e9c903": [
+  "019fff6b-71ee-70bf-9d33-68f15689e0b0": [
    "2027-01-07",
-   "2027-01-13"
+   "2027-01-14",
+   "2027-01-21",
+   "2027-01-28",
+   "2027-02-04",
+   "2027-02-11"
+  ],
+  "01a284e2-84e8-707c-be33-1b440233ab10": [
+   "2027-01-07"
+  ],
+  "019ed40b-9d6d-71b8-abf1-db35ba6e1ba3": [
+   "2027-01-07",
+   "2027-01-12",
+   "2027-01-19",
+   "2027-01-26"
+  ],
+  "019ed40c-9fe8-73ab-bc99-728dccc37cb7": [
+   "2027-01-07",
+   "2027-01-14",
+   "2027-01-21",
+   "2027-01-28"
   ],
   "019ed40c-c672-7102-a23e-9ba4cb9ddeb2": [
    "2027-01-07",
@@ -13733,26 +13916,47 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "019ed40c-1ead-71ab-8504-16679d8da335": [
+  "01a01f73-599b-72d2-b867-cfd8d9e9c903": [
+   "2027-01-07",
+   "2027-01-13"
+  ],
+  "01a182b8-6fae-7188-8974-75fd98548530": [
+   "2027-01-07",
+   "2027-01-22"
+  ],
+  "019ed40e-c203-730c-b9f5-26c7ab32aa4c": [
    "2027-01-07",
    "2027-01-17"
   ],
-  "019ed40c-9fe8-73ab-bc99-728dccc37cb7": [
+  "019ed40d-c8f5-70e5-89ad-b88494621ff9": [
    "2027-01-07",
    "2027-01-14",
    "2027-01-21",
    "2027-01-28"
   ],
-  "019ed40d-cd3a-73de-a1fd-c305ab9e54f0": [
+  "01a25518-e8d0-73c8-95c6-90cd34409091": [
+   "2027-01-07",
+   "2027-01-14",
+   "2027-01-21",
+   "2027-01-28",
+   "2027-02-04",
+   "2027-02-11"
+  ],
+  "01a0f169-e6a8-73b7-958e-5e8f8f3f81b6": [
    "2027-01-08",
-   "2027-01-15",
    "2027-01-22",
    "2027-01-29"
   ],
-  "01a27918-20f3-7035-8919-434303f7d7c4": [
+  "01a0c83e-49c6-737f-9ccc-4fd0309e3c10": [
    "2027-01-08",
+   "2027-01-09",
+   "2027-01-11",
    "2027-01-15",
-   "2027-01-29"
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-28",
+   "2027-01-29",
+   "2027-01-30"
   ],
   "019ed40e-bcaf-7328-8728-56874df06bd1": [
    "2027-01-08",
@@ -13764,51 +13968,181 @@
    "2027-01-30",
    "2027-01-31"
   ],
-  "019ed40e-236e-7211-9890-c099a974c57c": [
+  "019ed40c-cde2-7297-8dcd-b93bab1a9284": [
    "2027-01-08",
+   "2027-01-09",
+   "2027-01-10",
    "2027-01-15",
+   "2027-01-16",
    "2027-01-22",
+   "2027-01-23",
+   "2027-01-24",
    "2027-01-29",
-   "2027-02-05"
+   "2027-01-30",
+   "2027-02-05",
+   "2027-02-06",
+   "2027-02-07",
+   "2027-02-12"
   ],
-  "01a0f169-e6a8-73b7-958e-5e8f8f3f81b6": [
+  "019ed40d-08e5-70b0-8d09-4e9651f59c7b": [
    "2027-01-08",
-   "2027-01-22",
-   "2027-01-29"
+   "2027-01-23"
   ],
-  "019ed40e-9e22-7277-8814-21b0324da480": [
+  "019ed40c-2c7c-722a-bda2-b926c56de6d4": [
+   "2027-01-08",
+   "2027-01-22"
+  ],
+  "019ed40e-4777-7003-bf58-ee1af91f6332": [
+   "2027-01-08"
+  ],
+  "01a27918-20f3-7035-8919-434303f7d7c4": [
    "2027-01-08",
    "2027-01-15",
-   "2027-01-22"
+   "2027-01-29"
   ],
   "01a0b424-c83f-737f-8717-28cfc638867e": [
    "2027-01-08",
    "2027-01-15"
   ],
-  "019ed40d-b29a-7011-ad40-7021b7f67e01": [
+  "01a1119a-4640-7397-81a6-231174e86a47": [
    "2027-01-08",
-   "2027-01-17"
+   "2027-01-28"
   ],
-  "019ed40d-84c3-72e5-8fdb-24470a3721f4": [
+  "01a0c901-33c4-7061-8f1b-745887fb6ccf": [
    "2027-01-08",
-   "2027-01-30"
+   "2027-01-15",
+   "2027-01-27"
   ],
-  "019ed40d-3a88-71b7-b261-115999767b6b": [
+  "01a1a0d6-f9c8-7330-9008-85c142b56c79": [
+   "2027-01-08",
+   "2027-01-24"
+  ],
+  "01a241a6-747f-7216-a9db-2da3e3cee23a": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22"
+  ],
+  "019f1904-d565-73a6-9b5b-dba89870442b": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22"
+  ],
+  "019ed40d-dd8c-7256-9fd4-278812e5ac4d": [
+   "2027-01-08",
+   "2027-01-09"
+  ],
+  "019fd69d-7fd4-707f-ba8c-0d6f6d30293a": [
+   "2027-01-08",
+   "2027-01-13",
+   "2027-01-15",
+   "2027-01-20",
+   "2027-01-22",
+   "2027-01-27",
+   "2027-01-29",
+   "2027-02-03",
+   "2027-02-05",
+   "2027-02-12"
+  ],
+  "019ed40e-06fd-7341-b04e-f4aeefe26e92": [
    "2027-01-08",
    "2027-01-15",
    "2027-01-22",
    "2027-01-29",
-   "2027-02-05"
+   "2027-02-05",
+   "2027-02-12"
+  ],
+  "019ed40c-f269-7197-bba2-18218c11b5ca": [
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-15",
+   "2027-01-22"
+  ],
+  "019ed40c-2997-71e8-ad62-0b44a8ff29d9": [
+   "2027-01-08"
+  ],
+  "019ed40d-b29a-7011-ad40-7021b7f67e01": [
+   "2027-01-08",
+   "2027-01-17"
+  ],
+  "019ed40c-4401-706e-be42-7f55accf58df": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29",
+   "2027-02-05",
+   "2027-02-12"
+  ],
+  "019ed40d-654c-721d-9a82-0e102b338d10": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29"
+  ],
+  "019ed40d-cd3a-73de-a1fd-c305ab9e54f0": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29"
+  ],
+  "01a2404c-96a1-7258-ba0e-5e159c467727": [
+   "2027-01-08"
+  ],
+  "019ed40b-dcde-701d-8e74-1c29f1d7c0c6": [
+   "2027-01-08",
+   "2027-01-09"
   ],
   "019ed40c-4c59-705c-bec2-30e8849725d3": [
    "2027-01-08",
    "2027-01-15",
    "2027-01-22"
   ],
+  "019ed40e-9e22-7277-8814-21b0324da480": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22"
+  ],
+  "019fff4d-ebfa-733d-ae7c-289aa2ad93e1": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22"
+  ],
+  "019ed40d-4ef7-7065-ac29-f194d5a41441": [
+   "2027-01-08",
+   "2027-01-30"
+  ],
   "019ed40c-cdf6-71c9-b553-526e1f6ff8cc": [
    "2027-01-08",
    "2027-01-15",
    "2027-01-30"
+  ],
+  "01a23c8f-56a2-72b1-9ea0-c9c4da0b8936": [
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-22",
+   "2027-01-23",
+   "2027-01-29",
+   "2027-01-30"
+  ],
+  "019ed40d-84c3-72e5-8fdb-24470a3721f4": [
+   "2027-01-08",
+   "2027-01-30"
+  ],
+  "019ed40e-236e-7211-9890-c099a974c57c": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29",
+   "2027-02-05",
+   "2027-02-12"
+  ],
+  "019ed40d-3a88-71b7-b261-115999767b6b": [
+   "2027-01-08",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29",
+   "2027-02-05",
+   "2027-02-12"
   ],
   "019ed40d-f87a-70ff-a12a-e84d87f638de": [
    "2027-01-08",
@@ -13822,166 +14156,39 @@
    "2027-01-27",
    "2027-01-29"
   ],
-  "019ed40d-dd8c-7256-9fd4-278812e5ac4d": [
-   "2027-01-08",
+  "01a2a22a-a113-7157-b4e5-5fc6978f72c4": [
    "2027-01-09"
-  ],
-  "01a23c8f-56a2-72b1-9ea0-c9c4da0b8936": [
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-22",
-   "2027-01-23",
-   "2027-01-29",
-   "2027-01-30"
-  ],
-  "019ed40e-06fd-7341-b04e-f4aeefe26e92": [
-   "2027-01-08",
-   "2027-01-15",
-   "2027-01-22",
-   "2027-01-29",
-   "2027-02-05"
-  ],
-  "019ed40c-4401-706e-be42-7f55accf58df": [
-   "2027-01-08",
-   "2027-01-15",
-   "2027-01-22",
-   "2027-01-29",
-   "2027-02-05"
-  ],
-  "019ed40d-4ef7-7065-ac29-f194d5a41441": [
-   "2027-01-08",
-   "2027-01-30"
-  ],
-  "019ed40b-dcde-701d-8e74-1c29f1d7c0c6": [
-   "2027-01-08",
-   "2027-01-09"
-  ],
-  "019ed40c-f269-7197-bba2-18218c11b5ca": [
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-15",
-   "2027-01-22"
-  ],
-  "019ed40e-4777-7003-bf58-ee1af91f6332": [
-   "2027-01-08"
-  ],
-  "01a1119a-4640-7397-81a6-231174e86a47": [
-   "2027-01-08",
-   "2027-01-28"
-  ],
-  "019ed40c-2997-71e8-ad62-0b44a8ff29d9": [
-   "2027-01-08"
-  ],
-  "019fd69d-7fd4-707f-ba8c-0d6f6d30293a": [
-   "2027-01-08",
-   "2027-01-13",
-   "2027-01-15",
-   "2027-01-20",
-   "2027-01-22",
-   "2027-01-27",
-   "2027-01-29",
-   "2027-02-03",
-   "2027-02-05"
-  ],
-  "019f1904-d565-73a6-9b5b-dba89870442b": [
-   "2027-01-08",
-   "2027-01-15",
-   "2027-01-22"
-  ],
-  "019fff4d-ebfa-733d-ae7c-289aa2ad93e1": [
-   "2027-01-08",
-   "2027-01-15",
-   "2027-01-22"
-  ],
-  "01a0c83e-49c6-737f-9ccc-4fd0309e3c10": [
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-11",
-   "2027-01-15",
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-28",
-   "2027-01-29",
-   "2027-01-30"
-  ],
-  "019ed40c-cde2-7297-8dcd-b93bab1a9284": [
-   "2027-01-08",
-   "2027-01-09",
-   "2027-01-10",
-   "2027-01-15",
-   "2027-01-16",
-   "2027-01-22",
-   "2027-01-23",
-   "2027-01-24",
-   "2027-01-29",
-   "2027-01-30",
-   "2027-02-05"
-  ],
-  "01a2404c-96a1-7258-ba0e-5e159c467727": [
-   "2027-01-08"
-  ],
-  "01a1a0d6-f9c8-7330-9008-85c142b56c79": [
-   "2027-01-08",
-   "2027-01-24"
-  ],
-  "01a241a6-747f-7216-a9db-2da3e3cee23a": [
-   "2027-01-08",
-   "2027-01-15",
-   "2027-01-22"
-  ],
-  "019ed40d-08e5-70b0-8d09-4e9651f59c7b": [
-   "2027-01-08",
-   "2027-01-23"
-  ],
-  "019ed40c-2c7c-722a-bda2-b926c56de6d4": [
-   "2027-01-08",
-   "2027-01-22"
-  ],
-  "019ed40d-654c-721d-9a82-0e102b338d10": [
-   "2027-01-08",
-   "2027-01-15",
-   "2027-01-22",
-   "2027-01-29"
   ],
   "019ed40c-1352-71c4-ade9-d4d823adbafb": [
    "2027-01-09",
    "2027-01-16",
    "2027-01-30"
   ],
-  "019ed40b-d48a-7165-a3d2-59562101803d": [
+  "019ed40d-a414-736a-93cf-a231ada48335": [
    "2027-01-09"
   ],
-  "019ed40c-2026-7372-9e2b-de09122c5dd6": [
+  "01a1f464-b91b-736d-b5ac-ce647b468b05": [
    "2027-01-09",
-   "2027-01-20"
+   "2027-01-23"
   ],
-  "01a1350a-2379-722f-b42f-111aa660496e": [
+  "01a11573-16c1-711f-805a-0dce051c99e5": [
    "2027-01-09",
-   "2027-01-10"
+   "2027-01-16"
+  ],
+  "019ed40e-17c6-715f-8e0c-1a6d53988f66": [
+   "2027-01-09",
+   "2027-02-06"
   ],
   "019ed40c-cdb1-703b-8768-04dd29f9a2d5": [
    "2027-01-09",
    "2027-01-14",
    "2027-01-23"
   ],
-  "01a2a224-a097-704b-bf0a-7ca81173b641": [
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-30"
-  ],
-  "019ed40b-f33b-7320-a7fd-fdd92d712f38": [
+  "019ed40e-1012-7086-8577-56843a95de67": [
    "2027-01-09",
    "2027-01-16",
    "2027-01-23",
    "2027-01-30"
-  ],
-  "01a2a22a-a113-7157-b4e5-5fc6978f72c4": [
-   "2027-01-09"
-  ],
-  "01a1f464-b91b-736d-b5ac-ce647b468b05": [
-   "2027-01-09",
-   "2027-01-23"
   ],
   "019ed40e-a714-712c-8893-0feac1978e79": [
    "2027-01-09",
@@ -13991,30 +14198,14 @@
    "2027-01-23",
    "2027-01-24"
   ],
-  "019ed40b-d223-7177-9074-82f1ed56fa59": [
-   "2027-01-09"
+  "019ed40e-88d3-73f7-92b3-b66b54f0dffa": [
+   "2027-01-09",
+   "2027-01-29"
   ],
-  "01a03d1d-19d1-738a-bbe2-31dc6b3395c9": [
+  "019ed40d-64a2-70af-a552-c36af7119b20": [
    "2027-01-09",
    "2027-01-16",
    "2027-01-23",
-   "2027-01-30"
-  ],
-  "01a11573-16c1-711f-805a-0dce051c99e5": [
-   "2027-01-09",
-   "2027-01-16"
-  ],
-  "019ed40e-17c6-715f-8e0c-1a6d53988f66": [
-   "2027-01-09"
-  ],
-  "019ed40b-f395-71da-aacf-7f179d0307b6": [
-   "2027-01-09",
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40c-90d2-724c-a1fb-9870d24c0a31": [
-   "2027-01-09",
    "2027-01-30"
   ],
   "019ed40d-9a11-73d4-9b4a-797b3121388b": [
@@ -14026,42 +14217,64 @@
   "019ed40c-157a-7360-ae1c-d0ece84badc3": [
    "2027-01-09"
   ],
-  "019ed40d-a414-736a-93cf-a231ada48335": [
-   "2027-01-09"
+  "01a2a224-a097-704b-bf0a-7ca81173b641": [
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-30"
+  ],
+  "01a03d1d-19d1-738a-bbe2-31dc6b3395c9": [
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
+  ],
+  "019ed40b-f395-71da-aacf-7f179d0307b6": [
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
   ],
   "019ed40e-4559-707e-a088-2e43879226ff": [
    "2027-01-09",
    "2027-01-15",
    "2027-01-30"
   ],
-  "019ed40e-88d3-73f7-92b3-b66b54f0dffa": [
+  "019ed40b-d48a-7165-a3d2-59562101803d": [
+   "2027-01-09"
+  ],
+  "019ed40b-d223-7177-9074-82f1ed56fa59": [
+   "2027-01-09"
+  ],
+  "019ed40c-2026-7372-9e2b-de09122c5dd6": [
    "2027-01-09",
-   "2027-01-29"
+   "2027-01-20"
   ],
-  "019ed40e-4d3d-71c5-824c-8fecacfcf092": [
-   "2027-01-10"
-  ],
-  "019ed40c-8572-7088-9467-6967f5e0a2d0": [
-   "2027-01-10",
-   "2027-01-28"
-  ],
-  "019ed40c-630d-734a-9a43-de5bbf6104ef": [
-   "2027-01-10"
-  ],
-  "01a2bd72-7d0e-72a0-aaed-1bb5c47a4645": [
-   "2027-01-10"
-  ],
-  "01a1826e-00c4-7177-bb31-23af1cf4d64d": [
-   "2027-01-10",
+  "019ed40b-f33b-7320-a7fd-fdd92d712f38": [
+   "2027-01-09",
    "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
+  ],
+  "019ed40c-90d2-724c-a1fb-9870d24c0a31": [
+   "2027-01-09",
    "2027-01-30"
   ],
-  "01a11565-34db-70bd-a456-6852b0b7716d": [
-   "2027-01-10",
-   "2027-01-22"
+  "019ed40c-3224-7210-8eb7-888989d8a978": [
+   "2027-01-09",
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30"
   ],
-  "01a1832c-a6f8-709d-8823-4b2561d9ceae": [
+  "01a1350a-2379-722f-b42f-111aa660496e": [
+   "2027-01-09",
    "2027-01-10"
+  ],
+  "01a24051-2629-73ce-9b4e-90824dd6e8e6": [
+   "2027-01-10",
+   "2027-01-30"
   ],
   "019ed40b-e03a-728b-b6c1-1771ab83f5da": [
    "2027-01-10",
@@ -14069,17 +14282,8 @@
    "2027-01-24",
    "2027-01-31"
   ],
-  "019ed40e-7242-7223-9f8a-0a1ff3ab7ce9": [
-   "2027-01-10",
-   "2027-01-27",
-   "2027-01-29",
-   "2027-01-30"
-  ],
-  "019ed40e-1b58-71f4-ac6b-dbb5a9155263": [
-   "2027-01-10",
-   "2027-01-17",
-   "2027-01-24",
-   "2027-01-31"
+  "019ed40e-4d3d-71c5-824c-8fecacfcf092": [
+   "2027-01-10"
   ],
   "019ed40d-3791-73bc-b42f-0f3891497029": [
    "2027-01-10",
@@ -14090,8 +14294,15 @@
    "2027-01-10",
    "2027-01-24"
   ],
-  "01a24051-2629-73ce-9b4e-90824dd6e8e6": [
+  "01a2bd72-7d0e-72a0-aaed-1bb5c47a4645": [
+   "2027-01-10"
+  ],
+  "01a1832c-a6f8-709d-8823-4b2561d9ceae": [
+   "2027-01-10"
+  ],
+  "01a1826e-00c4-7177-bb31-23af1cf4d64d": [
    "2027-01-10",
+   "2027-01-16",
    "2027-01-30"
   ],
   "019ed40d-4d80-70bb-86fe-64af8b158a17": [
@@ -14099,14 +14310,35 @@
   ],
   "019ed40b-c1d0-7367-aff3-d77240e4c3ab": [
    "2027-01-10",
+   "2027-01-30",
+   "2027-02-06"
+  ],
+  "01a11565-34db-70bd-a456-6852b0b7716d": [
+   "2027-01-10",
+   "2027-01-22"
+  ],
+  "019ed40c-630d-734a-9a43-de5bbf6104ef": [
+   "2027-01-10"
+  ],
+  "019ed40e-7242-7223-9f8a-0a1ff3ab7ce9": [
+   "2027-01-10",
+   "2027-01-27",
+   "2027-01-29",
    "2027-01-30"
+  ],
+  "019ed40c-8572-7088-9467-6967f5e0a2d0": [
+   "2027-01-10",
+   "2027-01-28"
+  ],
+  "019ed40e-1b58-71f4-ac6b-dbb5a9155263": [
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-07"
   ],
   "019f83d6-847a-7197-91ab-4d929325dcfa": [
    "2027-01-11"
-  ],
-  "019ed40d-bc4d-726d-9903-d151d3a0e011": [
-   "2027-01-11",
-   "2027-01-31"
   ],
   "019f852f-0eae-7056-ba6d-b24ccba44947": [
    "2027-01-11",
@@ -14115,11 +14347,21 @@
    "2027-01-25",
    "2027-01-26"
   ],
-  "019ed40d-653d-704d-91eb-3b6978528f83": [
-   "2027-01-11"
+  "019ed40d-bc4d-726d-9903-d151d3a0e011": [
+   "2027-01-11",
+   "2027-01-31"
   ],
   "019ed40d-95c8-70ae-a9f3-26387f96dafe": [
    "2027-01-11"
+  ],
+  "019ed40d-653d-704d-91eb-3b6978528f83": [
+   "2027-01-11"
+  ],
+  "019ed40d-f6f4-700b-b24a-2e8f55bde83b": [
+   "2027-01-12",
+   "2027-01-13",
+   "2027-01-26",
+   "2027-01-27"
   ],
   "019f8958-8a95-7008-97e6-5fa922d8b002": [
    "2027-01-12",
@@ -14129,12 +14371,6 @@
   "01a15da4-983d-70bb-8aad-e994f8fd463a": [
    "2027-01-12",
    "2027-01-19"
-  ],
-  "019ed40d-f6f4-700b-b24a-2e8f55bde83b": [
-   "2027-01-12",
-   "2027-01-13",
-   "2027-01-26",
-   "2027-01-27"
   ],
   "01a1c582-5abe-70f3-8c0d-508d655108bf": [
    "2027-01-13",
@@ -14151,18 +14387,6 @@
    "2027-01-14",
    "2027-01-21"
   ],
-  "019ed40e-12c4-7324-bef9-5041db15e444": [
-   "2027-01-14"
-  ],
-  "019ed40d-9106-72fd-bd75-9e7697e2260b": [
-   "2027-01-14",
-   "2027-01-21",
-   "2027-01-28"
-  ],
-  "01a181c1-590f-7355-b66a-7b0ed89cc62b": [
-   "2027-01-14",
-   "2027-01-23"
-  ],
   "019ed40e-91a5-71d3-9a6f-969639ca2df1": [
    "2027-01-14"
   ],
@@ -14171,9 +14395,17 @@
    "2027-01-23",
    "2027-01-31"
   ],
-  "019ed40c-f1c5-734f-b0a0-cc44f81865a5": [
-   "2027-01-15",
+  "019ed40e-12c4-7324-bef9-5041db15e444": [
+   "2027-01-14"
+  ],
+  "01a181c1-590f-7355-b66a-7b0ed89cc62b": [
+   "2027-01-14",
    "2027-01-23"
+  ],
+  "019ed40d-9106-72fd-bd75-9e7697e2260b": [
+   "2027-01-14",
+   "2027-01-21",
+   "2027-01-28"
   ],
   "01a18866-fd99-71f1-95e7-177274e4c288": [
    "2027-01-15",
@@ -14181,12 +14413,37 @@
    "2027-01-29",
    "2027-02-05"
   ],
+  "01a23b4b-3890-7313-8a47-dcedd54ca657": [
+   "2027-01-15"
+  ],
+  "01a1a22a-d642-713a-9a41-f99aa7a506fa": [
+   "2027-01-15",
+   "2027-01-23"
+  ],
+  "019ed40b-f0fe-7130-ab05-37f054d82161": [
+   "2027-01-15",
+   "2027-01-29"
+  ],
+  "019ed40d-4839-73d8-8281-6044a3ea39ad": [
+   "2027-01-15",
+   "2027-01-23"
+  ],
+  "019ed40c-4907-71d7-a4d0-33b210d323e5": [
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29"
+  ],
+  "019ed40c-f1c5-734f-b0a0-cc44f81865a5": [
+   "2027-01-15",
+   "2027-01-23"
+  ],
   "019ed40b-fa79-72ba-a9cb-b925749bd02a": [
    "2027-01-15",
    "2027-01-23"
   ],
-  "01a23b4b-3890-7313-8a47-dcedd54ca657": [
-   "2027-01-15"
+  "019ed40d-3e9e-72b4-80cf-6c8942d4f6ad": [
+   "2027-01-15",
+   "2027-01-23"
   ],
   "01a1a0df-0e7e-7169-a19d-58f30da591a7": [
    "2027-01-15"
@@ -14198,28 +14455,18 @@
    "2027-01-15",
    "2027-01-29"
   ],
-  "019ed40d-3e9e-72b4-80cf-6c8942d4f6ad": [
-   "2027-01-15",
-   "2027-01-23"
-  ],
-  "019ed40c-4907-71d7-a4d0-33b210d323e5": [
-   "2027-01-15",
-   "2027-01-22",
-   "2027-01-29"
-  ],
-  "019ed40d-4839-73d8-8281-6044a3ea39ad": [
-   "2027-01-15",
-   "2027-01-23"
-  ],
-  "019ed40b-f0fe-7130-ab05-37f054d82161": [
-   "2027-01-15",
-   "2027-01-29"
-  ],
-  "01a1a22a-d642-713a-9a41-f99aa7a506fa": [
-   "2027-01-15",
-   "2027-01-23"
+  "01a2bd69-21ab-737d-bb69-2feda53cdc8a": [
+   "2027-01-16"
   ],
   "019ed40c-a69d-72ac-858c-812cc389809d": [
+   "2027-01-16",
+   "2027-01-29"
+  ],
+  "019ed40e-1183-72d1-acf1-e8919fdf39bd": [
+   "2027-01-16",
+   "2027-01-30"
+  ],
+  "019ed40c-4fc8-7103-89f3-aaf405f3a0d9": [
    "2027-01-16",
    "2027-01-29"
   ],
@@ -14229,7 +14476,7 @@
   "019ed40d-d21f-72be-a7cd-ae04def00f8f": [
    "2027-01-16"
   ],
-  "019ed40e-d6a6-71b7-b511-fe650d14d190": [
+  "019ed40b-a81a-70de-af2f-0ee57c817cb4": [
    "2027-01-16"
   ],
   "01a0c9cc-c396-735b-b13b-d207a06b242f": [
@@ -14237,60 +14484,14 @@
    "2027-01-22",
    "2027-01-24"
   ],
-  "01a15a1e-97d3-70a0-a814-1d536f20cc4a": [
-   "2027-01-16",
-   "2027-01-22"
-  ],
-  "019ed40e-75fd-73cc-a4ae-7479fccf3a0b": [
-   "2027-01-16"
-  ],
-  "01a2bd69-21ab-737d-bb69-2feda53cdc8a": [
-   "2027-01-16"
-  ],
   "01a23c64-1058-7028-bc8f-8c3664ff2c4f": [
    "2027-01-16",
    "2027-01-21"
   ],
-  "019ed40d-293c-7007-8729-ba33127d14bb": [
+  "019ed40e-d6a6-71b7-b511-fe650d14d190": [
    "2027-01-16"
   ],
   "019ed40d-d2d0-7073-ae04-3b95278c529c": [
-   "2027-01-16"
-  ],
-  "019ed40c-4fc8-7103-89f3-aaf405f3a0d9": [
-   "2027-01-16",
-   "2027-01-29"
-  ],
-  "01a1c4e6-6d4f-7326-80b1-483ffa67dca0": [
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40e-1183-72d1-acf1-e8919fdf39bd": [
-   "2027-01-16",
-   "2027-01-30"
-  ],
-  "01a0f1f2-e52b-70a4-a137-3836b95c2b6c": [
-   "2027-01-16",
-   "2027-01-23"
-  ],
-  "019ed40e-6317-7024-bf27-b9c9af54d866": [
-   "2027-01-16"
-  ],
-  "019fd699-7a82-7282-995e-2afa8863a378": [
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40b-a81a-70de-af2f-0ee57c817cb4": [
-   "2027-01-16"
-  ],
-  "019f19e0-fc29-7346-b97c-6bf9f979d379": [
-   "2027-01-16",
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40d-c6bc-739b-b1f1-98d6d6f2763d": [
    "2027-01-16"
   ],
   "01a27e4e-4e2e-7328-a1ea-9ca02c9c1cd7": [
@@ -14299,37 +14500,78 @@
    "2027-01-24",
    "2027-01-30"
   ],
-  "019ed40d-4c47-7197-aeb2-8a436cc8d722": [
-   "2027-01-17"
+  "019fd699-7a82-7282-995e-2afa8863a378": [
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
   ],
-  "019ed40e-161b-732a-9207-3e09eb6c861e": [
-   "2027-01-17",
+  "019ed40e-6317-7024-bf27-b9c9af54d866": [
+   "2027-01-16"
+  ],
+  "019ed40d-c6bc-739b-b1f1-98d6d6f2763d": [
+   "2027-01-16"
+  ],
+  "019ed40e-75fd-73cc-a4ae-7479fccf3a0b": [
+   "2027-01-16"
+  ],
+  "01a15a1e-97d3-70a0-a814-1d536f20cc4a": [
+   "2027-01-16",
    "2027-01-22"
   ],
-  "019fff55-afa3-72e8-b84b-98b01a9145fe": [
-   "2027-01-17",
-   "2027-01-24",
-   "2027-01-31"
+  "01a0f1f2-e52b-70a4-a137-3836b95c2b6c": [
+   "2027-01-16",
+   "2027-01-23"
   ],
-  "019ed40d-229c-716f-b67d-43ca35d88377": [
-   "2027-01-17"
+  "019f19e0-fc29-7346-b97c-6bf9f979d379": [
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30",
+   "2027-02-06"
   ],
-  "01a0b55a-409e-70d5-ba6e-4580839a4c90": [
-   "2027-01-17",
-   "2027-01-24"
+  "01a1c4e6-6d4f-7326-80b1-483ffa67dca0": [
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-30"
+  ],
+  "019ed40d-293c-7007-8729-ba33127d14bb": [
+   "2027-01-16"
   ],
   "019ed40c-dd89-72a4-a10b-a03465cc1f7b": [
    "2027-01-17",
    "2027-01-24",
    "2027-01-31"
   ],
-  "01a11aab-7c54-705f-91d5-6ed55feb8db9": [
+  "01a1a0c2-ee81-73cb-957a-b1fd719c51ea": [
    "2027-01-17"
+  ],
+  "01a2984f-d7a9-7170-9849-57f221325453": [
+   "2027-01-17",
+   "2027-01-24"
+  ],
+  "019ed40d-4c47-7197-aeb2-8a436cc8d722": [
+   "2027-01-17"
+  ],
+  "019fff55-afa3-72e8-b84b-98b01a9145fe": [
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-31",
+   "2027-02-07"
+  ],
+  "01a24060-2a46-7145-ade6-207921f40044": [
+   "2027-01-17"
+  ],
+  "019ed40d-229c-716f-b67d-43ca35d88377": [
+   "2027-01-17"
+  ],
+  "019ed40e-161b-732a-9207-3e09eb6c861e": [
+   "2027-01-17",
+   "2027-01-22"
   ],
   "019ed40d-7ea0-70ff-83f3-45aea603e206": [
    "2027-01-17"
   ],
-  "01a2984f-d7a9-7170-9849-57f221325453": [
+  "01a0b55a-409e-70d5-ba6e-4580839a4c90": [
    "2027-01-17",
    "2027-01-24"
   ],
@@ -14337,10 +14579,7 @@
    "2027-01-17",
    "2027-01-30"
   ],
-  "01a1a0c2-ee81-73cb-957a-b1fd719c51ea": [
-   "2027-01-17"
-  ],
-  "01a24060-2a46-7145-ade6-207921f40044": [
+  "01a11aab-7c54-705f-91d5-6ed55feb8db9": [
    "2027-01-17"
   ],
   "019ed40c-7cab-70df-b5ad-efa138129916": [
@@ -14363,58 +14602,88 @@
   "01a1ab5c-d980-7270-aaa6-d44b47268c3c": [
    "2027-01-20"
   ],
-  "019ed40d-5ed1-730a-b921-f0cc7a29d90f": [
-   "2027-01-21"
+  "019ed40e-0125-73fb-a76c-04bbdbf03c54": [
+   "2027-01-21",
+   "2027-01-31"
   ],
   "01a18710-5f97-72b7-90ab-26dc603d94a5": [
    "2027-01-21",
    "2027-02-04"
   ],
-  "019ed40e-0125-73fb-a76c-04bbdbf03c54": [
-   "2027-01-21",
-   "2027-01-31"
-  ],
   "01a298ed-431b-72a0-b86f-edb4c84c5466": [
    "2027-01-21"
   ],
-  "01a181ee-7897-7391-9335-ff52d10bcc0e": [
-   "2027-01-22",
-   "2027-01-23"
+  "019ed40d-5ed1-730a-b921-f0cc7a29d90f": [
+   "2027-01-21"
+  ],
+  "019ed40c-b492-709c-8595-7ed836161893": [
+   "2027-01-22"
   ],
   "019ed40d-fddd-700d-8371-7dea89a48dbe": [
    "2027-01-22",
    "2027-02-05"
   ],
-  "019ed40c-b168-729e-84e0-a4037590018c": [
-   "2027-01-22"
-  ],
   "019ed40d-81e8-7244-9c83-6cd627b564c8": [
    "2027-01-22",
    "2027-01-28"
   ],
-  "019ed40b-ffc6-701e-baed-223cbb8d8922": [
-   "2027-01-22"
-  ],
-  "019ed40c-b492-709c-8595-7ed836161893": [
+  "019ed40c-b168-729e-84e0-a4037590018c": [
    "2027-01-22"
   ],
   "01a111a0-3e35-7395-a4ba-b909158fcc00": [
    "2027-01-22",
    "2027-01-25"
   ],
+  "01a181ee-7897-7391-9335-ff52d10bcc0e": [
+   "2027-01-22",
+   "2027-01-23"
+  ],
+  "019ed40b-ffc6-701e-baed-223cbb8d8922": [
+   "2027-01-22"
+  ],
   "019ed40e-93c2-7275-9d8e-8fb5f1898a34": [
    "2027-01-22"
   ],
-  "01a2375c-2622-7126-9490-a67c2b89bab0": [
+  "01a27f5f-1698-71ea-bb5a-273e43b746ee": [
    "2027-01-23"
   ],
-  "019ed40d-46d4-70f9-992a-1e5c6a2ce28c": [
+  "019ed40c-eccb-7237-ba87-78afe535d7f9": [
    "2027-01-23"
+  ],
+  "019ed40e-b426-7241-900b-b81b10b93984": [
+   "2027-01-23"
+  ],
+  "019fcc35-a315-706d-94fe-3c2883519e43": [
+   "2027-01-23"
+  ],
+  "019ed40c-7d46-7004-8008-c7d3600528a5": [
+   "2027-01-23",
+   "2027-01-27"
+  ],
+  "019ed40d-21d9-73be-916f-4c9453451054": [
+   "2027-01-23",
+   "2027-01-30"
   ],
   "019ed40c-9a26-7192-8eee-f2a3a641ca90": [
    "2027-01-23"
   ],
-  "019ed40c-eccb-7237-ba87-78afe535d7f9": [
+  "01a2375c-2622-7126-9490-a67c2b89bab0": [
+   "2027-01-23"
+  ],
+  "019ed40c-b72e-73dc-9c26-662f7448ff47": [
+   "2027-01-23",
+   "2027-01-31"
+  ],
+  "019ed40d-46d4-70f9-992a-1e5c6a2ce28c": [
+   "2027-01-23"
+  ],
+  "01a144bd-6c2c-7299-a93b-526b53e13b24": [
+   "2027-01-23"
+  ],
+  "01a18360-d1c7-7363-84ab-f88e1cc3704e": [
+   "2027-01-23"
+  ],
+  "019ed40d-b099-733b-bdbe-3772812ad93c": [
    "2027-01-23"
   ],
   "019ed40e-a234-73c1-a0b7-f9dd7590a026": [
@@ -14426,90 +14695,61 @@
   "01a181cc-cb87-701e-9336-81d063c73ad6": [
    "2027-01-23"
   ],
-  "019ed40d-b099-733b-bdbe-3772812ad93c": [
-   "2027-01-23"
-  ],
-  "019fcc35-a315-706d-94fe-3c2883519e43": [
-   "2027-01-23"
-  ],
-  "01a18360-d1c7-7363-84ab-f88e1cc3704e": [
-   "2027-01-23"
-  ],
-  "019ed40e-b426-7241-900b-b81b10b93984": [
-   "2027-01-23"
-  ],
-  "01a144bd-6c2c-7299-a93b-526b53e13b24": [
-   "2027-01-23"
-  ],
-  "019ed40d-21d9-73be-916f-4c9453451054": [
-   "2027-01-23",
-   "2027-01-30"
-  ],
-  "019ed40c-7d46-7004-8008-c7d3600528a5": [
-   "2027-01-23",
-   "2027-01-27"
-  ],
-  "019ed40c-b72e-73dc-9c26-662f7448ff47": [
-   "2027-01-23",
-   "2027-01-31"
-  ],
-  "01a27f5f-1698-71ea-bb5a-273e43b746ee": [
-   "2027-01-23"
-  ],
-  "01a2bc10-fe18-7356-9ffa-7d11ccd4f979": [
-   "2027-01-24"
-  ],
-  "019ed40e-561c-73a8-a5c6-14319aa15a23": [
-   "2027-01-24"
-  ],
-  "01a13f2f-48c8-732d-943f-2e65c8d1e3c0": [
-   "2027-01-24"
-  ],
-  "019f4ab7-e1d6-7038-9d8c-d244279bb39f": [
+  "019ed40d-dd51-72b4-8272-49a7b9cf448e": [
    "2027-01-24"
   ],
   "019ed40d-dfc5-71bb-9117-46fe21b8411d": [
    "2027-01-24"
   ],
-  "019ed40d-44ab-71cc-8daf-4b1e68cea61c": [
+  "01a23c5f-7a5e-726f-839b-9e3548cd1eb8": [
+   "2027-01-24"
+  ],
+  "019f4ab7-e1d6-7038-9d8c-d244279bb39f": [
+   "2027-01-24"
+  ],
+  "019ed40d-3452-7327-aff9-f1c3ce5efac7": [
+   "2027-01-24"
+  ],
+  "01a2405d-95b0-7212-8fa4-2799f65e031c": [
+   "2027-01-24"
+  ],
+  "01a13afc-84e1-704a-9d66-92e329f434b0": [
+   "2027-01-24"
+  ],
+  "01a01f69-511b-718d-b12b-76967db1c07b": [
+   "2027-01-24"
+  ],
+  "019ed40e-561c-73a8-a5c6-14319aa15a23": [
+   "2027-01-24"
+  ],
+  "019ed40d-7770-725e-92d2-edf706cff975": [
+   "2027-01-24"
+  ],
+  "01a2bc10-fe18-7356-9ffa-7d11ccd4f979": [
+   "2027-01-24"
+  ],
+  "01a1a114-341c-70d0-9de1-8e1ceef2565a": [
    "2027-01-24"
   ],
   "01a1d5d0-ce6a-73e0-abef-0a50979b7bc6": [
    "2027-01-24",
    "2027-01-31"
   ],
-  "01a2405d-95b0-7212-8fa4-2799f65e031c": [
-   "2027-01-24"
-  ],
-  "019ed40d-3452-7327-aff9-f1c3ce5efac7": [
-   "2027-01-24"
-  ],
-  "01a1a114-341c-70d0-9de1-8e1ceef2565a": [
+  "019ed40d-44ab-71cc-8daf-4b1e68cea61c": [
    "2027-01-24"
   ],
   "01a2a23d-5041-736f-bd49-eb286490b497": [
    "2027-01-24"
   ],
-  "019ed40d-dd51-72b4-8272-49a7b9cf448e": [
-   "2027-01-24"
-  ],
-  "01a13afc-84e1-704a-9d66-92e329f434b0": [
-   "2027-01-24"
-  ],
-  "01a23c5f-7a5e-726f-839b-9e3548cd1eb8": [
-   "2027-01-24"
-  ],
-  "019ed40d-7770-725e-92d2-edf706cff975": [
-   "2027-01-24"
-  ],
-  "01a01f69-511b-718d-b12b-76967db1c07b": [
+  "01a13f2f-48c8-732d-943f-2e65c8d1e3c0": [
    "2027-01-24"
   ],
   "019ed40b-fc72-728c-939f-aecc7f6240b4": [
    "2027-01-24"
   ],
   "019ed40d-c44e-717e-96f3-3d8e3dcc475d": [
-   "2027-01-25"
+   "2027-01-25",
+   "2027-02-08"
   ],
   "01a158e7-3ff9-706e-abcd-dae1cf245958": [
    "2027-01-25"
@@ -14517,41 +14757,43 @@
   "01a23c5c-7769-7234-af40-8cbb070d792d": [
    "2027-01-26"
   ],
-  "019f8475-a1c6-7318-9deb-30769718b415": [
-   "2027-01-26"
-  ],
   "01a1a0ce-a091-723f-9048-325883c34bed": [
    "2027-01-26"
   ],
+  "019f8475-a1c6-7318-9deb-30769718b415": [
+   "2027-01-26",
+   "2027-02-09"
+  ],
   "01a2361d-2e56-739c-92bd-a2842a2066e1": [
    "2027-01-27"
-  ],
-  "019ed40e-3881-7027-acbf-6b9dddb6276d": [
-   "2027-01-28"
   ],
   "01a183b3-88f1-7266-b107-b3cffa6e4b24": [
    "2027-01-28",
    "2027-01-31"
   ],
-  "019ed40c-081c-739a-be3e-de8692ad6b1c": [
-   "2027-01-28"
+  "019fff90-3337-7188-a9f7-c7cd2fea4524": [
+   "2027-01-28",
+   "2027-02-04",
+   "2027-02-11"
   ],
   "019ed40e-b836-738a-a1ff-118c2283e4db": [
    "2027-01-28",
    "2027-01-30"
   ],
-  "019fff90-3337-7188-a9f7-c7cd2fea4524": [
-   "2027-01-28",
-   "2027-02-04"
+  "019ed40c-081c-739a-be3e-de8692ad6b1c": [
+   "2027-01-28"
   ],
-  "01a207b1-025a-7093-a94e-d270da5420cd": [
-   "2027-01-29"
+  "019ed40e-3881-7027-acbf-6b9dddb6276d": [
+   "2027-01-28"
   ],
   "01a2405b-1b9f-70a4-af33-a157267f885a": [
    "2027-01-29",
    "2027-01-30"
   ],
-  "019ed40e-866d-7328-a6e5-e391adf8c52f": [
+  "019ed40d-d434-72f6-b91f-323733c3f7f4": [
+   "2027-01-29"
+  ],
+  "01a207b1-025a-7093-a94e-d270da5420cd": [
    "2027-01-29"
   ],
   "019ed40d-e61e-73c1-a2e5-d01977ac5672": [
@@ -14560,14 +14802,8 @@
   "019ed40d-44d6-722e-b46f-fea7292d3c1d": [
    "2027-01-29"
   ],
-  "019ed40d-d434-72f6-b91f-323733c3f7f4": [
+  "019ed40e-866d-7328-a6e5-e391adf8c52f": [
    "2027-01-29"
-  ],
-  "01a0b53e-7dfb-7204-8032-5dc0b25e9b0b": [
-   "2027-01-30"
-  ],
-  "019ed40d-d9f4-7219-ba1e-dc6fc98671ac": [
-   "2027-01-30"
   ],
   "019ed40e-5728-7233-bd4f-62ab78ba5bde": [
    "2027-01-30"
@@ -14575,55 +14811,61 @@
   "019ed40e-ab6c-73f3-b786-d92909587a41": [
    "2027-01-30"
   ],
-  "01a181d0-505a-70de-bdbe-9d9a3d13479a": [
+  "019ed40c-5cd6-7016-a830-cf0ebc14fe17": [
    "2027-01-30"
   ],
   "019ed40d-c3b2-7078-887b-f3056a6b552b": [
    "2027-01-30"
   ],
-  "01a23b5e-2676-7206-aeac-6623a04fe549": [
+  "019ed40d-3ce5-70c1-be4f-6f48508ab224": [
    "2027-01-30"
   ],
   "019ed40e-4f7c-723a-a8d5-94b176f43bd9": [
    "2027-01-30"
   ],
+  "019ed40d-d9f4-7219-ba1e-dc6fc98671ac": [
+   "2027-01-30"
+  ],
+  "01a181d0-505a-70de-bdbe-9d9a3d13479a": [
+   "2027-01-30"
+  ],
   "01a12077-3c6e-7201-89d3-2f967358d607": [
    "2027-01-30"
   ],
-  "019ed40c-5cd6-7016-a830-cf0ebc14fe17": [
+  "01a0b53e-7dfb-7204-8032-5dc0b25e9b0b": [
    "2027-01-30"
   ],
   "019ed40d-98aa-7116-992a-db0652ab30a3": [
    "2027-01-30"
   ],
-  "019ed40d-3ce5-70c1-be4f-6f48508ab224": [
+  "019ed40e-0089-722e-a231-4384d3c14a2c": [
    "2027-01-30"
   ],
-  "019ed40e-0089-722e-a231-4384d3c14a2c": [
+  "01a23b5e-2676-7206-aeac-6623a04fe549": [
    "2027-01-30"
   ],
   "01a13ef3-12a0-7264-bf9d-b8317bca03b0": [
    "2027-01-31"
   ],
-  "019ed40c-7f53-72c0-b4dd-6be1ad97ca7a": [
-   "2027-01-31"
-  ],
-  "019fd69f-b2c1-7353-acf2-6da5ee42a133": [
-   "2027-01-31"
-  ],
-  "01a24053-d58b-7228-a035-b79c9215cc84": [
-   "2027-01-31"
-  ],
-  "019ed40c-4bb8-7229-93f6-6c2723c15b0f": [
-   "2027-01-31"
-  ],
-  "01a11192-6460-70f2-a862-8b42bc8cf758": [
+  "019ed40d-f873-70ed-8787-ee4995dae285": [
    "2027-01-31"
   ],
   "019ed40c-0296-7030-b94d-f7e7224ee25e": [
    "2027-01-31"
   ],
-  "019ed40d-f873-70ed-8787-ee4995dae285": [
+  "019ed40c-4bb8-7229-93f6-6c2723c15b0f": [
+   "2027-01-31"
+  ],
+  "019ed40c-7f53-72c0-b4dd-6be1ad97ca7a": [
+   "2027-01-31"
+  ],
+  "01a24053-d58b-7228-a035-b79c9215cc84": [
+   "2027-01-31"
+  ],
+  "019fd69f-b2c1-7353-acf2-6da5ee42a133": [
+   "2027-01-31"
+  ],
+  "01a11192-6460-70f2-a862-8b42bc8cf758": [
    "2027-01-31"
   ],
   "01a23274-da42-72aa-9739-d405739f1382": [
@@ -14633,17 +14875,42 @@
    "2027-02-02"
   ],
   "019ed40d-dff3-72b4-a2e7-5a78238e6607": [
-   "2027-02-05"
+   "2027-02-05",
+   "2027-02-09"
+  ],
+  "019ed40d-674a-7394-b421-23e620b11ac8": [
+   "2027-02-06"
+  ],
+  "019ed40e-51bb-72d0-aae4-9faf25201d47": [
+   "2027-02-06"
+  ],
+  "01a2bdbe-194d-727e-8e64-40cb097d6555": [
+   "2027-02-06"
+  ],
+  "019ed40d-af5f-712c-a56e-d3c6d3ead740": [
+   "2027-02-06"
+  ],
+  "01a29dd2-9e84-71bc-942d-b6a51666daab": [
+   "2027-02-08"
+  ],
+  "019f6f71-53e8-707d-a834-cf694aebebbf": [
+   "2027-02-08"
+  ],
+  "019ed40c-4221-733a-8c78-e018c35ca64a": [
+   "2027-02-10"
+  ],
+  "01a090c5-2e66-7082-8bec-afac79bffcd3": [
+   "2027-02-12"
   ]
  },
- "horizon": "2027-02-05",
- "days_at": "2026-12-28T17:39:36.514529+00:00",
+ "horizon": "2027-02-12",
+ "days_at": "2026-12-28T18:40:04.733222+00:00",
  "baseline_done": true,
  "fever": [
   {
    "title": "The Jury Experience - Muerte por IA",
    "score": 8,
-   "count": 553,
+   "count": 548,
    "url": "https://feverup.com/m/369296",
    "n": "jury experience muerte por ia",
    "nv": "palacio prensa"
@@ -15009,20 +15276,20 @@
    "nv": "urban underground club"
   },
   {
-   "title": "P*tos Lunes",
-   "score": 9.6,
-   "count": 12,
-   "url": "https://feverup.com/m/637082",
-   "n": "p tos lunes",
-   "nv": "espacio gran via"
-  },
-  {
    "title": "¡RIE HASTA LLORAR!: Los Mejores Monólogos de Madrid",
    "score": 8.8,
    "count": 18,
    "url": "https://feverup.com/m/673059",
    "n": "rie hasta llorar mejores monologos",
    "nv": "gran teatro pavon"
+  },
+  {
+   "title": "P*tos Lunes",
+   "score": 9.6,
+   "count": 12,
+   "url": "https://feverup.com/m/637082",
+   "n": "p tos lunes",
+   "nv": "espacio gran via"
   },
   {
    "title": "Bingo, El gran Bingo Drag en Ya´sta Club",
@@ -15073,20 +15340,20 @@
    "nv": "soho club"
   },
   {
-   "title": "Drag Saturdays en Lola 09: brunch, bingo y drag queens",
-   "score": 9.0,
-   "count": 1158,
-   "url": "https://feverup.com/m/91959",
-   "n": "drag saturdays lola 09 brunch bingo drag queens",
-   "nv": "lola 09"
-  },
-  {
    "title": "Eva Soriano - DISFRUTONA",
    "score": 9.4,
    "count": 52,
    "url": "https://feverup.com/m/320613",
    "n": "eva soriano disfrutona",
    "nv": "gran teatro caixabank principe pio"
+  },
+  {
+   "title": "Drag Saturdays en Lola 09: brunch, bingo y drag queens",
+   "score": 9.0,
+   "count": 1158,
+   "url": "https://feverup.com/m/91959",
+   "n": "drag saturdays lola 09 brunch bingo drag queens",
+   "nv": "lola 09"
   },
   {
    "title": "Monólogos en La Parroquia del Humor",
@@ -15161,78 +15428,6 @@
    "nv": "tablao manuela"
   },
   {
-   "title": "Éxtasis Cabaret Show",
-   "score": 9.2,
-   "count": 17,
-   "url": "https://feverup.com/m/631965",
-   "n": "extasis cabaret",
-   "nv": "axel hotel"
-  },
-  {
-   "title": "Jaque a lo imposible en la Sala Houdini",
-   "score": 9.6,
-   "count": 70,
-   "url": "https://feverup.com/m/182701",
-   "n": "jaque a lo imposible sala houdini",
-   "nv": "sala houdini"
-  },
-  {
-   "title": "Bingo Drag en Forajido Bar & Disco",
-   "score": 9.0,
-   "count": 23,
-   "url": "https://feverup.com/m/478395",
-   "n": "bingo drag forajido bar disco",
-   "nv": "forajido bar disco"
-  },
-  {
-   "title": "THE ROYAL GAG ORCHESTRA - YLLANA",
-   "score": 7.6,
-   "count": 5,
-   "url": "https://feverup.com/m/701158",
-   "n": "royal gag orchestra yllana",
-   "nv": "gran teatro caixabank principe pio"
-  },
-  {
-   "title": "Fantasía (bebés)",
-   "score": 10,
-   "count": 7,
-   "url": "https://feverup.com/m/663955",
-   "n": "fantasia",
-   "nv": "escalera jacob"
-  },
-  {
-   "title": "Sal de mi mente",
-   "score": 9.6,
-   "count": 33,
-   "url": "https://feverup.com/m/662268",
-   "n": "sal mi mente",
-   "nv": "escalera jacob"
-  },
-  {
-   "title": "Red Flag - Paula Púa",
-   "score": 8.8,
-   "count": 11,
-   "url": "https://feverup.com/m/594794",
-   "n": "red flag paula pua",
-   "nv": "soho club"
-  },
-  {
-   "title": "Hamlet",
-   "score": 9.8,
-   "count": 133,
-   "url": "https://feverup.com/m/121059",
-   "n": "hamlet",
-   "nv": "teatro victoria"
-  },
-  {
-   "title": "Tampoco es para tanto, en Huertas",
-   "score": 8.8,
-   "count": 5,
-   "url": "https://feverup.com/m/349074",
-   "n": "tampoco es para tanto huertas",
-   "nv": "parroquia humor"
-  },
-  {
    "title": "El Conde Montecristo",
    "score": 9.8,
    "count": 39,
@@ -15241,28 +15436,12 @@
    "nv": "teatro victoria"
   },
   {
-   "title": "BinGO! La noche de Nicole",
-   "score": 8.8,
-   "count": 18,
-   "url": "https://feverup.com/m/631964",
-   "n": "bingo noche nicole",
-   "nv": "axel hotel"
-  },
-  {
-   "title": "Cüá. El show de impro más ganso",
-   "score": 9.6,
-   "count": 24,
-   "url": "https://feverup.com/m/71005",
-   "n": "cua impro mas ganso",
+   "title": "Hamlet",
+   "score": 9.8,
+   "count": 133,
+   "url": "https://feverup.com/m/121059",
+   "n": "hamlet",
    "nv": "teatro victoria"
-  },
-  {
-   "title": "Soltera y entera en Madrid",
-   "score": 8.8,
-   "count": 10,
-   "url": "https://feverup.com/m/500299",
-   "n": "soltera entera",
-   "nv": "soho club"
   },
   {
    "title": "Bodas de sangre - Microclásico",
@@ -15345,20 +15524,68 @@
    "nv": "espacio gran via"
   },
   {
-   "title": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
-   "score": 8.8,
-   "count": 4366,
-   "url": "https://feverup.com/m/708013",
-   "n": "formula 1 lenovo gran premio espana",
-   "nv": "madring"
-  },
-  {
    "title": "GENERALI Hexagon Cup - Madrid 2027",
    "score": 9.2,
    "count": 645,
    "url": "https://feverup.com/m/777589",
    "n": "generali hexagon cup",
    "nv": "caja magica"
+  },
+  {
+   "title": "Naturaleza Encendida: Alicia en el País de las Maravillas",
+   "score": 7.4,
+   "count": 710,
+   "url": "https://feverup.com/m/789470",
+   "n": "naturaleza encendida alicia pais maravillas",
+   "nv": "real jardin botanico complutense"
+  },
+  {
+   "title": "Pista de Hielo Westfield Parquesur by Javier Fernández",
+   "score": 8,
+   "count": 142,
+   "url": "https://feverup.com/m/845579",
+   "n": "pista hielo westfield parquesur by javier fernandez",
+   "nv": "centro comercial westfield parquesur"
+  },
+  {
+   "title": "Museo Legends: The Home of Football",
+   "score": 9.0,
+   "count": 1421,
+   "url": "https://feverup.com/m/600820",
+   "n": "museo legends home of football",
+   "nv": "legends home of football"
+  },
+  {
+   "title": "SkyMas: Christmas Drone Shows en el Hipódromo de la Zarzuela",
+   "score": 9.0,
+   "count": 1050,
+   "url": "https://feverup.com/m/813044",
+   "n": "skymas christmas drone shows hipodromo zarzuela",
+   "nv": "hipodromo zarzuela"
+  },
+  {
+   "title": "Red Flag - Paula Púa",
+   "score": 8.8,
+   "count": 11,
+   "url": "https://feverup.com/m/594794",
+   "n": "red flag paula pua",
+   "nv": "soho club"
+  },
+  {
+   "title": "Tampoco es para tanto, en Huertas",
+   "score": 8.8,
+   "count": 5,
+   "url": "https://feverup.com/m/349074",
+   "n": "tampoco es para tanto huertas",
+   "nv": "parroquia humor"
+  },
+  {
+   "title": "Soltera y entera en Madrid",
+   "score": 8.8,
+   "count": 10,
+   "url": "https://feverup.com/m/500299",
+   "n": "soltera entera",
+   "nv": "soho club"
   },
   {
    "title": "Tarot Comedy",
@@ -15449,6 +15676,14 @@
    "nv": "parroquia humor"
   },
   {
+   "title": "THE ROYAL GAG ORCHESTRA - YLLANA",
+   "score": 7.6,
+   "count": 5,
+   "url": "https://feverup.com/m/701158",
+   "n": "royal gag orchestra yllana",
+   "nv": "gran teatro caixabank principe pio"
+  },
+  {
    "title": "¡A Todo Ritmo!",
    "score": 9.8,
    "count": 14,
@@ -15463,6 +15698,38 @@
    "url": "https://feverup.com/m/632004",
    "n": "new york new york vive exitos broadway",
    "nv": "espacio gran via"
+  },
+  {
+   "title": "FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA 2027",
+   "score": 8.8,
+   "count": 4366,
+   "url": "https://feverup.com/m/708013",
+   "n": "formula 1 lenovo gran premio espana",
+   "nv": "madring"
+  },
+  {
+   "title": "Jaque a lo imposible en la Sala Houdini",
+   "score": 9.6,
+   "count": 70,
+   "url": "https://feverup.com/m/182701",
+   "n": "jaque a lo imposible sala houdini",
+   "nv": "sala houdini"
+  },
+  {
+   "title": "Fantasía (bebés)",
+   "score": 10,
+   "count": 7,
+   "url": "https://feverup.com/m/663955",
+   "n": "fantasia",
+   "nv": "escalera jacob"
+  },
+  {
+   "title": "Sal de mi mente",
+   "score": 9.6,
+   "count": 33,
+   "url": "https://feverup.com/m/662268",
+   "n": "sal mi mente",
+   "nv": "escalera jacob"
   },
   {
    "title": "El Rey de Trébol - Magia de cerca en la Sala Houdini",
@@ -15601,6 +15868,14 @@
    "nv": "canibal fabrica"
   },
   {
+   "title": "Cüá. El show de impro más ganso",
+   "score": 9.6,
+   "count": 24,
+   "url": "https://feverup.com/m/71005",
+   "n": "cua impro mas ganso",
+   "nv": "teatro victoria"
+  },
+  {
    "title": "El psicólogo del humor",
    "score": 9.4,
    "count": 10,
@@ -15623,38 +15898,6 @@
    "url": "https://feverup.com/m/631987",
    "n": "impro impar ver detalles",
    "nv": ""
-  },
-  {
-   "title": "Naturaleza Encendida: Alicia en el País de las Maravillas",
-   "score": 7.4,
-   "count": 708,
-   "url": "https://feverup.com/m/789470",
-   "n": "naturaleza encendida alicia pais maravillas",
-   "nv": "real jardin botanico complutense"
-  },
-  {
-   "title": "Pista de Hielo Westfield Parquesur by Javier Fernández",
-   "score": 8,
-   "count": 143,
-   "url": "https://feverup.com/m/845579",
-   "n": "pista hielo westfield parquesur by javier fernandez",
-   "nv": "centro comercial westfield parquesur"
-  },
-  {
-   "title": "Museo Legends: The Home of Football",
-   "score": 9.0,
-   "count": 1429,
-   "url": "https://feverup.com/m/600820",
-   "n": "museo legends home of football",
-   "nv": "legends home of football"
-  },
-  {
-   "title": "SkyMas: Christmas Drone Shows en el Hipódromo de la Zarzuela",
-   "score": 7.8,
-   "count": 216,
-   "url": "https://feverup.com/m/813044",
-   "n": "skymas christmas drone shows hipodromo zarzuela",
-   "nv": "hipodromo zarzuela"
   }
  ],
  "godot": [
@@ -19739,6 +19982,26 @@
   "https://www.abonoteatro.com/programacion#ruta-de-senderismo-interpretativo-valle-de-cuelgamuros-plaza-ayuntamiento-de-peguerinos": {
    "v": 4,
    "at": "2026-12-28T17:39:36.514529+00:00",
+   "entry": null
+  },
+  "https://www.abonoteatro.com/programacion#comedia-en-chamberi-bleco-club": {
+   "v": 4,
+   "at": "2026-12-28T18:40:04.733222+00:00",
+   "entry": null
+  },
+  "https://www.abonoteatro.com/programacion#mama-ya-no-paga-el-alquiler-bleco-club": {
+   "v": 4,
+   "at": "2026-12-28T18:40:04.733222+00:00",
+   "entry": null
+  },
+  "https://www.abonoteatro.com/programacion#buenazo-bleco-club": {
+   "v": 4,
+   "at": "2026-12-28T18:40:04.733222+00:00",
+   "entry": null
+  },
+  "https://www.abonoteatro.com/programacion#paseo-meditacion-madrid-rio-metro-marques-de-vadillo": {
+   "v": 4,
+   "at": "2026-12-28T18:40:04.733222+00:00",
    "entry": null
   }
  },

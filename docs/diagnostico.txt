@@ -1,10 +1,10 @@
-Actualizado: 2026-12-28T17:39:36.514529+00:00
+Actualizado: 2026-12-28T18:40:04.733222+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
 Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos de Atrápalo: 2485 espectáculos (guardados hace menos de 24 h)
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
-Catálogo: 2485 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 2485 fichas. Eventos por enlazar: 4. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
@@ -31,13 +31,12 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (23)
+COINCIDENCIAS APROXIMADAS (22)
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
-Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
@@ -56,7 +55,7 @@ Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdi
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (312)
+EVENTOS SIN NOTA (317)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -85,6 +84,7 @@ Baby y Boomer [La Bruja Canalla]
 Baby y Boomer! [La Otra Movida]
 Barrancas De Burujon El Cañon Del Colorado De Toledo [Bar El Refugio De Las Barrancas]
 Bingo Risa [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
+Buenazo [Bleco Club]
 CALLES QUE VAN A DAR AL MAR [Teatro De Las Aguas]
 CONCIERTO DE SALSA CUBANA con William Vivanco [Sala La Imaginaria]
 COSAS DE AUTISTA [Parada 42]
@@ -100,6 +100,7 @@ Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
 Cinesa España [Cinesa]
 Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)]
 Comedia A Las 6 [La Parroquia Del Humor]
+Comedia En Chamberí [Bleco Club]
 Con Monty Y A Lo Loco [Sala Houdini]
 Cosas de autista [La Otra Movida]
 Cosas de autista [La Parroquia Del Humor]
@@ -141,6 +142,7 @@ Estupefacto [La Bruja Canalla]
 Estupefacto [La Otra Movida]
 Están Todos Aquí [Sojo Laboratorio Teatral]
 Experiencia con caballos y equinoterapia [Calle Del Cedro, 301D Las Navas del Marqués]
+Extasis, Erotic Gay Cabaret Show [Axel Hotel Madrid]
 FIN DE IMPRO [Collage Burlesque]
 GEN X [Teatro Arlequín Gran Vía]
 GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO [Recinto Ferial De Alcobendas]
@@ -210,6 +212,7 @@ Magicomedia [Collage Burlesque]
 Mago Krestón [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Malasaña Comedy Show [La Parroquia Del Humor]
 Mamá Ya No Paga El Alquiler En Parroquia Del Humor [La Parroquia Del Humor]
+Mamá Ya No Paga El Alquiler [Bleco Club]
 Manu El Gamba En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Mari ¿Qué? [La Parroquia Del Humor]
 Mari¿Qué? [La Otra Movida]
@@ -246,6 +249,7 @@ PATRICIA DONN - A CUERDA Y TACÓN [Gran Teatro Pavón]
 PISTA DE HIELO DE SUEÑARGANDA [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 Palomitas Open Mic [La Otra Movida]
 Paradiso [La Parroquia Del Humor]
+Paseo + Meditación Madrid Rio [Metro Marqués De Vadillo]
 Piénsatelo Bien [Sala Houdini]
 Plan B [Sala Komodia]
 Protocolo [Teatro De Las Aguas]
@@ -370,5 +374,8 @@ Zanahoria [Parada 42]
 ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
-Ruta De Senderismo Interpretativo: Valle De Cuelgamuros [Plaza Ayuntamiento De Peguerinos] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (4)
+Buenazo [Bleco Club] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Comedia En Chamberí [Bleco Club] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Mamá Ya No Paga El Alquiler [Bleco Club] -> «Mamá ya no paga el alquiler - (La Terraza de Madriz)» [Terraza de Madriz]: sala distinta (Bleco Club ≠ Terraza de Madriz) | «Mamá ya no paga el alquiler, en Huertas» [La Parroquia del Humor]: sala distinta (Bleco Club ≠ La Parroquia del Humor)
+Paseo + Meditación Madrid Rio [Metro Marqués De Vadillo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
