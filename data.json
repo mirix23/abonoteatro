@@ -9476,6 +9476,25 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#cine-yelmo-espana-cine-yelmo": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#cine-yelmo-espana-cine-yelmo",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-a555-7036-9e06-4e139560cafa",
+   "title": "Cine Yelmo España",
+   "text": "Cine Yelmo España Cine Yelmo Cine",
+   "category": "Cine",
+   "categories": [
+    "Cine"
+   ],
+   "province": "",
+   "start": "",
+   "end": "",
+   "venue": "Cine Yelmo",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019edfe8-a1d5-72c4-a5c2-b0b13151865f%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T08:42:07.644994+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#cinesa-espana-cinesa": {
    "days": [],
    "href": "https://www.abonoteatro.com/programacion#cinesa-espana-cinesa",
@@ -15931,16 +15950,16 @@
    "imdb_at": "2026-12-27T10:59:47.790618+00:00"
   },
   "cine yelmo espana": {
-   "at": "2026-12-23T10:08:22.346593+00:00",
+   "at": "2026-12-28T08:42:07.644994+00:00",
    "srcs": [],
    "orig": "",
    "year": null,
    "title": "Cine Yelmo España",
    "diag": [
-    "búsqueda: HTTP 403, título de la página «Un momento…»",
+    "búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare»",
     "0 enlaces a fichas en los resultados, 0 candidatas"
    ],
-   "imdb_at": "2026-12-27T10:59:47.790618+00:00"
+   "imdb_at": "2026-12-28T08:42:07.644994+00:00"
   },
   "cinesa espana": {
    "at": "2026-12-27T10:59:47.790618+00:00",
@@ -20252,5 +20271,5 @@
    "ok": false
   }
  },
- "atra_list_try": "2026-12-28T07:07:19.840859+00:00"
+ "atra_list_try": "2026-12-28T08:42:07.644994+00:00"
 }

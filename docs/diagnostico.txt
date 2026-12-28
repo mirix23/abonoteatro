@@ -1,17 +1,19 @@
-Actualizado: 2026-12-28T07:07:19.840859+00:00
+Actualizado: 2026-12-28T08:42:07.644994+00:00
 
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 258. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 262. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
 
-Películas en Abonoteatro: 17. Con nota de alguna fuente: 3.
+Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
+IMDb: 1 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+Cine Yelmo España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 El Director -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 El Gato Con Sombrero -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -55,7 +57,7 @@ Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdi
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (270)
+EVENTOS SIN NOTA (271)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -93,6 +95,7 @@ Calla!!! [Parada 42]
 Callas En Concierto [Gran Teatro Caixabank Príncipe Pío]
 Carlos Martínez- Monólogo [La Butaca Amarilla]
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
+Cine Yelmo España [Cine Yelmo]
 Cinesa España [Cinesa]
 Comedia A Las 6 [La Parroquia Del Humor]
 Con Monty Y A Lo Loco [Sala Houdini]
@@ -327,7 +330,7 @@ Zanahoria [Parada 42]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (258)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (262)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado, En Huertas [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -446,6 +449,7 @@ Luis Álvarez - El Despertar [Gran Teatro Caixabank Príncipe Pío] -> ninguna f
 Luis Álvarez- Qué Razón Tenía Mi Padre [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 MAGALLANES ELCANO [Teatro Serrano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 MI ÚLTIMA NOCHE CON SARA MONTIEL [Teatro Serrano] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Madame Blablasky [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Maestrissimo - Yllana [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magia A Lo Loco [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Magia De Cerca…Muy De Cerca [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -490,9 +494,11 @@ Paradiso [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo ti
 Piénsatelo Bien [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Plan B [Sala Komodia] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Protocolo [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Puro Imposible [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Puzzle: El Show Que Te Hará Cuestionarte La Realidad [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 RUTA SENDERISTA ZARZALEJO A SILLA DE FELIPE II [Iglesia Nuestra Señora De La Asunción (Zarzalejo)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Reiniciando [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruta Por Chinchón [Convento De Las Clarisas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -522,6 +528,7 @@ Surfeando marrones [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene
 Sweet Space Museum – Diciembre [Sweet Space Museum] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sweet Space Museum – Enero [Sweet Space Museum] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Swing Machine Orchestra [Sala Galileo Galilei] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 TOC [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 TODO INCLUIDO [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 TOLEDO NAVIDEÑO [Plaza De Zocodover (Toledo)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
