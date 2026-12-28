@@ -1,16 +1,17 @@
-Actualizado: 2026-12-28T08:42:07.644994+00:00
+Actualizado: 2026-12-28T10:46:17.796863+00:00
 
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 34 fichas con nota
 Lista de espectáculos: 3 páginas seguidas bloqueadas; se detiene
 Lista de espectáculos de Atrápalo: 1 de 53 páginas leídas, 50 espectáculos
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
 AVISO: el catálogo de Atrápalo solo tiene 50 fichas (lectura bloqueada o incompleta): los resultados 'no encontrado' no se guardan
-Catálogo: 50 fichas. Eventos por enlazar: 262. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Catálogo: 50 fichas. Eventos por enlazar: 285. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': ninguna
 
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-IMDb: 1 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cine Yelmo España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -32,13 +33,12 @@ Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «A
 
 =====
 
-COINCIDENCIAS APROXIMADAS (23)
+COINCIDENCIAS APROXIMADAS (22)
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
-Atrápalo: «Circo Quiros - Esencia» [Circo Quirós (Junto Cc Isla Azul)]  ≈  «Circo Quirós presenta Esencia»
 Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
@@ -50,14 +50,14 @@ Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa u
 Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parece, en La Latina»
 Atrápalo: «Te lo digo con cariño» [La Bruja Canalla]  ≈  «Te lo digo con cariño, en La Latina»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
-Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
+Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
 Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdini»
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (271)
+EVENTOS SIN NOTA (293)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -94,9 +94,12 @@ Calla!!! [La Otra Movida]
 Calla!!! [Parada 42]
 Callas En Concierto [Gran Teatro Caixabank Príncipe Pío]
 Carlos Martínez- Monólogo [La Butaca Amarilla]
+Chap Magic : La Magia De Got Talent [Teatro Escondido Gran Vía]
+Chorro Grande la Granja de San Ildefonso [Parking Publico San Ildefonso]
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
 Cine Yelmo España [Cine Yelmo]
 Cinesa España [Cinesa]
+Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)]
 Comedia A Las 6 [La Parroquia Del Humor]
 Con Monty Y A Lo Loco [Sala Houdini]
 Cosas de autista [La Otra Movida]
@@ -127,13 +130,16 @@ En La Penumbra [Sala Komodia]
 En Toledo: Cinesur Luz Del Tajo [Centro Comercial Luz Del Tajo]
 En Vélez-Málaga: Mk2 Cinesur El Ingenio [Mk2 Cinesur El Ingenio]
 Entrada Exposiciones Caixaforum Madrid [Caixaforum Madrid]
+Entre romanos y borbones: las calzadas históricas de Cercedilla [Estacion de Tren de Cercedilla]
 Escuchad y aprended [La Bruja Canalla]
 Especialistos [La Otra Movida]
 Especialistos, En Atocha [Parada 42]
 Esto Es Hollywood [Espacio Gran Vía]
 Estupefacto [La Bruja Canalla]
 Estupefacto [La Otra Movida]
+Experiencia con caballos y equinoterapia [Calle Del Cedro, 301D Las Navas del Marqués]
 FIN DE IMPRO [Collage Burlesque]
+GEN X [Teatro Arlequín Gran Vía]
 GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO [Recinto Ferial De Alcobendas]
 GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas]
 Golden Crooner [Espacio Gran Vía]
@@ -147,6 +153,7 @@ Impro Impar Show [Axel Hotel Madrid]
 Iphonsi Desconectado [Teatro Escondido Gran Vía]
 Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía]
 Jamona [La Otra Movida]
+Jardines y fuentes de la Granja de San Ildefonso [Parking Publico San Ildefonso]
 Joe Monty. Magia Y Humor Muy De Cerca [Sala Houdini]
 Jorge Bedoya - Las Manos [Gran Teatro Caixabank Príncipe Pío]
 Juanete Deltó En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
@@ -241,7 +248,6 @@ Romance - Homenaje A Luis Miguel [Espacio Gran Vía]
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo]
 Ruta Por Chinchón [Convento De Las Clarisas]
-SIN PREJUICIO [Teatro De Las Aguas]
 SOLTERO Y ENTERO [Teatro De Las Aguas]
 SOLTERONAS [Espacio Broadway]
 Salvador Dali Infinito [Palacio De Gaviria]
@@ -257,6 +263,7 @@ Soy un Kiwi [La Bruja Canalla]
 Sucio [La Bruja Canalla]
 Sucio [La Otra Movida]
 Sucio [La Parroquia Del Humor]
+Sujétame el micrófono [La Bruja Canalla]
 Super Duper [La Bruja Canalla]
 Super Duper [La Otra Movida]
 Super Duper: Un Monólogo De Mario Velasco [La Parroquia Del Humor]
@@ -285,13 +292,26 @@ Tampoco es para tanto [La Bruja Canalla]
 Tati Cruz [La Butaca Amarilla]
 Te lo digo con cariño [La Otra Movida]
 Te quiero… pero no es lo mismo [Parada 42]
+Tinder Sorpresa [Teatro Arlequín Gran Vía]
 Tortitas VIPS [VIPS MADRID]
+Tour Amorios De La Realeza - Madrid [Fuente De Orfeo]
 Tour Complutum Ciudad Romana [Ciudad Romana De Complutum]
+Tour De Cine Y Series [Fuente De Orfeo]
+Tour Del Coto Al Jardín: La Casa De Campo Y Jardines Del Palacio Real [Puente Del Rey]
 Tour Ecos Del Toledo Desconocido [Plaza De Zocodover (Toledo)]
 Tour Gincana Judería De Toledo [Plaza De El Salvador]
+Tour Guiado Por Alcalá De Henares [Plaza De La Puerta De Madrid]
 Tour Jardines Del Capricho [Entrada Jardines Del Capricho]
+Tour Misterios Y Leyendas De Madrid [Fuente De Orfeo]
+Tour Por El Madrid Del Siglo De Oro [Fuente De Orfeo]
+Tour Por El Madrid Masónico [Fuente De Orfeo]
+Tour Por El Parque Del Retiro [Puerta Real (Retiro)]
+Tour Por El Pasaje De La Luz - Madrid [Plaza Cibeles (Puerta Del Ayuntamiento)]
 Tour Por Las Esculturas De Mariano Benlliure [Monumento A Goya]
+Tour Por San Lorenzo Del Escorial [Ayuntamiento De San Lorenzo De El Escorial]
 Tour Toletum [Plaza De Zocodover (Toledo)]
+Tour de las Calles de Madrid: Gran Vía y su entorno [Plaza del Rey]
+Tour por el Madrid de la Inquisición [Fuente De Orfeo]
 Trifulca [La Otra Movida]
 Trifulca [Parada 42]
 Un Argentino En Madrid [La Otra Movida]
@@ -320,6 +340,7 @@ Yo solita [La Bruja Canalla]
 Yo solo quería un pancito [La Bruja Canalla]
 Yo, Ya De Chemi Moreno [La Otra Movida]
 Yo, Ya De Chemi Moreno [La Parroquia Del Humor]
+Zanahoria [La Bruja Canalla]
 Zanahoria [La Otra Movida]
 Zanahoria [La Parroquia Del Humor]
 Zanahoria [Parada 42]
@@ -328,9 +349,10 @@ Zanahoria [Parada 42]
 ¡Esto es un monólogo! [La Bruja Canalla]
 ¿LOCA , YO? [Espacio Broadway]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
+ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (262)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (285)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 100% Jurado, En Huertas [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -364,7 +386,10 @@ Calla!!! [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas
 Calla!!! [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Callas En Concierto [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Carlos Martínez- Monólogo [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Chap Magic : La Magia De Got Talent [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Chorro Grande la Granja de San Ildefonso [Parking Publico San Ildefonso] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Comedia A Las 6 [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Con Monty Y A Lo Loco [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Cosas de autista [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -389,14 +414,17 @@ El Tardeo De La Comedia [La Otra Movida] -> ninguna ficha del catálogo de Atrá
 El Trainer [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 En La Penumbra [Sala Komodia] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Entrada Exposiciones Caixaforum Madrid [Caixaforum Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Entre romanos y borbones: las calzadas históricas de Cercedilla [Estacion de Tren de Cercedilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Escuchad y aprended [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Especialistos [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Especialistos, En Atocha [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Estupefacto [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Estupefacto [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Experiencia con caballos y equinoterapia [Calle Del Cedro, 301D Las Navas del Marqués] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Extasis, Erotic Gay Cabaret Show [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 FIN DE IMPRO [Collage Burlesque] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Fugaz, Por Javier Luxor [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+GEN X [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO [Recinto Ferial De Alcobendas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 GRAN CIRCO HOLIDAY - SUEÑOS BAJO LA CARPA [Recinto Ferial De Alcobendas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 HISTÓRICAS PERDIDAS [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -408,6 +436,7 @@ Impro Impar Show [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo
 Iphonsi Y Sus Múltiples Aplicaciones [Teatro Escondido Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Jamona [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Jaque A Lo Imposible [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Jardines y fuentes de la Granja de San Ildefonso [Parking Publico San Ildefonso] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Joe Monty. Magia Y Humor Muy De Cerca [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Jorge Bedoya - Las Manos [Gran Teatro Caixabank Príncipe Pío] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Juanete Deltó En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -502,12 +531,12 @@ Reiniciando [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo ti
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Ruta Por Chinchón [Convento De Las Clarisas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-SIN PREJUICIO [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 SOLTERO Y ENTERO [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 SOLTERONAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Salvador Dali Infinito [Palacio De Gaviria] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Semen [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Servicio De Habitaciones [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Si No Lo Veo, No Lo Creo [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sin Secuelas Aparentes [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sin Secuelas Aparentes [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sin Secuelas Aparentes [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -518,6 +547,7 @@ Soy un Kiwi [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene
 Sucio [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sucio [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sucio [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Sujétame el micrófono [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Super Duper [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Super Duper [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Super Duper: Un Monólogo De Mario Velasco [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -546,13 +576,26 @@ Tarot Comedy [Espacio Gran Vía] -> ninguna ficha del catálogo de Atrápalo tie
 Tati Cruz [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Te lo digo con cariño [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Te quiero… pero no es lo mismo [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tinder Sorpresa [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tortitas VIPS [VIPS MADRID] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Amorios De La Realeza - Madrid [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tour Complutum Ciudad Romana [Ciudad Romana De Complutum] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour De Cine Y Series [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Del Coto Al Jardín: La Casa De Campo Y Jardines Del Palacio Real [Puente Del Rey] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tour Ecos Del Toledo Desconocido [Plaza De Zocodover (Toledo)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tour Gincana Judería De Toledo [Plaza De El Salvador] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Guiado Por Alcalá De Henares [Plaza De La Puerta De Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tour Jardines Del Capricho [Entrada Jardines Del Capricho] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Misterios Y Leyendas De Madrid [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Por El Madrid Del Siglo De Oro [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Por El Madrid Masónico [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Por El Parque Del Retiro [Puerta Real (Retiro)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Por El Pasaje De La Luz - Madrid [Plaza Cibeles (Puerta Del Ayuntamiento)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tour Por Las Esculturas De Mariano Benlliure [Monumento A Goya] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour Por San Lorenzo Del Escorial [Ayuntamiento De San Lorenzo De El Escorial] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Tour Toletum [Plaza De Zocodover (Toledo)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour de las Calles de Madrid: Gran Vía y su entorno [Plaza del Rey] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Tour por el Madrid de la Inquisición [Fuente De Orfeo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Trifulca [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Trifulca [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Un Argentino En Madrid [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -581,6 +624,7 @@ Yo solita [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene e
 Yo solo quería un pancito [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Yo, Ya De Chemi Moreno [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Yo, Ya De Chemi Moreno [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+Zanahoria [La Bruja Canalla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Zanahoria [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Zanahoria [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Zanahoria [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -592,4 +636,5 @@ Zanahoria [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas pal
 ¿LOCA , YO? [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 ¿Quién Teme Al Lobo Feroz? [Off Latina] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 ¿Y SI FUNCIONA? [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
