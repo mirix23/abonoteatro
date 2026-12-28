@@ -1,4 +1,4 @@
-Actualizado: 2026-12-28T19:42:35.716315+00:00
+Actualizado: 2026-12-28T20:31:37.732061+00:00
 
 Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
@@ -108,7 +108,6 @@ Distopia Y Astigmatismo En La Parroquia Del Humor [La Parroquia Del Humor]
 Distopía y astigmatismo [La Bruja Canalla]
 Divas, Un Homenaje A Las Grandes Voces [Espacio Gran Vía]
 Divorciados Al Borde De Un Ataque De Nervios [Teatro De Las Aguas]
-Dos Gordos muy Grasiosos [La Bruja Canalla]
 EL ÚLTIMO ENSAYO DE LISÍSTRATA [Teatro Serrano]
 ELLAS [Espacio Broadway]
 ESCANDALO! [Espacio Gran Vía]
@@ -209,6 +208,7 @@ Malasaña Comedy Show [La Parroquia Del Humor]
 Mamá Ya No Paga El Alquiler En Parroquia Del Humor [La Parroquia Del Humor]
 Mamá Ya No Paga El Alquiler [Bleco Club]
 Manu El Gamba En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
+Manuel Alcalde - Close Fiction (un show de magia de cerca) [Sala Houdini]
 Mari ¿Qué? [La Parroquia Del Humor]
 Mari¿Qué? [La Otra Movida]
 Mari¿Qué? [Parada 42]

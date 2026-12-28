@@ -534,7 +534,7 @@
    ],
    "province": "Madrid",
    "start": "2019-09-05",
-   "end": "2027-01-02",
+   "end": "2026-12-30",
    "venue": "Teatro Arlequín Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2bc2c-fb6f-73ae-8743-726174af832c%252Fraw&w=384&q=75",
    "first_seen": "2026-12-28T10:46:17.796863+00:00",
@@ -1530,6 +1530,54 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
+   "days": [
+    "2026-12-30",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
+   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
+   "title": "CÓMICOS CENSURADOS",
+   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Teatro / Teatro Musical",
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-26",
+   "end": "2027-01-31",
+   "venue": "Collage Burlesque",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.0,
+    "count": 6,
+    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 6.0,
+     "count": 6,
+     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#la-leyenda-del-unicornio-teatro-jana": {
    "days": [
     "2026-12-30",
@@ -1591,39 +1639,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
-   "days": [
-    "2026-12-30",
-    "2027-02-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019febf0-e203-7282-af6b-32d478797490",
-   "title": "¡NO ABRAS LAS PUERTA!",
-   "text": "¡NO ABRAS LAS PUERTA! Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-10-07",
-   "end": "2027-03-31",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f551-ad5a-732a-bb5a-d417054b56d6%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 1.0,
-    "count": 0,
-    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#historicas-perdidas-teatro-de-las-aguas": {
    "days": [
     "2026-12-30",
@@ -1673,54 +1688,6 @@
    "first_seen": "2026-12-26T14:26:50.996790+00:00",
    "rating": null,
    "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque": {
-   "days": [
-    "2026-12-30",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#comicos-censurados-collage-burlesque",
-   "url": "https://www.abonoteatro.com/evento/01a0cf31-12ce-714d-9776-12b70bdfaff8",
-   "title": "CÓMICOS CENSURADOS",
-   "text": "CÓMICOS CENSURADOS Collage Burlesque Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Teatro / Teatro Musical",
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-26",
-   "end": "2027-01-31",
-   "venue": "Collage Burlesque",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0cf34-eb44-72b1-8db1-0e5b96033470%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.0,
-    "count": 6,
-    "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 6.0,
-     "count": 6,
-     "url": "https://www.atrapalo.com/entradas/comicos-censurados_e4955142/"
-    }
-   ]
   },
   "https://www.abonoteatro.com/programacion#fin-de-impro-collage-burlesque": {
    "days": [
@@ -2434,36 +2401,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#toc-espacio-broadway": {
-   "days": [
-    "2027-01-08",
-    "2027-01-13",
-    "2027-01-15",
-    "2027-01-20",
-    "2027-01-22",
-    "2027-01-27",
-    "2027-01-29",
-    "2027-02-03",
-    "2027-02-05",
-    "2027-02-12"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#toc-espacio-broadway",
-   "url": "https://www.abonoteatro.com/evento/019fd69d-7fd4-707f-ba8c-0d6f6d30293a",
-   "title": "TOC",
-   "text": "TOC Espacio Broadway Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-08-28",
-   "end": "2027-03-26",
-   "venue": "Espacio Broadway",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fd69d-0659-7004-87ff-8079ea8ca4fb%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#las-kellys-off-latina": {
    "days": [
     "2027-01-08",
@@ -2634,6 +2571,36 @@
    "venue": "Teatro De Las Aguas",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eff61-2e4a-721a-b15d-0266d9723c8a%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#toc-espacio-broadway": {
+   "days": [
+    "2027-01-08",
+    "2027-01-13",
+    "2027-01-15",
+    "2027-01-20",
+    "2027-01-22",
+    "2027-01-27",
+    "2027-01-29",
+    "2027-02-03",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#toc-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019fd69d-7fd4-707f-ba8c-0d6f6d30293a",
+   "title": "TOC",
+   "text": "TOC Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-08-28",
+   "end": "2027-03-26",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019fd69d-0659-7004-87ff-8079ea8ca4fb%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
    "rating": null,
    "ratings": []
   },
@@ -3073,6 +3040,39 @@
      "score": 6.0,
      "count": 6,
      "url": "https://www.atrapalo.com/entradas/magic-tributo-a-disney_e4952043/"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway": {
+   "days": [
+    "2026-12-30",
+    "2027-02-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#no-abras-las-puerta-espacio-broadway",
+   "url": "https://www.abonoteatro.com/evento/019febf0-e203-7282-af6b-32d478797490",
+   "title": "¡NO ABRAS LAS PUERTA!",
+   "text": "¡NO ABRAS LAS PUERTA! Espacio Broadway Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-10-07",
+   "end": "2027-03-31",
+   "venue": "Espacio Broadway",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1f551-ad5a-732a-bb5a-d417054b56d6%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 1.0,
+    "count": 0,
+    "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/no-abras-la-puerta_e4952106/"
     }
    ]
   },
@@ -4199,29 +4199,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
-   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
-   "title": "Mágicas Navidades + Ice Festival",
-   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
-   "category": "Parque Temático / Exposición",
-   "categories": [
-    "Parque Temático / Exposición"
-   ],
-   "province": "Madrid",
-   "start": "2026-11-14",
-   "end": "2026-12-30",
-   "venue": "Parque Mágicas Navidades",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-22T16:41:04.085228+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#salvador-dali-infinito-palacio-de-gaviria": {
    "days": [
     "2026-12-29",
@@ -4376,6 +4353,29 @@
    "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18c15-59eb-7090-bebf-0e57dbf6ad4d%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magicas-navidades-ice-festival-parque-magicas-navidades",
+   "url": "https://www.abonoteatro.com/evento/01a17c91-e28f-7129-8963-6fbb1e74ba1f",
+   "title": "Mágicas Navidades + Ice Festival",
+   "text": "Mágicas Navidades + Ice Festival Parque Mágicas Navidades Parque Temático / Exposición",
+   "category": "Parque Temático / Exposición",
+   "categories": [
+    "Parque Temático / Exposición"
+   ],
+   "province": "Madrid",
+   "start": "2026-11-14",
+   "end": "2026-12-30",
+   "venue": "Parque Mágicas Navidades",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a17c8f-b961-73cf-8650-8ef69cdb2dee%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-22T16:41:04.085228+00:00",
    "rating": null,
    "ratings": []
   },
@@ -4588,27 +4588,6 @@
    "end": "2027-01-31",
    "venue": "La Bruja Canalla",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c3ae-cf8a-7328-bfa9-94d9a4dcd5b8%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
-  "https://www.abonoteatro.com/programacion#dos-gordos-muy-grasiosos-la-bruja-canalla": {
-   "days": [
-    "2026-12-30"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#dos-gordos-muy-grasiosos-la-bruja-canalla",
-   "url": "https://www.abonoteatro.com/evento/01a0c848-a556-7019-b0cc-69e970302fac",
-   "title": "Dos Gordos muy Grasiosos",
-   "text": "Dos Gordos muy Grasiosos La Bruja Canalla Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-25",
-   "end": "2026-12-30",
-   "venue": "La Bruja Canalla",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a0c848-079a-7025-9d2d-0f68bae3e802%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -8828,29 +8807,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
-   "days": [
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-06"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-ece2-703a-bb34-880e770a69a0",
-   "title": "Historias Desde El Magi-Allá 2.0.",
-   "text": "Historias Desde El Magi-Allá 2.0. Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2022-04-20",
-   "end": "2027-01-06",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65b-803d-739b-b110-e042d37c8c4e%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
    "days": [
     "2026-12-29",
@@ -8883,6 +8839,25 @@
      "url": "https://www.atrapalo.com/entradas/alucinante_e4844145/"
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
+   "days": [],
+   "href": "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-19d3-72c1-b723-8db5308e005e",
+   "title": "Manuel Alcalde - Close Fiction (un show de magia de cerca)",
+   "text": "Manuel Alcalde - Close Fiction (un show de magia de cerca) Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2023-07-01",
+   "end": "2026-12-29",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e10-710e-716b-a862-8ab08543f4b0%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T20:31:37.732061+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#chap-magic-la-magia-de-got-talent-teatro-escondido-gran-via": {
    "days": [
@@ -9005,6 +8980,29 @@
      "approx": true
     }
    ]
+  },
+  "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
+   "days": [
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-06"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-ece2-703a-bb34-880e770a69a0",
+   "title": "Historias Desde El Magi-Allá 2.0.",
+   "text": "Historias Desde El Magi-Allá 2.0. Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2022-04-20",
+   "end": "2027-01-06",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65b-803d-739b-b110-e042d37c8c4e%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#joe-monty-magia-y-humor-muy-de-cerca-sala-houdini": {
    "days": [
