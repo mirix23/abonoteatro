@@ -1,11 +1,6 @@
-Actualizado: 2026-12-28T18:40:04.733222+00:00
+Actualizado: 2026-12-28T19:42:35.716315+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
-Listados de Atrápalo: 35 fichas con nota
-Lista de espectáculos de Atrápalo: 2485 espectáculos (guardados hace menos de 24 h)
-Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
-Catálogo: 2485 fichas. Eventos por enlazar: 4. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
-Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
+Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
 
 =====
 
@@ -48,8 +43,8 @@ Atrápalo: «3 patas pa un banco» [La Parroquia Del Humor]  ≈  «3 patas pa u
 Atrápalo: «No es lo que parece» [La Bruja Canalla]  ≈  «No es lo que parece, en La Latina»
 Atrápalo: «Te lo digo con cariño» [La Bruja Canalla]  ≈  «Te lo digo con cariño, en La Latina»
 Fever: «Si No Lo Veo, No Lo Creo» [Sala Houdini]  ≈  «Si no lo veo, no lo creo en la Sala Houdini»
-Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
 Fever: «El Rey De Trebol - Magia De Cerca» [Sala Houdini]  ≈  «El Rey de Trébol - Magia de cerca en la Sala Houdini»
+Fever: «Jaque A Lo Imposible» [Sala Houdini]  ≈  «Jaque a lo imposible en la Sala Houdini»
 Fever: «Las Encantadoras Ilusiones» [La Caníbal Fábrica De Cerveza]  ≈  «Espectáculo de magia, Las encantadoras ilusiones»
 Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdini»
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
@@ -374,8 +369,4 @@ Zanahoria [Parada 42]
 ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (4)
-Buenazo [Bleco Club] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Comedia En Chamberí [Bleco Club] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Mamá Ya No Paga El Alquiler [Bleco Club] -> «Mamá ya no paga el alquiler - (La Terraza de Madriz)» [Terraza de Madriz]: sala distinta (Bleco Club ≠ Terraza de Madriz) | «Mamá ya no paga el alquiler, en Huertas» [La Parroquia del Humor]: sala distinta (Bleco Club ≠ La Parroquia del Humor)
-Paseo + Meditación Madrid Rio [Metro Marqués De Vadillo] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)

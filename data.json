@@ -489,30 +489,6 @@
   "https://www.abonoteatro.com/programacion#zanahoria-parada-42"
  ],
  "items": {
-  "https://www.abonoteatro.com/programacion#tinder-sorpresa-teatro-arlequin-gran-via": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#tinder-sorpresa-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-aeda-736f-8b44-7d4fb4e00e95",
-   "title": "Tinder Sorpresa",
-   "text": "Tinder Sorpresa Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2019-09-05",
-   "end": "2027-01-02",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2bc2c-fb6f-73ae-8743-726174af832c%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-28T10:46:17.796863+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#roscon-el-gran-espectaculo-de-la-navidad-gtm-espacio-la-vaguada": {
    "days": [
     "2026-12-29",
@@ -538,6 +514,30 @@
    "venue": "Gtm - Espacio La Vaguada",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2bcc2-5a1d-72b8-a163-0463e55cc9b3%252Fraw&w=384&q=75",
    "first_seen": "2026-12-28T13:56:54.549674+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#tinder-sorpresa-teatro-arlequin-gran-via": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-02"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#tinder-sorpresa-teatro-arlequin-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-aeda-736f-8b44-7d4fb4e00e95",
+   "title": "Tinder Sorpresa",
+   "text": "Tinder Sorpresa Teatro Arlequín Gran Vía Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2019-09-05",
+   "end": "2027-01-02",
+   "venue": "Teatro Arlequín Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2bc2c-fb6f-73ae-8743-726174af832c%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T10:46:17.796863+00:00",
    "rating": null,
    "ratings": []
   },
@@ -2936,38 +2936,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas": {
-   "days": [
-    "2027-01-27"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#dona-rosita-la-nuestra-teatro-de-las-aguas",
-   "url": "https://www.abonoteatro.com/evento/01a2361d-2e56-739c-92bd-a2842a2066e1",
-   "title": "DOÑA ROSITA LA NUESTRA",
-   "text": "DOÑA ROSITA LA NUESTRA Teatro De Las Aguas Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-02",
-   "end": "2027-01-27",
-   "venue": "Teatro De Las Aguas",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a2361c-7aa0-73e9-855a-ffe393b6a29c%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 5.0,
-    "count": 5,
-    "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 5.0,
-     "count": 5,
-     "url": "https://www.atrapalo.com/entradas/dona-rosita-la-nuestra_e4957062/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#ellas-espacio-broadway": {
    "days": [
     "2027-01-28",
@@ -3777,37 +3745,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
-   "days": [
-    "2026-12-30",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey",
-   "url": "https://www.abonoteatro.com/evento/01a181e0-141b-7392-8576-a5115d19e6e7",
-   "title": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD",
-   "text": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Infantil / Familiar",
-   "category": "Infantil / Familiar",
-   "categories": [
-    "Circo / Cabaret",
-    "Infantil / Familiar"
-   ],
-   "province": "Madrid",
-   "start": "2026-12-04",
-   "end": "2027-01-10",
-   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18826-20be-732b-9174-cd72a30380d7%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#circo-quiros-esencia-circo-quiros-junto-cc-isla-azul": {
    "days": [
     "2026-12-31",
@@ -3837,6 +3774,37 @@
    "end": "2027-02-07",
    "venue": "Circo Quirós (Junto Cc Isla Azul)",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1a0a0-a377-71b5-b331-c6c8672bf534%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey": {
+   "days": [
+    "2026-12-30",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#des-montando-la-navidad-circo-de-la-navidad-suenarganda-recinto-ferial-de-arganda-del-rey",
+   "url": "https://www.abonoteatro.com/evento/01a181e0-141b-7392-8576-a5115d19e6e7",
+   "title": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD",
+   "text": "(Des)montando la Navidad - CIRCO DE LA NAVIDAD SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY) Infantil / Familiar",
+   "category": "Infantil / Familiar",
+   "categories": [
+    "Circo / Cabaret",
+    "Infantil / Familiar"
+   ],
+   "province": "Madrid",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "venue": "SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a18826-20be-732b-9174-cd72a30380d7%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -4148,7 +4116,7 @@
    ],
    "province": "Madrid",
    "start": "2026-11-21",
-   "end": "2027-01-03",
+   "end": "2027-01-02",
    "venue": "Teatro Escondido Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1eef6-682f-7345-8177-81c1a0cc6c4c%252Fraw&w=384&q=75",
    "first_seen": "2026-12-24T17:34:32.404565+00:00",
@@ -4518,129 +4486,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
-   "title": "Huertas Comedy Open Mic",
-   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2025-06-02",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 6.2,
-    "count": 5,
-    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 1.0,
-     "count": 0,
-     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
-    },
-    {
-     "source": "Fever",
-     "score": 7.2,
-     "count": 5,
-     "url": "https://feverup.com/m/347165"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
-   "days": [
-    "2026-12-28",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
-   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
-   "title": "Los Monólogos De Huertas",
-   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
-   "category": "Monólogo",
-   "categories": [
-    "Monólogo"
-   ],
-   "province": "Madrid",
-   "start": "2024-12-27",
-   "end": "2027-01-31",
-   "venue": "La Parroquia Del Humor",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 8.2,
-    "count": 10,
-    "url": "https://feverup.com/m/362313"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 8.2,
-     "count": 10,
-     "url": "https://feverup.com/m/362313",
-     "approx": true
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#hechizos-open-mic-la-bruja-canalla": {
    "days": [
     "2026-12-28",
@@ -4914,6 +4759,129 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#huertas-comedy-open-mic-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-acdd-7004-a2b7-a784ed8cef89",
+   "title": "Huertas Comedy Open Mic",
+   "text": "Huertas Comedy Open Mic La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2025-06-02",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed5be-6fdd-725b-916f-35a03351a482%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 6.2,
+    "count": 5,
+    "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 1.0,
+     "count": 0,
+     "url": "https://www.atrapalo.com/entradas/huertas-comedy-open-mic_e4919504/"
+    },
+    {
+     "source": "Fever",
+     "score": 7.2,
+     "count": 5,
+     "url": "https://feverup.com/m/347165"
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor": {
+   "days": [
+    "2026-12-28",
+    "2026-12-30",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#los-monologos-de-huertas-la-parroquia-del-humor",
+   "url": "https://www.abonoteatro.com/evento/019ed40c-a297-7293-906b-6df6b7108097",
+   "title": "Los Monólogos De Huertas",
+   "text": "Los Monólogos De Huertas La Parroquia Del Humor Monólogo",
+   "category": "Monólogo",
+   "categories": [
+    "Monólogo"
+   ],
+   "province": "Madrid",
+   "start": "2024-12-27",
+   "end": "2027-01-31",
+   "venue": "La Parroquia Del Humor",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65d-8983-7020-a89c-a17759d9ed16%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 8.2,
+    "count": 10,
+    "url": "https://feverup.com/m/362313"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 8.2,
+     "count": 10,
+     "url": "https://feverup.com/m/362313",
+     "approx": true
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#palomitas-open-mic-la-otra-movida": {
    "days": [
@@ -8860,65 +8828,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
-   "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2027-01-04",
-    "2027-01-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-dcd8-72ab-b743-8c9da7192923",
-   "title": "Jaque A Lo Imposible",
-   "text": "Jaque A Lo Imposible Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2021-11-25",
-   "end": "2027-01-07",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed658-b480-7237-b9d3-c76cdaf02484%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 9.6,
-    "count": 70,
-    "url": "https://feverup.com/m/182701"
-   },
-   "ratings": [
-    {
-     "source": "Fever",
-     "score": 9.6,
-     "count": 70,
-     "url": "https://feverup.com/m/182701",
-     "approx": true
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
-   "days": [
-    "2026-12-28",
-    "2027-01-01",
-    "2027-01-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40b-dedc-709c-9288-b8708f96a6c7",
-   "title": "Piénsatelo Bien",
-   "text": "Piénsatelo Bien Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2021-12-23",
-   "end": "2027-01-07",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1349a-055d-71d2-93c4-24a78d2c3f70%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#historias-desde-el-magi-alla-2-0-sala-houdini": {
    "days": [
     "2026-12-29",
@@ -9061,6 +8970,42 @@
     }
    ]
   },
+  "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini": {
+   "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2027-01-04",
+    "2027-01-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#jaque-a-lo-imposible-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-dcd8-72ab-b743-8c9da7192923",
+   "title": "Jaque A Lo Imposible",
+   "text": "Jaque A Lo Imposible Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2021-11-25",
+   "end": "2027-01-07",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed658-b480-7237-b9d3-c76cdaf02484%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 9.6,
+    "count": 70,
+    "url": "https://feverup.com/m/182701"
+   },
+   "ratings": [
+    {
+     "source": "Fever",
+     "score": 9.6,
+     "count": 70,
+     "url": "https://feverup.com/m/182701",
+     "approx": true
+    }
+   ]
+  },
   "https://www.abonoteatro.com/programacion#joe-monty-magia-y-humor-muy-de-cerca-sala-houdini": {
    "days": [
     "2027-01-01",
@@ -9086,6 +9031,29 @@
    "end": "2027-03-26",
    "venue": "Sala Houdini",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed65e-9b9f-736e-9a4b-e948b1f33404%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini": {
+   "days": [
+    "2026-12-28",
+    "2027-01-01",
+    "2027-01-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#piensatelo-bien-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40b-dedc-709c-9288-b8708f96a6c7",
+   "title": "Piénsatelo Bien",
+   "text": "Piénsatelo Bien Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2021-12-23",
+   "end": "2027-01-07",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a1349a-055d-71d2-93c4-24a78d2c3f70%252Fraw&w=384&q=75",
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
@@ -9277,6 +9245,31 @@
    "rating": null,
    "ratings": []
   },
+  "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini": {
+   "days": [
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-07"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini",
+   "url": "https://www.abonoteatro.com/evento/019ed40e-1b58-71f4-ac6b-dbb5a9155263",
+   "title": "Magia De Cerca…Muy De Cerca",
+   "text": "Magia De Cerca…Muy De Cerca Sala Houdini Magia",
+   "category": "Magia",
+   "categories": [
+    "Magia"
+   ],
+   "province": "Madrid",
+   "start": "2023-10-15",
+   "end": "2027-06-27",
+   "venue": "Sala Houdini",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a08afe-bc07-735d-ad18-d5ccb0f78a49%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": null,
+   "ratings": []
+  },
   "https://www.abonoteatro.com/programacion#madame-blablasky-off-latina": {
    "days": [
     "2027-01-08",
@@ -9433,31 +9426,6 @@
      "approx": true
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini": {
-   "days": [
-    "2027-01-10",
-    "2027-01-17",
-    "2027-01-24",
-    "2027-01-31",
-    "2027-02-07"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#magia-de-cerca-muy-de-cerca-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-1b58-71f4-ac6b-dbb5a9155263",
-   "title": "Magia De Cerca…Muy De Cerca",
-   "text": "Magia De Cerca…Muy De Cerca Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2023-10-15",
-   "end": "2027-06-27",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a08afe-bc07-735d-ad18-d5ccb0f78a49%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#otras-magias-caperucita-la-bruja-canalla": {
    "days": [
