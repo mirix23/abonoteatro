@@ -1,4 +1,4 @@
-Actualizado: 2026-12-28T12:47:39.219292+00:00
+Actualizado: 2026-12-28T13:56:54.549674+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
 Listados de Atrápalo: 35 fichas con nota
@@ -58,7 +58,7 @@ Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdi
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (306)
+EVENTOS SIN NOTA (308)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -251,6 +251,7 @@ Paradiso [La Parroquia Del Humor]
 Piénsatelo Bien [Sala Houdini]
 Plan B [Sala Komodia]
 Protocolo [Teatro De Las Aguas]
+ROSCÓN, EL GRAN ESPECTACULO DE LA NAVIDAD [Gtm - Espacio La Vaguada]
 RUTA SENDERISTA ZARZALEJO A SILLA DE FELIPE II [Iglesia Nuestra Señora De La Asunción (Zarzalejo)]
 Ratones Al Ataque: Operación Navidad [Mk2 Palacio De Hielo]
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
@@ -359,6 +360,7 @@ Zanahoria [La Parroquia Del Humor]
 Zanahoria [Parada 42]
 ¡A clase de Rock! La historia de la música más rebelde [Sala Galileo Galilei]
 ¡Esto Es Un Monólogo! De Cristina Gómez [La Otra Movida]
+¡Esto Es Un Monólogo! En Huertas [La Parroquia Del Humor]
 ¡Esto es un monólogo! [La Bruja Canalla]
 ¿LOCA , YO? [Espacio Broadway]
 ¿Quién Teme Al Lobo Feroz? [Off Latina]
@@ -552,6 +554,7 @@ Plan B [Sala Komodia] -> ninguna ficha del catálogo de Atrápalo tiene esas pal
 Protocolo [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Puro Imposible [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Puzzle: El Show Que Te Hará Cuestionarte La Realidad [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+ROSCÓN, EL GRAN ESPECTACULO DE LA NAVIDAD [Gtm - Espacio La Vaguada] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 RUTA SENDERISTA ZARZALEJO A SILLA DE FELIPE II [Iglesia Nuestra Señora De La Asunción (Zarzalejo)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Raul Navareño [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Reiniciando [Teatro De Las Aguas] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
@@ -563,7 +566,6 @@ SOLTERONAS [Espacio Broadway] -> ninguna ficha del catálogo de Atrápalo tiene 
 Salvador Dali Infinito [Palacio De Gaviria] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Semen [Teatro Arlequín Gran Vía] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Servicio De Habitaciones [Axel Hotel Madrid] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Si No Lo Veo, No Lo Creo [Sala Houdini] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sin Secuelas Aparentes [La Otra Movida] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sin Secuelas Aparentes [La Parroquia Del Humor] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
 Sin Secuelas Aparentes [Parada 42] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
