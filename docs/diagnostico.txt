@@ -1,20 +1,17 @@
-Actualizado: 2026-12-28T16:43:01.739207+00:00
+Actualizado: 2026-12-28T17:39:36.514529+00:00
 
 Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
 Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos de Atrápalo: 2485 espectáculos (guardados hace menos de 24 h)
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
-Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
-Catálogo: 2485 fichas. Eventos por enlazar: 5. Fichas leídas: 1. Fallos de lectura HTTP: 0. Tiempo: 3s (límite 150s).
+Catálogo: 2485 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
 
 Películas en Abonoteatro: 18. Con nota de alguna fuente: 3.
-IMDb: 2 películas consultadas, 0 con nota
 2001: Una Odisea Del Espacio (V.O.S.E.) -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Ahora Los Suegros Son Ellos -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
-Cine Yelmo España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Cinesa España -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 El Director -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 El Gato Con Sombrero -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
@@ -30,6 +27,7 @@ Preestreno exclusivo: FJORD (VOSE) -> IMDb 7.4 :: búsqueda: HTTP 403, título d
 Ratones Al Ataque: Operación Navidad -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Sesión exclusiva: FJORD -> IMDb 7.4 :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 Talento Para Matar -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
+YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «Attention Required! | Cloudflare» | 0 enlaces a fichas en los resultados, 0 candidatas
 
 =====
 
@@ -58,7 +56,7 @@ Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdi
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (311)
+EVENTOS SIN NOTA (312)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -99,7 +97,6 @@ Chap Magic : La Magia De Got Talent [Teatro Escondido Gran Vía]
 Chiringuito De Risas [La Terraza De Madriz]
 Chorro Grande la Granja de San Ildefonso [Parking Publico San Ildefonso]
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
-Cine Yelmo España [Cine Yelmo]
 Cinesa España [Cinesa]
 Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)]
 Comedia A Las 6 [La Parroquia Del Humor]
@@ -260,6 +257,7 @@ Reiniciando [Teatro De Las Aguas]
 Romance - Homenaje A Luis Miguel [Espacio Gran Vía]
 Ruinas Planchuelo [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 Ruta De Los Miradores (Casa De Campo) [Mirador del Lago de la Casa de Campo]
+Ruta De Senderismo Interpretativo: Valle De Cuelgamuros [Plaza Ayuntamiento De Peguerinos]
 Ruta Por Chinchón [Convento De Las Clarisas]
 SOLTERO Y ENTERO [Teatro De Las Aguas]
 SOLTERONAS [Espacio Broadway]
@@ -346,6 +344,7 @@ Visita Guiada Aranjuez [Aranjuez]
 Visto Y No Visto - Magia Con Álvaro [Off Latina]
 Whitney Houston Hologram Tour [Gran Teatro Caixabank Príncipe Pío]
 Y tú, qué buscas? [Sala Komodia]
+YELMO CINES ESPAÑA [Cine Yelmo]
 Ya Verás [Off Latina]
 Ya soy abuelo, bro [La Bruja Canalla]
 Yo Solita - Dianela Padrón [La Parroquia Del Humor]
@@ -371,9 +370,5 @@ Zanahoria [Parada 42]
 ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (5)
-El fracaso del exito [La Butaca Amarilla] -> el-fracaso-del-exito: ficha sin opiniones
-Iphonsi y sus múltiples aplicaciones [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Nightmare birthday surprise [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Tour Fuentes Historicas De Madrid [Fuente Del Ángel Caído] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
-Tour Madrid Mitológico [Casa De La Panadería] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+Ruta De Senderismo Interpretativo: Valle De Cuelgamuros [Plaza Ayuntamiento De Peguerinos] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
