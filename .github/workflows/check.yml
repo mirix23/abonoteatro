@@ -2,7 +2,7 @@ name: Abonoteatro
 
 on:
   schedule:
-    - cron: "*/30 6-21 * * *"
+    - cron: "7 6-21 * * *"   # una vez por hora (minuto 7), ~7:00-22:00 hora de España (UTC)
   workflow_dispatch:
 
 permissions:
@@ -36,7 +36,10 @@ jobs:
           git config user.name "abonoteatro-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data.json docs
-          git diff --staged --quiet || (git commit -m "estado" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "estado"
+            for i in 1 2 3 4; do git pull --rebase -q && git push && break || sleep 4; done
+          fi
       - name: Capturas de depuración
         if: failure() || github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4
