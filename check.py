@@ -346,7 +346,15 @@ def submit(page, anchor):
 
 
 def login(page):
-    page.goto(f"{BASE}/auth/login", wait_until="networkidle")
+    resp = page.goto(f"{BASE}/auth/login", wait_until="networkidle")
+    try:
+        body = (page.inner_text("body") or "")[:300]
+    except Exception:
+        body = ""
+    if (resp is not None and resp.status in (403, 429)) or re.search(r"\b(403 Forbidden|429 Too Many)", body):
+        shot(page, "login1.png")
+        raise RuntimeError(f"Abonoteatro ha rechazado la conexión del robot (HTTP {resp.status if resp else '?'}: bloqueo temporal). "
+                           "No se reintenta. Espera unas horas antes de volver a lanzarlo.")
     if page.locator(EMAIL_SEL).count() == 0:  # el formulario sale al pulsar "Iniciar sesión"
         opener = page.get_by_role("button", name=re.compile(r"iniciar sesi", re.I)).all()
         opener += page.get_by_role("link", name=re.compile(r"iniciar sesi", re.I)).all()
