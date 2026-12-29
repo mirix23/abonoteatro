@@ -1,6 +1,11 @@
-Actualizado: 2026-12-29T08:28:22.560202+00:00
+Actualizado: 2026-12-29T09:24:58.587856+00:00
 
-Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Comprar entradas en Madrid - Atrapalo.com»
+Listados de Atrápalo: 35 fichas con nota
+Lista de espectáculos de Atrápalo: 2485 espectáculos (guardados hace menos de 24 h)
+Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
+Catálogo: 2485 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
 
@@ -52,7 +57,7 @@ Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdi
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (315)
+EVENTOS SIN NOTA (316)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -288,6 +293,7 @@ Sweet Space Museum – Enero [Sweet Space Museum]
 Swing Machine Orchestra [Sala Galileo Galilei]
 THE ALL NIGHT LONG BIG BAND [Sala Galileo Galilei]
 THE CASQUIVANS [Sojo Laboratorio Teatral]
+THE HOUSE CON LUIGII LÓPEZ [Sala Galileo Galilei]
 TOC [Espacio Broadway]
 TODO INCLUIDO [La Butaca Amarilla]
 TOLEDO NAVIDEÑO [Plaza De Zocodover (Toledo)]
@@ -369,4 +375,5 @@ Zanahoria [Parada 42]
 ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+THE HOUSE CON LUIGII LÓPEZ [Sala Galileo Galilei] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
