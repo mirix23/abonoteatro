@@ -571,74 +571,6 @@
     }
    ]
   },
-  "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano": {
-   "days": [
-    "2027-01-02",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano",
-   "url": "https://www.abonoteatro.com/evento/019ed40d-01b2-7113-a0bb-978530526e55",
-   "title": "Gag Movie - Yllana",
-   "text": "Gag Movie - Yllana Teatro Serrano Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-11",
-   "end": "2027-02-27",
-   "venue": "Teatro Serrano",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a08fa8-ad93-7200-a614-8081773d214d%252Fraw&w=384&q=75",
-   "first_seen": "2026-01-01T00:00:00+00:00",
-   "rating": {
-    "score": 5.0,
-    "count": 5,
-    "url": "https://www.atrapalo.com/entradas/gag-movie-yllana_e4952589/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 5.0,
-     "count": 5,
-     "url": "https://www.atrapalo.com/entradas/gag-movie-yllana_e4952589/"
-    }
-   ]
-  },
-  "https://www.abonoteatro.com/programacion#vaya-por-dios-teatro-arlequin-gran-via": {
-   "days": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#vaya-por-dios-teatro-arlequin-gran-via",
-   "url": "https://www.abonoteatro.com/evento/019eef86-c472-73b8-9e41-6a512276f13e",
-   "title": "¡VAYA POR DIOS!",
-   "text": "¡VAYA POR DIOS! Teatro Arlequín Gran Vía Teatro / Teatro Musical",
-   "category": "Teatro / Teatro Musical",
-   "categories": [
-    "Teatro / Teatro Musical"
-   ],
-   "province": "Madrid",
-   "start": "2026-06-30",
-   "end": "2027-01-03",
-   "venue": "Teatro Arlequín Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eef84-4c48-7126-98b0-8edeccad67fc%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-28T12:47:39.219292+00:00",
-   "rating": {
-    "score": 8.4,
-    "count": 37,
-    "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
-   },
-   "ratings": [
-    {
-     "source": "Atrápalo",
-     "score": 8.4,
-     "count": 37,
-     "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
-    }
-   ]
-  },
   "https://www.abonoteatro.com/programacion#pegados-un-musical-diferente-gran-teatro-pavon": {
    "days": [
     "2027-01-03",
@@ -675,6 +607,39 @@
      "count": 4,
      "url": "https://www.atrapalo.com/entradas/pegados_e4951503/",
      "approx": true
+    }
+   ]
+  },
+  "https://www.abonoteatro.com/programacion#vaya-por-dios-teatro-arlequin-gran-via": {
+   "days": [
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#vaya-por-dios-teatro-arlequin-gran-via",
+   "url": "https://www.abonoteatro.com/evento/019eef86-c472-73b8-9e41-6a512276f13e",
+   "title": "¡VAYA POR DIOS!",
+   "text": "¡VAYA POR DIOS! Teatro Arlequín Gran Vía Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-06-30",
+   "end": "2027-01-03",
+   "venue": "Teatro Arlequín Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019eef84-4c48-7126-98b0-8edeccad67fc%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-28T12:47:39.219292+00:00",
+   "rating": {
+    "score": 8.4,
+    "count": 37,
+    "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 8.4,
+     "count": 37,
+     "url": "https://www.atrapalo.com/entradas/vaya-por-dios_e4951851/"
     }
    ]
   },
@@ -1160,6 +1125,41 @@
    "first_seen": "2026-01-01T00:00:00+00:00",
    "rating": null,
    "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano": {
+   "days": [
+    "2027-01-02",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#gag-movie-yllana-teatro-serrano",
+   "url": "https://www.abonoteatro.com/evento/019ed40d-01b2-7113-a0bb-978530526e55",
+   "title": "Gag Movie - Yllana",
+   "text": "Gag Movie - Yllana Teatro Serrano Teatro / Teatro Musical",
+   "category": "Teatro / Teatro Musical",
+   "categories": [
+    "Teatro / Teatro Musical"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-11",
+   "end": "2027-02-27",
+   "venue": "Teatro Serrano",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a08fa8-ad93-7200-a614-8081773d214d%252Fraw&w=384&q=75",
+   "first_seen": "2026-01-01T00:00:00+00:00",
+   "rating": {
+    "score": 5.0,
+    "count": 5,
+    "url": "https://www.atrapalo.com/entradas/gag-movie-yllana_e4952589/"
+   },
+   "ratings": [
+    {
+     "source": "Atrápalo",
+     "score": 5.0,
+     "count": 5,
+     "url": "https://www.atrapalo.com/entradas/gag-movie-yllana_e4952589/"
+    }
+   ]
   },
   "https://www.abonoteatro.com/programacion#gen-x-teatro-arlequin-gran-via": {
    "days": [
@@ -3509,28 +3509,6 @@
    "rating": null,
    "ratings": []
   },
-  "https://www.abonoteatro.com/programacion#noches-encendidas-espacio-gran-via": {
-   "days": [
-    "2027-01-07",
-    "2027-01-13"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#noches-encendidas-espacio-gran-via",
-   "url": "https://www.abonoteatro.com/evento/01a01f73-599b-72d2-b867-cfd8d9e9c903",
-   "title": "NOCHES ENCENDIDAS",
-   "text": "NOCHES ENCENDIDAS Espacio Gran Vía Música",
-   "category": "Música",
-   "categories": [
-    "Música"
-   ],
-   "province": "Madrid",
-   "start": "2026-09-16",
-   "end": "2027-01-13",
-   "venue": "Espacio Gran Vía",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01f72-ccf4-73d2-bd01-3da32dc42f91%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-26T14:26:50.996790+00:00",
-   "rating": null,
-   "ratings": []
-  },
   "https://www.abonoteatro.com/programacion#una-nota-en-madrid-espacio-broadway": {
    "days": [
     "2027-01-08",
@@ -3609,6 +3587,28 @@
    "end": "2027-01-11",
    "venue": "Espacio Gran Vía",
    "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019ed600-40da-7369-a8fa-afbdd49717c1%252Fraw&w=384&q=75",
+   "first_seen": "2026-12-26T14:26:50.996790+00:00",
+   "rating": null,
+   "ratings": []
+  },
+  "https://www.abonoteatro.com/programacion#noches-encendidas-espacio-gran-via": {
+   "days": [
+    "2027-01-07",
+    "2027-01-13"
+   ],
+   "href": "https://www.abonoteatro.com/programacion#noches-encendidas-espacio-gran-via",
+   "url": "https://www.abonoteatro.com/evento/01a01f73-599b-72d2-b867-cfd8d9e9c903",
+   "title": "NOCHES ENCENDIDAS",
+   "text": "NOCHES ENCENDIDAS Espacio Gran Vía Música",
+   "category": "Música",
+   "categories": [
+    "Música"
+   ],
+   "province": "Madrid",
+   "start": "2026-09-16",
+   "end": "2027-01-13",
+   "venue": "Espacio Gran Vía",
+   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F01a01f72-ccf4-73d2-bd01-3da32dc42f91%252Fraw&w=384&q=75",
    "first_seen": "2026-12-26T14:26:50.996790+00:00",
    "rating": null,
    "ratings": []
@@ -8872,27 +8872,6 @@
      "url": "https://feverup.com/m/478504"
     }
    ]
-  },
-  "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini": {
-   "days": [
-    "2026-12-29"
-   ],
-   "href": "https://www.abonoteatro.com/programacion#manuel-alcalde-close-fiction-un-show-de-magia-de-cerca-sala-houdini",
-   "url": "https://www.abonoteatro.com/evento/019ed40e-19d3-72c1-b723-8db5308e005e",
-   "title": "Manuel Alcalde - Close Fiction (un show de magia de cerca)",
-   "text": "Manuel Alcalde - Close Fiction (un show de magia de cerca) Sala Houdini Magia",
-   "category": "Magia",
-   "categories": [
-    "Magia"
-   ],
-   "province": "Madrid",
-   "start": "2023-07-01",
-   "end": "2026-12-29",
-   "venue": "Sala Houdini",
-   "image": "https://www.abonoteatro.com/_next/image?url=%2Fapi%2Fimage-proxy%3Furl%3Dhttps%253A%252F%252Fapi.abonoteatro.com%252Fapi%252Ffiles%252F019f1e10-710e-716b-a862-8ab08543f4b0%252Fraw&w=384&q=75",
-   "first_seen": "2026-12-28T20:31:37.732061+00:00",
-   "rating": null,
-   "ratings": []
   },
   "https://www.abonoteatro.com/programacion#alucinante-sala-houdini": {
    "days": [
