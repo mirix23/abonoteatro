@@ -665,20 +665,26 @@ def scrape_atrapalo(page, urls):
                       });
                       return [...document.querySelectorAll('a[href*="#user_rating"]')].flatMap(a => {
                         const t = a.textContent.trim();
-                        if (!/^\\d+([.,]\\d)?$/.test(t)) return [];
+                        if (!/^\\d{1,2}([.,]\\d{1,2})?$/.test(t)) return [];
                         const url = a.href.split('#')[0];
                         let c = a.parentElement, count = 0;
                         for (let i = 0; i < 4 && c; i++, c = c.parentElement) {
                           const m = (c.innerText || '').match(/([\\d.]+)\\s+opiniones/);
                           if (m) { count = parseInt(m[1].replace(/\\./g, '')); break; }
                         }
-                        return [{title: titles[url] || '', score: parseFloat(t.replace(',', '.')), count, url}];
+                        return [{title: titles[url] || '', score: parseFloat(t.replace(',', '.')), count, url, dec: /[.,]/.test(t)}];
                       });
                     }"""
                 )
                 for r in rows:
-                    if r["title"]:
-                        out[r["url"]] = r
+                    if not r["title"] or not (0 < r["score"] <= 10):
+                        continue
+                    if not r.get("dec") and r["count"] and abs(r["score"] - r["count"]) < 1e-9:
+                        continue  # un entero igual al número de opiniones: es el recuento, no la nota
+                    old = out.get(r["url"])
+                    if old and old.get("dec") and not r.get("dec"):
+                        continue  # ya hay una nota con decimales para esta ficha
+                    out[r["url"]] = r
                 nxt = page.locator("a[rel=next], a:has-text('Siguiente'), button:has-text('Ver más'), button:has-text('Mostrar más')")
                 if nxt.count() == 0 or not nxt.first.is_visible():
                     break
@@ -978,11 +984,15 @@ def parse_atra_dates(text):
 def parse_atra_page(h1, venue, text):
     """Nota (sobre 10) y número de opiniones de una ficha de Atrápalo ('Extraordinario 9.39 Opiniones', 'Ver las 9 opiniones')."""
     score = None
-    for m in re.finditer(r"(?<![\d.,])(\d{1,2}(?:[.,]\d{1,2})?)\s*Opiniones", text):
+    for m in re.finditer(r"(?<![\d.,])(\d{1,2}[.,]\d{1,2})\s*Opiniones", text):
         v = float(m.group(1).replace(",", "."))
         if 0 < v <= 10:
             score = v
             break
+    if score is None:  # nota entera (10, 9...): solo si va tras la etiqueta de valoración
+        m = re.search(r"(?:Extraordinario|Excelente|Fant[aá]stico|Muy bueno|Bueno|Normal|Regular|Malo)\s+(10|\d)\s*Opiniones", text)
+        if m:
+            score = float(m.group(1))
     if score is None:
         return None
     c = re.search(r"Ver las (\d[\d.]*) opiniones", text) or re.search(r"(\d[\d.]*)\s+opiniones", text)
@@ -1081,7 +1091,7 @@ def fetch_atra_http(url):
     return parse_atra_html(fetch_text(url, timeout=20))
 
 
-ATRA_V = 4          # versión de la lógica de cruce: al subirla, se vuelven a evaluar los eventos sin ficha
+ATRA_V = 5          # versión de la lógica de cruce: al subirla, se vuelven a evaluar los eventos sin ficha
 ATRA_BUDGET_S = 150         # segundos por ejecución programada; lo que falte se completa en las siguientes
 ATRA_BUDGET_MANUAL_S = 300  # y en las ejecuciones manuales
 ATRA_DIAG = {}      # href -> motivos por los que no se enlazó (se vuelcan en debug/matches.txt)

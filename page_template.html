@@ -14,10 +14,49 @@
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.35 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header{background:var(--lime);color:#27300a;padding:14px 16px 12px}
-.top{max-width:1100px;margin:0 auto;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.top{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{min-width:0}
 h1{font-size:24px;font-weight:800;margin:0;letter-spacing:.2px;text-transform:uppercase}
 h1 span{color:#fff}
-.sub{font-size:12px;opacity:.8;white-space:nowrap}
+.sub{display:block;margin-top:2px;font-size:12px;opacity:.8;white-space:nowrap}
+.me{flex:none;width:40px;height:40px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:#fff;color:#27300a;box-shadow:0 1px 4px rgba(0,0,0,.18);font:800 17px/1 Barlow,system-ui,sans-serif;cursor:pointer}
+.me svg{width:20px;height:20px;display:block}
+.me.in{background:var(--lime-dd);color:#fff}
+.pact{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.badge ~ .pact{top:56px}
+.pbtn{width:32px;height:32px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#4d5342;box-shadow:0 1px 4px rgba(0,0,0,.2);cursor:pointer}
+.pbtn svg{width:17px;height:17px;display:block}
+.pbtn[data-a=fav].on{color:var(--pink)}.pbtn[data-a=fav].on svg{fill:currentColor}
+.pbtn:hover{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);padding:11px 16px;border-radius:12px;background:#1f2a1a;color:#fff;font-size:14px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.toast button{border:0;background:none;color:var(--lime);font:inherit;font-weight:800;text-transform:uppercase;cursor:pointer;padding:0}
+.sheet{width:min(560px,calc(100vw - 16px));max-height:min(88vh,780px);padding:0;overflow:hidden}
+.sheet[open]{display:flex;flex-direction:column}
+.sh-head{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}
+.sh-head h2{margin:0;font-size:18px}
+.x{border:0;background:none;font-size:18px;line-height:1;color:var(--mute);cursor:pointer;padding:4px}
+.sh-body{padding:12px 16px 18px;overflow:auto}
+.who{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.link{border:0;background:none;color:var(--lime-dd);font:inherit;font-size:14px;font-weight:600;text-decoration:underline;cursor:pointer;padding:2px}
+.tabs{display:flex;gap:6px;margin:10px 0 4px}
+.tabs button{flex:1;padding:8px 6px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--lime-d);border-color:var(--lime-d);color:#fff}
+.hint{font-size:12px;color:var(--mute);margin:6px 0}
+.prow{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.pr-img{flex:none;width:56px;height:56px;border-radius:10px;background:var(--soft);overflow:hidden;display:grid;place-items:center;font-weight:800;color:var(--lime-d)}
+.pr-img img{width:100%;height:100%;object-fit:cover}
+.pr-main{flex:1;min-width:0}
+.pr-t{margin:0;font-size:14px;font-weight:800;text-transform:uppercase;line-height:1.15;overflow-wrap:anywhere}
+.pr-t a{color:inherit;text-decoration:none}
+.pr-s{font-size:12px;color:var(--mute);margin-top:2px}
+.pr-why{font-size:12px;color:var(--lime-dd);margin-top:3px}
+.pill{display:inline-block;margin:4px 6px 0 0;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--soft);font-size:12px;font-weight:700;color:var(--ink)}
+button.pill{font-family:inherit;cursor:pointer}
+.pill.hi{background:#1e7a3b;border-color:#1e7a3b;color:#fff}
+.pr-act{flex:none;display:flex;flex-direction:column;gap:6px}
+.pr-act .pbtn{box-shadow:none;border:1px solid var(--line);background:var(--card)}
+.pr-act .pbtn[data-a=fav].on{background:#fff}
+.muted{color:var(--mute);font-size:14px;padding:14px 0}
 .tools{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 6px}
 .tools-in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .row{display:flex;gap:8px;flex-wrap:wrap}
@@ -91,7 +130,7 @@ dialog input,dialog select{width:100%;box-sizing:border-box;padding:9px 10px;bor
 </style>
 </head>
 <body>
-<header><div class="top"><h1>Mi <span>Abonoteatro</span></h1><div class="sub" id="sub"></div></div></header>
+<header><div class="top"><div class="brand"><h1>Mi <span>Abonoteatro</span></h1><div class="sub" id="sub"></div></div><button class="me" id="me" type="button" hidden></button></div></header>
 <div class="tools"><div class="tools-in">
   <div class="row">
     <input type="search" id="q" placeholder="Buscar obra o sala…" aria-label="Buscar">
@@ -100,7 +139,7 @@ dialog input,dialog select{width:100%;box-sizing:border-box;padding:9px 10px;bor
   <div class="strip" id="strip" hidden>
   <div class="line">
     <input type="date" id="date" class="dt" aria-label="Fecha" title="Obras en cartel ese día" hidden>
-    <button class="chip" id="nw" aria-pressed="false">Nuevo</button>    <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
+    <button class="chip" id="nw" aria-pressed="false">Nuevo</button><button class="chip" id="fv" aria-pressed="false" hidden>Favoritos</button>    <select id="prov" class="sel" aria-label="Provincia" hidden><option value="">Provincia</option></select>
     <select id="sort" class="sel" aria-label="Ordenar por">
       <option value="nota">Mejor valoradas</option>
       <option value="pop">Más populares</option>
@@ -124,6 +163,14 @@ dialog input,dialog select{width:100%;box-sizing:border-box;padding:9px 10px;bor
   <div class="derr" id="dErr" role="alert"></div>
   <div class="dbtns"><button type="button" id="dCancel">Cancelar</button><button type="submit" class="ok">Guardar</button></div>
 </form></dialog>
+<dialog id="prof" class="sheet"><div class="sh-head"><h2 id="profTitle">Mi perfil</h2><button type="button" class="x" id="profClose" aria-label="Cerrar">✕</button></div><div class="sh-body" id="profBody"></div></dialog>
+<dialog id="sdlg"><form id="sForm">
+  <h2>Ya fui</h2><p id="sTitle"></p>
+  <label for="sNote">Tu nota (opcional)</label><input id="sNote" type="text" inputmode="decimal" placeholder="De 0 a 10, por ejemplo 8,5">
+  <div class="derr" id="sErr" role="alert"></div>
+  <div class="dbtns"><button type="button" id="sCancel">Cancelar</button><button type="submit" class="ok">Guardar</button></div>
+</form></dialog>
+<div class="toast" id="toast" role="status" hidden><span id="toastMsg"></span><button type="button" id="toastUndo" hidden>Deshacer</button></div>
 <button class="totop" id="totop" type="button" title="Volver arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <main><p class="count" id="count"></p><div class="grid" id="list"></div></main>
 <script>
@@ -131,12 +178,12 @@ const DATA = __DATA__;
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
-const isNew = i => Date.now() - Date.parse(i.first_seen) < 48 * 3600 * 1000;
+const isNew = i => Date.now() - Date.parse(i.first_seen) < 12 * 3600 * 1000;
 const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const fmt = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('es-ES', {day: 'numeric', month: 'short', year: 'numeric'}) : '';
 const PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"/></svg>';
 const upd = new Date(DATA.updated);
-$('sub').textContent = DATA.items.length + ' ofertas · ' + upd.toLocaleString('es-ES', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
+$('sub').textContent = upd.toLocaleString('es-ES', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
 // ---- Puntuación: media bayesiana P = (v·R + m·C) / (v + m) ----
 // m = votos de referencia (configurable aquí, o con las variables RATING_M_TEATRO / RATING_M_CINE del workflow)
 // En cine no se cuentan votos: el "número de votos" es el de webs que puntúan la película (m = 1 por defecto)
@@ -192,7 +239,7 @@ const sorters = {
 };
 function badge(i) {
   const r = i.rating;
-  if (!r) return '<span class="badge l0" tabindex="0" data-tip="Esta obra aún no tiene valoraciones." aria-label="Sin valoraciones">Sin valoraciones</span>';
+  if (!r) return '';   // sin valoraciones: no se muestra ninguna etiqueta
   const v = votes(i), film = kind(i) === 'cine';
   const names = (i.ratings || []).map(x => x.source).join(', ');
   const cls = r.score >= 8 ? 'sg' : r.score >= 6 ? 'so' : 'sr';
@@ -214,12 +261,16 @@ function tagsOf(i) {   // solo dos etiquetas posibles: Últimas funciones y Mejo
   return t;
 }
 const on = id => $(id).getAttribute('aria-pressed') === 'true';
-const ORDER = ['Teatro / Teatro Musical', 'Música', 'Circo / Cabaret', 'Infantil / Familiar', 'Danza', 'Parque Temático / Exposición', 'Conferencia', 'Monólogo', 'Magia', 'Deporte', 'Visitas Guiadas / Talleres', 'Cine', 'FOOD AND DRINKS'];
+// Tours: títulos que empiezan por Tour, Visita o Ruta, o la categoría de visitas guiadas (sin los talleres)
+const isTour = i => { const t = norm(i.title); return !/^taller/.test(t) && (/^(tour|visita|ruta)\b/.test(t) || (i.categories || [i.category || '']).some(c => /visitas guiadas/.test(norm(c)))); };
+const ORDER = ['Teatro / Teatro Musical', 'Música', 'Circo / Cabaret', 'Infantil / Familiar', 'Danza', 'Parque Temático / Exposición', 'Conferencia', 'Monólogo', 'Magia', 'Deporte', 'Visitas Guiadas / Talleres', 'Tours', 'Cine', 'FOOD AND DRINKS'];
 const COLORS = ['#5eead4', '#f9a8d4', '#fde047', '#c4b5fd', '#fef08a', '#fca5a5', '#7dd3fc', '#a5b4fc', '#86efac', '#bef264', '#f0abfc', '#fdba74', '#fef9c3'];
 let selCat = '', selProv = '', selDate = '';
 const counts = {};
 const cats = i => (i.categories && i.categories.length ? i.categories : (i.category ? [i.category] : []));
 DATA.items.forEach(i => cats(i).forEach(c => { counts[c] = (counts[c] || 0) + 1; }));
+const nTours = DATA.items.filter(isTour).length;
+if (nTours) counts['Tours'] = nTours;   // categoría añadida: los tours y visitas guiadas (sin talleres)
 const rankCat = c => /infantil/i.test(c) ? 1000 : (ORDER.indexOf(c) < 0 ? 99 : ORDER.indexOf(c));   // 'Infantil / Familiar' siempre al final
 const catList = Object.keys(counts).sort((a, b) => rankCat(a) - rankCat(b));
 function drawCats() {
@@ -243,7 +294,7 @@ const onDate = i => (Array.isArray(i.days) && DATA.horizon && selDate <= DATA.ho
   : ((!i.start || i.start <= selDate) && (!i.end || i.end >= selDate));
 if (DATA.horizon) { $('date').min = DATA.updated.slice(0, 10); $('date').max = DATA.horizon; }
 function updateBadge() {
-  const n = [selCat, selProv, selDate, on('nw')].filter(Boolean).length;
+  const n = [selCat, selProv, selDate, on('nw'), on('fv')].filter(Boolean).length;
   $('fbadge').hidden = !n; $('fbadge').textContent = n;
   $('reset').disabled = !(n || $('q').value || $('sort').value !== 'nota');
 }
@@ -255,14 +306,14 @@ function render() {
   updateBadge();
   const q = norm($('q').value);
   const rows = DATA.items
-    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || cats(i).includes(selCat)) && (!selProv || i.province === selProv) && (!selDate || onDate(i)) && (!on('nw') || isNew(i)))
+    .filter(i => (!q || norm(i.title + ' ' + (i.venue || '')).includes(q)) && (!selCat || (selCat === 'Tours' ? isTour(i) : cats(i).includes(selCat))) && (!selProv || i.province === selProv) && (!selDate || onDate(i)) && (!on('nw') || isNew(i)) && !isSeen(i.href) && (!on('fv') || isFav(i.href)))
     .sort(sorters[$('sort').value]);
   $('count').textContent = rows.length + (rows.length === 1 ? ' obra' : ' obras');
   $('list').innerHTML = rows.length ? rows.map(i => {
     const r = i.rating, srcs = i.ratings || [];
     const img = i.image ? `<img loading="lazy" referrerpolicy="no-referrer" alt="" src="${esc(i.image)}">` : '';
     return `<article class="card">
-      <div class="poster${i.image ? '' : ' noimg'}" data-i="${esc((i.title || '?').trim().charAt(0).toUpperCase())}">${img}${badge(i)}${isNew(i) ? '<span class="new">NUEVO</span>' : ''}<div class="tags">${tagsOf(i).map(([c, n]) => `<span class="tag ${c}">${n}</span>`).join('')}</div></div>
+      <div class="poster${i.image ? '' : ' noimg'}" data-i="${esc((i.title || '?').trim().charAt(0).toUpperCase())}">${img}${badge(i)}${isNew(i) ? '<span class="new">NUEVO</span>' : ''}${pact(i)}<div class="tags">${tagsOf(i).map(([c, n]) => `<span class="tag ${c}">${n}</span>`).join('')}</div></div>
       <div class="body">
         <h3 class="t">${esc(i.title)}</h3>
         ${i.venue ? `<div class="v">${PIN}<span>${esc(i.venue)}</span></div>` : ''}
@@ -323,6 +374,8 @@ $('dForm').addEventListener('submit', async e => {
   applyManual(dlgItem); dlg.close(); render();
 });
 $('list').addEventListener('click', async e => {
+  const pb = e.target.closest('.pbtn');
+  if (pb) return cardAct(pb.dataset.a, pb.dataset.h);
   const a = e.target.closest('.addsrc');
   if (a) return openDlg(a.dataset.h);
   const d = e.target.closest('.delsrc');
@@ -341,13 +394,230 @@ $('list').addEventListener('click', async e => {
 $('reset').addEventListener('click', () => {
   selCat = ''; selProv = ''; selDate = '';
   $('date').value = ''; $('prov').value = ''; $('q').value = ''; $('sort').value = 'nota';
-  $('nw').setAttribute('aria-pressed', 'false');
+  $('nw').setAttribute('aria-pressed', 'false'); $('fv').setAttribute('aria-pressed', 'false');
   drawCats(); render();
 });
 $('sort').addEventListener('change', render);
-['nw'].forEach(id => $(id).addEventListener('click', e => { e.target.setAttribute('aria-pressed', !on(id)); render(); }));
+['nw', 'fv'].forEach(id => $(id).addEventListener('click', e => { e.target.setAttribute('aria-pressed', !on(id)); render(); }));
+
+// ---- Perfil: favoritos, "ya fui" y notas personales (se guardan en la hoja de Google, con PIN) ----
+const PKEY = 'abono_profile_v1', PMARKS = 'abono_marks_v1';
+const ICON_PERSON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>';
+const ICON_HEART = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>';
+const ICON_CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4L12 14l-3-3"/></svg>';
+let ME = null, MARKS = {}, pendingAct = null, profTab = 'rec';
+try { ME = JSON.parse(localStorage.getItem(PKEY) || 'null'); } catch (e) { ME = null; }
+try { MARKS = JSON.parse(localStorage.getItem(PMARKS) || '{}') || {}; } catch (e) { MARKS = {}; }
+if (!ME || !ME.token || !MANUAL_URL) { ME = null; MARKS = {}; }
+const saveProfile = () => { try { if (ME) { localStorage.setItem(PKEY, JSON.stringify(ME)); localStorage.setItem(PMARKS, JSON.stringify(MARKS)); } else { localStorage.removeItem(PKEY); localStorage.removeItem(PMARKS); } } catch (e) {} };
+const liveItem = h => DATA.items.find(i => i.href === h);
+const isSeen = h => !!(ME && MARKS[h] && MARKS[h].seen);
+const isFav = h => !!(ME && MARKS[h] && MARKS[h].fav);
+async function api(payload) {
+  const r = await fetch(MANUAL_URL, {method: 'POST', body: JSON.stringify(payload)});
+  const j = await r.json();
+  if (!j.ok) { const e = new Error(j.error || 'No se pudo guardar'); e.code = j.code; throw e; }
+  return j;
+}
+let chain = Promise.resolve();                      // las marcas se envían de una en una y en orden
+const queue = fn => (chain = chain.then(fn, fn));
+function pact(i) {
+  if (!MANUAL_URL) return '';
+  const f = isFav(i.href), h = esc(i.href);
+  const lf = f ? 'Quitar de favoritos' : 'Añadir a favoritos';
+  return `<div class="pact"><button class="pbtn${f ? ' on' : ''}" type="button" data-a="fav" data-h="${h}" aria-pressed="${f}" title="${lf}" aria-label="${lf}">${ICON_HEART}</button><button class="pbtn" type="button" data-a="seen" data-h="${h}" title="Ya fui" aria-label="Ya fui">${ICON_CHECK}</button></div>`;
+}
+// aviso breve abajo, con "Deshacer" opcional
+let toastT = 0;
+const hideToast = () => { $('toast').hidden = true; };
+function toast(msg, undo) {
+  $('toastMsg').textContent = msg;
+  const u = $('toastUndo'); u.hidden = !undo; u.onclick = () => { hideToast(); if (undo) undo(); };
+  $('toast').hidden = false; clearTimeout(toastT); toastT = setTimeout(hideToast, undo ? 7000 : 3500);
+}
+function drawMe() {
+  const b = $('me');
+  b.hidden = !MANUAL_URL; b.classList.toggle('in', !!ME);
+  b.innerHTML = ME ? esc(ME.name.trim().charAt(0).toUpperCase()) : ICON_PERSON;
+  const t = ME ? 'Perfil de ' + ME.name : 'Perfil';
+  b.title = t; b.setAttribute('aria-label', t);
+  $('fv').hidden = !ME;
+  if (!ME) $('fv').setAttribute('aria-pressed', 'false');
+}
+async function setMark(h, patch) {
+  if (!ME) return;
+  const it = liveItem(h), before = MARKS[h] ? JSON.parse(JSON.stringify(MARKS[h])) : null;
+  const cur = Object.assign({fav: false, seen: false, note: null}, MARKS[h] || {});
+  if (it) Object.assign(cur, {title: it.title, venue: it.venue || '', image: it.image || '', url: it.url || it.href, cats: cats(it)});
+  Object.assign(cur, patch);
+  if (!cur.seen) cur.note = null;                    // la nota solo tiene sentido en lo que ya has visto
+  if (!cur.fav && !cur.seen) delete MARKS[h]; else MARKS[h] = cur;
+  saveProfile(); render(); drawProfile();
+  const me = ME;
+  try {
+    await queue(() => api({action: 'p_mark', name: me.name, token: me.token, key: h, fav: cur.fav, seen: cur.seen, note: cur.note,
+      snap: {title: cur.title, venue: cur.venue, image: cur.image, url: cur.url, cats: cur.cats}}));
+  } catch (e) {
+    if (before) MARKS[h] = before; else delete MARKS[h];
+    saveProfile(); render(); drawProfile();
+    if (e && e.code === 'auth') { endSession(); toast('Tu sesión ha caducado. Vuelve a entrar.'); }
+    else toast('No se pudo guardar. Inténtalo de nuevo.');
+  }
+}
+function cardAct(a, h) {
+  const run = a === 'fav' ? () => setMark(h, {fav: !isFav(h)}) : () => askSeen(h);
+  if (!ME) { pendingAct = a === 'fav' ? () => setMark(h, {fav: true}) : run; return openProfile(); }
+  run();
+}
+// "Ya fui": pide la nota (opcional)
+const sdlg = $('sdlg');
+let sItem = null;
+function askSeen(h) {
+  sItem = h; const m = MARKS[h], it = liveItem(h);
+  $('sTitle').textContent = it ? it.title : (m && m.title) || '';
+  $('sNote').value = m && m.note != null ? String(m.note).replace('.', ',') : ''; $('sErr').textContent = '';
+  sdlg.showModal();
+}
+$('sCancel').addEventListener('click', () => sdlg.close());
+$('sForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const raw = $('sNote').value.trim().replace(',', '.'); let note = null;
+  if (raw) { note = parseFloat(raw); if (!(note >= 0 && note <= 10)) { $('sErr').textContent = 'La nota debe estar entre 0 y 10.'; return; } note = Math.round(note * 10) / 10; }
+  const h = sItem, was = isSeen(h);
+  sdlg.close(); setMark(h, {seen: true, note});
+  if (!was) toast('Marcado como visto', () => setMark(h, {seen: false}));
+});
+// ---- Recomendaciones: parecido con lo que te gustó (categoría, sala y palabras del título) ----
+const STOP = new Set(['para', 'como', 'este', 'esta', 'entre', 'sobre', 'desde', 'hasta', 'madrid', 'teatro', 'noche', 'show', 'espectaculo', 'sala', 'gran', 'todo', 'todos', 'toda', 'todas', 'cada', 'donde', 'cuando', 'unas', 'unos', 'tipo']);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+function featuresOf(i) {
+  const f = [];
+  cats(i).forEach(c => f.push(['c:' + norm(c), 1]));
+  if (i.venue) f.push(['v:' + norm(i.venue), 0.6]);
+  const seen = new Set();
+  norm(i.title).replace(/[^a-z0-9ñ ]+/g, ' ').split(/\s+/).forEach(w => { if (w.length >= 4 && !STOP.has(w) && !seen.has(w)) { seen.add(w); f.push(['t:' + w, 0.5]); } });
+  return f;
+}
+const asItem = m => ({title: m.title || '', venue: m.venue || '', categories: m.cats || []});
+function recommend() {
+  const sum = {}, cnt = {}, ev = [];
+  Object.entries(MARKS).forEach(([h, m]) => {
+    let w = null;
+    if (m.seen) w = m.note > 0 ? clamp((m.note - 6.5) / 3.5, -1, 1) : 0.3;   // tu nota manda; sin nota, "fui" cuenta como algo positivo
+    else if (m.fav) w = 0.5;
+    if (w === null) return;
+    const fs = featuresOf(asItem(m));
+    fs.forEach(([k]) => { sum[k] = (sum[k] || 0) + w; cnt[k] = (cnt[k] || 0) + 1; });
+    ev.push({m, w, f: new Map(fs)});
+  });
+  const T = {}; Object.keys(sum).forEach(k => { T[k] = sum[k] / (cnt[k] + 1); });
+  if (ev.length < 3) return {need: 3 - ev.length, recs: []};
+  const recs = [];
+  DATA.items.forEach(c => {
+    if (MARKS[c.href] && (MARKS[c.href].seen || MARKS[c.href].fav)) return;
+    const fs = featuresOf(c); if (!fs.length) return;
+    let num = 0, den = 0;
+    fs.forEach(([k, co]) => { num += co * (T[k] || 0); den += co; });
+    const A = num / den; if (A <= 0.05) return;
+    const q = c.rating ? clamp((adj(c) - 5.5) / 4, 0, 1) : 0.35;
+    const why = ev.filter(e => e.w > 0).map(e => ({e, o: fs.reduce((a, [k, co]) => a + (e.f.has(k) ? co : 0), 0)})).filter(x => x.o > 0).sort((a, b) => b.o - a.o).slice(0, 2);
+    recs.push({i: c, A, s: 0.75 * A + 0.25 * q, why});
+  });
+  recs.sort((a, b) => b.s - a.s);
+  return {need: 0, recs: recs.slice(0, 15)};
+}
+const shortT = t => { t = String(t || ''); return t.length > 30 ? t.slice(0, 29) + '…' : t; };
+function whyText(r) {
+  if (!r.why.length) return '';
+  return 'Parecido a ' + r.why.map(x => `«${esc(shortT(x.e.m.title))}»${x.e.m.seen ? (x.e.m.note ? ' (tu nota ' + nf(x.e.m.note) + ')' : '') : ' (favorito)'}`).join(' y ');
+}
+// ---- Panel del perfil ----
+const prof = $('prof');
+function openProfile() { drawProfile(); if (!prof.open) prof.showModal(); }
+function rowHTML(h, m, o) {
+  const it = liveItem(h);
+  const t = it ? it.title : m.title, v = it ? it.venue : m.venue, img = it ? it.image : m.image;
+  const title = it ? `<a href="${esc(safeUrl(it.url || it.href))}">${esc(t)}</a>` : esc(t);
+  const web = it && it.rating ? `<span class="pill">Web ${nf(it.rating.score)}</span>` : '';
+  const gone = it ? '' : '<div class="pr-s">Ya no está en cartel</div>';
+  return `<div class="prow"><div class="pr-img">${img ? `<img loading="lazy" referrerpolicy="no-referrer" alt="" src="${esc(img)}">` : esc((t || '?').charAt(0).toUpperCase())}</div>
+    <div class="pr-main"><h3 class="pr-t">${title}</h3>${v ? `<div class="pr-s">${esc(v)}</div>` : ''}${gone}${o.mid || ''}${web}</div>
+    <div class="pr-act">${o.act || ''}</div></div>`;
+}
+const favBtn = (h, on) => `<button class="pbtn${on ? ' on' : ''}" type="button" data-a="fav" data-h="${esc(h)}" aria-pressed="${on}" title="${on ? 'Quitar de favoritos' : 'Añadir a favoritos'}" aria-label="${on ? 'Quitar de favoritos' : 'Añadir a favoritos'}">${ICON_HEART}</button>`;
+const seenBtn = h => `<button class="pbtn" type="button" data-a="seen" data-h="${esc(h)}" title="Ya fui" aria-label="Ya fui">${ICON_CHECK}</button>`;
+function drawProfile() {
+  const b = $('profBody');
+  if (!ME) {
+    $('profTitle').textContent = 'Mi perfil';
+    b.innerHTML = `<p class="muted" style="padding-top:4px">Entra o crea tu perfil para marcar favoritos, apuntar los eventos a los que ya has ido con tu propia nota y recibir recomendaciones.</p>
+      <form id="pForm" autocomplete="off"><label for="pName" style="display:block;font-size:13px;font-weight:600;margin:10px 0 4px">Nombre</label><input id="pName" type="text" maxlength="20" autocapitalize="words" style="width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--soft);color:var(--ink)">
+      <label for="pPin" style="display:block;font-size:13px;font-weight:600;margin:10px 0 4px">PIN (4 cifras)</label><input id="pPin" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]*" style="width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--soft);color:var(--ink)">
+      <div class="derr" id="pErr" role="alert"></div>
+      <div class="dbtns"><button type="button" data-p="create">Crear perfil</button><button type="submit" class="ok" data-p="login">Entrar</button></div></form>
+      <p class="hint">El PIN solo protege tu perfil. No uses uno que utilices en otro sitio.</p>`;
+    return;
+  }
+  $('profTitle').textContent = 'Perfil de ' + ME.name;
+  const favs = Object.keys(MARKS).filter(h => MARKS[h].fav && !MARKS[h].seen), seen = Object.keys(MARKS).filter(h => MARKS[h].seen);
+  const tab = (t, l) => `<button type="button" role="tab" data-t="${t}" aria-selected="${profTab === t}">${l}</button>`;
+  let list = '';
+  if (profTab === 'rec') {
+    const r = recommend();
+    if (r.need) list = `<p class="muted">Marca ${r.need === 3 ? 'al menos 3 eventos' : r.need === 1 ? '1 evento más' : r.need + ' eventos más'} (favoritos, o vistos con tu nota) y te recomendaré otros parecidos.</p>`;
+    else if (!r.recs.length) list = '<p class="muted">Por ahora no encuentro nada que encaje. Prueba a marcar más eventos.</p>';
+    else list = `<p class="hint">Según tus notas y favoritos. Cuantas más notas pongas, mejor acierto. Son sugerencias, no una garantía.</p>` + r.recs.map(x => rowHTML(x.i.href, {}, {
+      mid: `<span class="pill${x.A >= 0.45 ? ' hi' : ''}">${x.A >= 0.45 ? 'Encaja mucho' : x.A >= 0.2 ? 'Encaja' : 'Podría gustarte'}</span><div class="pr-why">${whyText(x)}</div>`,
+      act: favBtn(x.i.href, false)})).join('');
+  } else if (profTab === 'fav') {
+    list = favs.length ? favs.map(h => rowHTML(h, MARKS[h], {act: favBtn(h, true) + seenBtn(h)})).join('') : '<p class="muted">Aún no tienes favoritos. Pulsa el corazón en las tarjetas de los eventos que te gustaría ver.</p>';
+  } else {
+    list = seen.length ? seen.map(h => rowHTML(h, MARKS[h], {
+      mid: `<button type="button" class="pill${MARKS[h].note != null ? ' hi' : ''}" data-a="seen" data-h="${esc(h)}">${MARKS[h].note != null ? 'Tu nota ' + nf(MARKS[h].note) : 'Añadir mi nota'}</button>`,
+      act: `<button class="pbtn" type="button" data-a="unseen" data-h="${esc(h)}" title="Quitar de vistos" aria-label="Quitar de vistos">✕</button>`})).join('') : '<p class="muted">Aún no has marcado ningún evento como visto. Pulsa el check en una tarjeta cuando vayas.</p>';
+  }
+  b.innerHTML = `<div class="who"><span>Hola, <b>${esc(ME.name)}</b></span><button type="button" class="link" id="pOut">Cerrar sesión</button></div>
+    <div class="tabs" role="tablist">${tab('rec', 'Para ti')}${tab('fav', 'Favoritos (' + favs.length + ')')}${tab('seen', 'Vistos (' + seen.length + ')')}</div>${list}`;
+}
+async function enter(kind) {
+  const name = ($('pName').value || '').trim(), pin = ($('pPin').value || '').trim(), err = m => { $('pErr').textContent = m; };
+  if (name.length < 2) return err('Escribe tu nombre (mínimo 2 letras).');
+  if (!/^\d{4}$/.test(pin)) return err('El PIN son 4 cifras.');
+  err('Un momento…');
+  try {
+    const j = await api({action: kind === 'create' ? 'p_create' : 'p_login', name, pin});
+    ME = {name: j.name, token: j.token}; MARKS = {}; (j.marks || []).forEach(m => { MARKS[m.key] = m; });
+    saveProfile(); drawMe(); render();
+    const a = pendingAct; pendingAct = null;
+    if (a) { prof.close(); a(); } else { profTab = 'rec'; drawProfile(); }
+  } catch (x) { err((x && x.message) || 'No se pudo conectar. Inténtalo de nuevo.'); }
+}
+function endSession(notify) {
+  const me = ME; ME = null; MARKS = {}; saveProfile(); drawMe(); render(); drawProfile();
+  if (notify && me) api({action: 'p_logout', name: me.name, token: me.token}).catch(() => {});
+}
+$('me').addEventListener('click', openProfile);
+$('profClose').addEventListener('click', () => { pendingAct = null; prof.close(); });
+prof.addEventListener('close', () => { pendingAct = null; });
+$('profBody').addEventListener('click', e => {
+  const t = e.target.closest('[data-t]');
+  if (t) { profTab = t.dataset.t; return drawProfile(); }
+  if (e.target.closest('#pOut')) return endSession(true);
+  const p = e.target.closest('[data-p]');
+  if (p && p.dataset.p === 'create') { e.preventDefault(); return enter('create'); }
+  const a = e.target.closest('[data-a]'); if (!a) return;
+  const h = a.dataset.h;
+  if (a.dataset.a === 'fav') setMark(h, {fav: !isFav(h)});
+  else if (a.dataset.a === 'seen') askSeen(h);
+  else if (a.dataset.a === 'unseen') setMark(h, {seen: false});
+});
+$('profBody').addEventListener('submit', e => { e.preventDefault(); enter('login'); });
+drawMe();
 drawCats();
 render();
+if (ME) api({action: 'p_get', name: ME.name, token: ME.token}).then(j => {   // sincroniza con la hoja (otros dispositivos)
+  MARKS = {}; (j.marks || []).forEach(m => { MARKS[m.key] = m; }); saveProfile(); render(); drawProfile();
+}).catch(e => { if (e && e.code === 'auth') { endSession(); toast('Tu sesión ha caducado. Vuelve a entrar.'); } });
 // ---- Botón para volver arriba ----
 const toTop = $('totop');
 const onScroll = () => toTop.classList.toggle('show', (window.scrollY || document.documentElement.scrollTop) > 500);
