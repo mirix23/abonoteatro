@@ -1,6 +1,11 @@
-Actualizado: 2026-12-28T21:31:26.033080+00:00
+Actualizado: 2026-12-29T07:06:39.587208+00:00
 
-Atrápalo (fichas individuales): sin eventos pendientes (todos enlazados o con búsqueda reciente sin resultado)
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
+Listados de Atrápalo: 35 fichas con nota
+Lista de espectáculos de Atrápalo: 2485 espectáculos (guardados hace menos de 24 h)
+Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
+Catálogo: 2485 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
 
@@ -26,12 +31,14 @@ YELMO CINES ESPAÑA -> sin nota :: búsqueda: HTTP 403, título de la página «
 
 =====
 
-COINCIDENCIAS APROXIMADAS (22)
+COINCIDENCIAS APROXIMADAS (24)
 Atrápalo: «PEGADOS - UN MUSICAL DIFERENTE» [Gran Teatro Pavón]  ≈  «Pegados»
 Fever: «101 Dálmatas» [Gran Teatro Caixabank Príncipe Pío]  ≈  «101 Dálmatas en Gran Teatro CaixaBank Príncipe Pío de Madrid»
 Fever: «We Will Rock You, El Musical» [Gran Teatro Caixabank Príncipe Pío]  ≈  «We Will Rock You en Gran Teatro Caixabank Príncipe Pío»
 Atrápalo: «THE ROYAL GAG ORCHESTRA – YLLANA» [Gran Teatro Caixabank Príncipe Pío]  ≈  «The Royal Gag Orchesta - Yllana»
 Fever: «¿Y SI FUNCIONA?» [Espacio Broadway]  ≈  «¿Y si funciona? en Espacio Broadway Madrid»
+Atrápalo: «Circo Quiros - Esencia» [Circo Quirós (Junto Cc Isla Azul)]  ≈  «Circo Quirós presenta Esencia»
+Fever: «Extasis, Erotic Gay Cabaret Show» [Axel Hotel Madrid]  ≈  «Éxtasis Cabaret Show»
 Fever: «Vespera, Cabaret Erótico» [Axel Hotel Madrid]  ≈  «Vespera, cabaret erótico en Axel Hotel»
 Fever: «Los Monólogos De Huertas» [La Parroquia Del Humor]  ≈  «Monólogos al Vermut, en Huertas»
 Fever: «Huertas Comedy Show» [La Parroquia Del Humor]  ≈  «Huertas Comedy Open Mic»
@@ -50,7 +57,7 @@ Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdi
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (317)
+EVENTOS SIN NOTA (316)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -93,7 +100,6 @@ Chiringuito De Risas [La Terraza De Madriz]
 Chorro Grande la Granja de San Ildefonso [Parking Publico San Ildefonso]
 Chuly & Fermagic - Magia para todos [Teatro Escondido Gran Vía]
 Cinesa España [Cinesa]
-Circo Quiros - Esencia [Circo Quirós (Junto Cc Isla Azul)]
 Comedia A Las 6 [La Parroquia Del Humor]
 Comedia En Chamberí [Bleco Club]
 Con Monty Y A Lo Loco [Sala Houdini]
@@ -110,6 +116,7 @@ Divas, Un Homenaje A Las Grandes Voces [Espacio Gran Vía]
 Divorciados Al Borde De Un Ataque De Nervios [Teatro De Las Aguas]
 EL ÚLTIMO ENSAYO DE LISÍSTRATA [Teatro Serrano]
 ELLAS [Espacio Broadway]
+EMPRENDEDORAS [La Butaca Amarilla]
 ESCANDALO! [Espacio Gran Vía]
 El Cojoncio En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 El Director [Mk2 Palacio De Hielo]
@@ -136,7 +143,6 @@ Estupefacto [La Bruja Canalla]
 Estupefacto [La Otra Movida]
 Están Todos Aquí [Sojo Laboratorio Teatral]
 Experiencia con caballos y equinoterapia [Calle Del Cedro, 301D Las Navas del Marqués]
-Extasis, Erotic Gay Cabaret Show [Axel Hotel Madrid]
 FIN DE IMPRO [Collage Burlesque]
 GEN X [Teatro Arlequín Gran Vía]
 GRAN CIRCO HOLIDAY - CIRCO DEL PÁNICO [Recinto Ferial De Alcobendas]
@@ -369,4 +375,5 @@ Zanahoria [Parada 42]
 ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (0)
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
+EMPRENDEDORAS [La Butaca Amarilla] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
