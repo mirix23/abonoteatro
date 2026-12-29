@@ -1,10 +1,11 @@
-Actualizado: 2026-12-29T09:24:58.587856+00:00
+Actualizado: 2026-12-29T10:19:05.820802+00:00
 
-Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Comprar entradas en Madrid - Atrapalo.com»
+Listado https://www.atrapalo.com/entradas/madrid/: HTTP 200, título de la página «Client Challenge»
 Listados de Atrápalo: 35 fichas con nota
 Lista de espectáculos de Atrápalo: 2485 espectáculos (guardados hace menos de 24 h)
 Sitemap: ERROR RuntimeError: el sitemap devolvió la comprobación anti-robots (no el listado)
-Catálogo: 2485 fichas. Eventos por enlazar: 1. Fichas leídas: 0. Fallos de lectura HTTP: 0. Tiempo: 0s (límite 150s).
+Fichas de Atrápalo: la lectura simple recibe la comprobación anti-robots; se usa el navegador (más despacio)
+Catálogo: 2485 fichas. Eventos por enlazar: 2. Fichas leídas: 1. Fallos de lectura HTTP: 0. Tiempo: 3s (límite 150s).
 Fichas del catálogo con 'pegados': https://www.atrapalo.com/entradas/pegados_e4951503/
 
 =====
@@ -57,7 +58,7 @@ Fever: «Puro Imposible» [Sala Houdini]  ≈  «Puro imposible en la Sala Houdi
 Fever: «Fugaz, Por Javier Luxor» [Off Latina]  ≈  «Fugaz por Javier Luxor en Teatro Off Latina»
 Fever: «¡Imposible! Javier Luxor» [Off Latina]  ≈  «Imposible con Javier Luxor en Teatro Off Latina»
 
-EVENTOS SIN NOTA (316)
+EVENTOS SIN NOTA (318)
 (Des)montando la Navidad - CIRCO DE LA NAVIDAD [SUEÑARGANDA (RECINTO FERIAL DE ARGANDA DEL REY)]
 100% Jurado [La Otra Movida]
 100% Jurado, En Huertas [La Parroquia Del Humor]
@@ -117,6 +118,7 @@ Divorciados Al Borde De Un Ataque De Nervios [Teatro De Las Aguas]
 EL ÚLTIMO ENSAYO DE LISÍSTRATA [Teatro Serrano]
 ELLAS [Espacio Broadway]
 EMPRENDEDORAS [La Butaca Amarilla]
+ENTRE AMIGOS 2.0 [Sala Komodia]
 ESCANDALO! [Espacio Gran Vía]
 El Cojoncio En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 El Director [Mk2 Palacio De Hielo]
@@ -316,6 +318,7 @@ Tortitas VIPS [VIPS MADRID]
 Tour Amorios De La Realeza - Madrid [Fuente De Orfeo]
 Tour Complutum Ciudad Romana [Ciudad Romana De Complutum]
 Tour De Cine Y Series [Fuente De Orfeo]
+Tour De Fortines Y Trincheras De La Guerra Civil Española [Plaza De Los Fortines]
 Tour Del Coto Al Jardín: La Casa De Campo Y Jardines Del Palacio Real [Puente Del Rey]
 Tour Ecos Del Toledo Desconocido [Plaza De Zocodover (Toledo)]
 Tour Fuentes Historicas De Madrid [Fuente Del Ángel Caído]
@@ -375,5 +378,6 @@ Zanahoria [Parada 42]
 ÁVILA DESCONOCIDO [Basílica de los santos Vicente, Sabina y Cristeta]
 Álvaro Seko En Platea [Platea Teatro Rivas-Vaciamadrid (Nueva dirección)]
 
-POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (1)
-THE HOUSE CON LUIGII LÓPEZ [Sala Galileo Galilei] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
+POR QUÉ NO SE ENLAZÓ CON ATRÁPALO (2)
+ENTRE AMIGOS 2.0 [Sala Komodia] -> entre-amigos-2-0: ficha sin opiniones
+Tour De Fortines Y Trincheras De La Guerra Civil Española [Plaza De Los Fortines] -> ninguna ficha del catálogo de Atrápalo tiene esas palabras
